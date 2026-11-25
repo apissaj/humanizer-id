@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 52: Modul Karya Ilmiah, Seri Penyuluhan Paragraf, & EYD V / KTSP (`800 -> 810` kaidah)
+
+- **EYD V, KBBI & Peluluhan KTSP (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-083`..`EYD-089` (regex aktif + autofix): `objektifitas` → `objektivitas`, `subjektifitas` → `subjektivitas`, `sportifitas` → `sportivitas`, `mengkonsumsi` → `mengonsumsi`, `mempesona` → `memesona`, `berfikir` → `berpikir`, `selebriti` → `selebritas`.
+- **Modul Karya Ilmiah Kelas XI (Kemendikbud, 2020) & Seri Penyuluhan Paragraf (Badan Bahasa):**
+  - `KTI-005`, `KTI-006` (`[telaah]`) — ragam bahasa ilmiah denotatif-reproduktif (bebas kiasan/ambiguitas) serta ragam impersonal & konstruksi pasif objektif.
+  - `PRG-003` (`[telaah]`) — kesatuan (kohesi) satu ide pokok dan kepaduan (koherensi) transisi antarkalimat per paragraf.
+- Referensi baru: `references/modul-karya-ilmiah-paragraf-eydv-lanjutan.md`.
+
 ### Siklus 51: Modul Kritik & Esai, Teks Berita, dan EYD V / KBBI (`790 -> 800` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**

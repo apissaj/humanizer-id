@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 800
+    "total_entri": 810
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4343,6 +4343,39 @@
           "penjelasan": "Teks berita membedakan fakta lapangan dari ujaran narasumber melalui kalimat langsung bertanda petik atau kalimat tidak langsung berkonjungsi 'bahwa', serta merangkai kronologi lewat konjungsi temporal seperti 'kemudian', 'setelah itu', dan 'akhirnya' (Modul Teks Berita, 2020).",
           "contoh_salah": "Kepala dinas bilang sistemnya sudah pulih tapi warga masih menunggu.",
           "contoh_benar": "Kepala Dinas Dukcapil menyatakan bahwa layanan telah pulih sejak pukul 11.30 WIB. \"Seluruh antrean pagi sudah kami proses bertahap,\" ujarnya di Bandung."
+        },
+        {
+          "id": "KTI-005",
+          "pola": "[telaah] ragam bahasa karya ilmiah bersifat denotatif dan reproduktif (lugas, tanpa makna ganda atau kiasan)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XI: Karya Ilmiah (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Gunakan kata bermakna denotatif yang tegas dan reproduktif agar gagasan diterima pembaca persis sesuai maksud penulis tanpa tafsir ganda atau ungkapan kiasan"
+          ],
+          "penjelasan": "Bahasa karya ilmiah harus bersifat denotatif (makna sebenarnya) dan reproduktif (pesan tersampaikan tepat sebagaimana dimaksud penulis), bebas dari metafora atau ambiguitas (Modul Karya Ilmiah Kelas XI, Direktorat SMA Kemendikbud, 2020).",
+          "contoh_salah": "Algoritma ini menjadi napas baru yang menerangi gelapnya rimba pemrosesan data.",
+          "contoh_benar": "Algoritma ini mempercepat pemrosesan data sebesar 18% pada beban kerja paralel."
+        },
+        {
+          "id": "KTI-006",
+          "pola": "[telaah] ragam impersonal dan konstruksi pasif objektif dalam karya ilmiah (hindari kata ganti orang pertama)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XI: Karya Ilmiah (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Ganti kata ganti orang pertama (saya, aku, kami) pada paparan metode/analisis dengan subjek netral (penelitian ini, bab ini, peneliti) atau konstruksi pasif"
+          ],
+          "penjelasan": "Karya ilmiah menuntut objektivitas impersonal dengan menonjolkan peristiwa/objek kajian melalui konstruksi pasif atau rujukan 'penelitian ini'/'peneliti', bukan sudut pandang personal 'saya'/'kami' (Modul Karya Ilmiah Kelas XI, Direktorat SMA Kemendikbud, 2020).",
+          "contoh_salah": "Saya akan menguji sampel air sungai dan kami sajikan hasilnya di bab ini.",
+          "contoh_benar": "Pengujian sampel air sungai dilakukan secara berkala dan hasilnya disajikan pada bab ini."
+        },
+        {
+          "id": "PRG-003",
+          "pola": "[telaah] kesatuan (kohesi) dan kepaduan (koherensi) paragraf (satu ide pokok + transisi logis antarkalimat)",
+          "asal_frasa": "Seri Penyuluhan Bahasa Indonesia: Paragraf (Suladi, Badan Pengembangan dan Pembinaan Bahasa)",
+          "saran_pengganti": [
+            "Pastikan setiap paragraf berfokus pada satu gagasan utama yang ditopang kalimat pengembang serta dihubungkan dengan konjungsi antarkalimat yang logis tanpa loncatan gagasan"
+          ],
+          "penjelasan": "Paragraf efektif memenuhi syarat kesatuan (hanya satu gagasan pokok) dan kepaduan (hubungan antarkalimat bertautan lewat pengacuan serta konjungsi transisi seperti 'oleh karena itu', 'di samping itu', 'namun') (Seri Penyuluhan Paragraf, Badan Bahasa).",
+          "contoh_salah": "Kualitas air menurun drastis. Selain itu, jadwal kuliah semester depan sudah diumumkan di portal akademik.",
+          "contoh_benar": "Kualitas air sungai menurun drastis akibat limbah domestik. Oleh karena itu, pemerintah daerah memperketat pengawasan instalasi pengolahan air limbah."
         }
       ]
     },
@@ -9852,9 +9885,86 @@
           "penjelasan": "Serapan dari 'barbecue' dibakukan dalam KBBI menjadi 'barbeku', bukan 'barbekyu'.",
           "contoh_salah": "Restoran itu menyajikan menu barbekyu khas Nusantara.",
           "contoh_benar": "Restoran itu menyajikan menu barbeku khas Nusantara."
+        },
+        {
+          "id": "EYD-083",
+          "pola": "objektifitas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "objektivitas"
+          ],
+          "penjelasan": "Akhiran serapan '-ivity' dibakukan menjadi '-ivitas' dengan konsonan 'v' (bukan '-ifitas'), sehingga bentuk bakunya adalah 'objektivitas'.",
+          "contoh_salah": "Objektifitas penilaian harus dijaga sepanjang proses seleksi.",
+          "contoh_benar": "Objektivitas penilaian harus dijaga sepanjang proses seleksi."
+        },
+        {
+          "id": "EYD-084",
+          "pola": "subjektifitas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "subjektivitas"
+          ],
+          "penjelasan": "Akhiran serapan '-ivity' dibakukan menjadi '-ivitas' dengan konsonan 'v' (bukan '-ifitas'), sehingga bentuk bakunya adalah 'subjektivitas'.",
+          "contoh_salah": "Kritik ilmiah wajib meminimalkan subjektifitas penulis.",
+          "contoh_benar": "Kritik ilmiah wajib meminimalkan subjektivitas penulis."
+        },
+        {
+          "id": "EYD-085",
+          "pola": "sportifitas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sportivitas"
+          ],
+          "penjelasan": "Bentuk nomina abstrak dalam KBBI dari kata sifat 'sportif' berpola '-ivitas' dengan huruf 'v': 'sportivitas', bukan 'sportifitas'.",
+          "contoh_salah": "Seluruh peserta turnamen menjunjung tinggi sportifitas.",
+          "contoh_benar": "Seluruh peserta turnamen menjunjung tinggi sportivitas."
+        },
+        {
+          "id": "EYD-086",
+          "pola": "mengkonsumsi",
+          "asal_frasa": "EYD V & Tata Bahasa Baku Bahasa Indonesia (Peluluhan KTSP)",
+          "saran_pengganti": [
+            "mengonsumsi"
+          ],
+          "penjelasan": "Fonem awal 'k' pada kata dasar 'konsumsi' wajib luluh saat mendapat prefiks 'meng-' (peluluhan KTSP), menjadi 'mengonsumsi'.",
+          "contoh_salah": "Masyarakat disarankan mengkonsumsi air putih secara cukup.",
+          "contoh_benar": "Masyarakat disarankan mengonsumsi air putih secara cukup."
+        },
+        {
+          "id": "EYD-087",
+          "pola": "mempesona",
+          "asal_frasa": "EYD V & Tata Bahasa Baku Bahasa Indonesia (Peluluhan KTSP)",
+          "saran_pengganti": [
+            "memesona"
+          ],
+          "penjelasan": "Fonem awal 'p' pada kata dasar 'pesona' wajib luluh saat mendapat prefiks 'meng-' (peluluhan KTSP), menjadi 'memesona'.",
+          "contoh_salah": "Pemandangan alam pegunungan itu sangat mempesona wisatawan.",
+          "contoh_benar": "Pemandangan alam pegunungan itu sangat memesona wisatawan."
+        },
+        {
+          "id": "EYD-088",
+          "pola": "berfikir",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "berpikir"
+          ],
+          "penjelasan": "Kata dasar baku dalam KBBI adalah 'pikir' (bukan 'fikir'), sehingga bentuk berimbuhannya adalah 'berpikir'.",
+          "contoh_salah": "Mahasiswa dilatih untuk berfikir kritis dan sistematis.",
+          "contoh_benar": "Mahasiswa dilatih untuk berpikir kritis dan sistematis."
+        },
+        {
+          "id": "EYD-089",
+          "pola": "selebriti",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "selebritas"
+          ],
+          "penjelasan": "Akhiran serapan '-ity' dari 'celebrity' dibakukan menjadi '-itas' dalam KBBI, sehingga bentuk bakunya adalah 'selebritas'.",
+          "contoh_salah": "Sejumlah selebriti turut menghadiri acara amal tersebut.",
+          "contoh_benar": "Sejumlah selebritas turut menghadiri acara amal tersebut."
         }
       ]
     }
   },
-  "total_entri": 800
+  "total_entri": 810
 }
