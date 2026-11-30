@@ -60,7 +60,8 @@ Sub-kaidah domain Humanizer ID untuk **skripsi, tesis, disertasi, dan proposal r
 
 1. **Bab Metodologi & Hasil:** pertahankan kalimat pasif ilmiah (*Sampel diekstraksi...*, *Pengujian dilakukan...*), jangan diubah ke aktif personal (*kami mengekstraksi*), dan hindari kata ganti orang pertama (*saya, aku, kami*) pada paparan metode/analisis dengan subjek netral (*penelitian ini, bab ini, peneliti*) (`KTI-006`; Modul Karya Ilmiah Kelas XI Kemendikbud 2020).
 2. **Ragam Denotatif-Reproduktif (`KTI-005`):** pastikan seluruh istilah dan kalimat dalam karya ilmiah bermakna denotatif, lugas, bebas dari kiasan atau makna ganda sehingga pesan diterima pembaca persis sesuai maksud penulis (Modul Karya Ilmiah Kelas XI Kemendikbud 2020).
-3. **Bab Simpulan vs Saran:**
+3. **Kaidah Ragam Proposal, Makalah & LHO (`KTI-002`, `KTI-003`, `KTI-004`, `LHO-004`):** karya ilmiah wajib eksplisit dan denotatif (`KTI-002`); proposal memakai argumen persuasif terukur dan verba tindakan metodologis (`KTI-003`); makalah membatasi topik, memilah data primer vs sekunder, dan melewati swasunting sistematika (`KTI-004`); Laporan Hasil Observasi memakai verba pengelompokan (*terbagi menjadi, terdiri atas*), verba relasional definisi, dan deskripsi indrawi terukur (`LHO-004`).
+4. **Bab Simpulan vs Saran:**
    - **Simpulan** wajib menjawab butir rumusan masalah secara lugas berbasis angka/temuan bab Hasil, **tanpa** menambah data baru atau opini umum.
    - **Saran** khusus memuat keterbatasan teknis penelitian dan rekomendasi terukur bagi penelitian lanjutan atau pengguna sistem.
 3. **Rujukan Visual:** ubah penunjuk spasial semu (*tabel di bawah ini*, *grafik di atas*) menjadi nomor eksplisit (*Tabel 4.1*, *Gambar 3.2*) mengikuti konvensi bab kampus aktif.

@@ -40,6 +40,7 @@ Sub-kaidah domain Humanizer ID untuk surat dinas, nota dinas, surat edaran, sura
 
 1. **Pola:** `NIP.` (pakai titik), `a/n`, `An.`, `Plt:` atau garis bawah nama pejabat yang tidak konsisten → **Perbaikan:** `NIP 198501012010011001` (tanpa titik setelah NIP, tanpa spasi antar-blok jika mengikuti standar kepegawaian atau konsisten format instansi), `a.n.` (atas nama, huruf kecil dengan dua titik), `u.b.` (untuk beliau), `Plt.` (Pelaksana Tugas) — **Sebab:** singkatan resmi tata naskah dinas dibakukan secara ketat (`DIN-006`, `DIN-007`).
 2. **Pola:** frasa pewara tidak bernalar (*Waktu dan tempat kami persilakan*, *Untuk menyingkat waktu*, *Hadirin sekalian yang berbahagia*, *Dimohon berdiri* tanpa subjek jelas) → **Perbaikan:** *Kepada Bapak/Ibu [Nama], kami persilakan*, *Untuk menghemat waktu*, *Hadirin yang berbahagia*, *Hadirin dimohon berdiri* — **Sebab:** yang dipersilakan adalah orang/pembicara bukan *waktu dan tempat*, waktu dihemat bukan disingkat, dan *hadirin* sudah bermakna jamak (`PWR-001`, `PWR-002`, `PLE-001`).
+3. **Pola:** surat lamaran pekerjaan bernada memohon berlebihan/kurang bermartabat atau teks negosiasi/ceramah tanpa kesantunan tuturan seimbang (`SLM-003`, `KAO-003`) → **Perbaikan:** pada surat lamaran jaga nada sopan bermartabat, rincian identitas lengkap, serta lampiran terstruktur (`SLM-003`); pada negosiasi/ceramah gunakan pasangan tuturan santun, sapaan audiens tepat, dan verba persuasif terukur (`KAO-003`; Modul SMA Kemendikbud 2020).
 
 ```bash
 # Audit surat dinas atau naskah resmi instansi

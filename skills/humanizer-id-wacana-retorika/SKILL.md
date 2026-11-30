@@ -188,4 +188,12 @@ Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/
 1. **Pola:** paragraf melompat antaride tanpa konjungsi transisi yang logis → **Perbaikan:** pastikan satu gagasan pokok per paragraf yang ditopang kalimat pengembang terpadu dan transisi antarkalimat logis (`PRG-003`, Seri Penyuluhan Paragraf Badan Bahasa).
 2. **Pola:** ulasan kritik berupa pujian/celaan emosional tanpa kriteria (*sangat bagus sekali dan wajib dibaca*), atau esai opini tanpa penopang logis → **Perbaikan:** kritik wajib memakai penilaian evaluatif objektif berbasis kriteria analitis dan bukti tekstual (`KRT-001`); esai memadukan pernyataan persuasif, verba mental, konjungsi kausalitas, dan kata rujukan terukur (`KRT-002`; Modul Kritik Sastra & Esai Kelas XII Kemendikbud 2020).
 
+---
+
+### BY. Kohesi Paragraf, Argumentasi, Narasi Data & Retorika Lanjutan (`ARG-001`..`002`, `OPN-001`, `KOH-004`, `KOH-006`, `MBI-001`, `DBT-001`, `TBL-001`, `PRS-001`)
+
+1. **Pola:** satu paragraf memuat dua ide pokok (`ARG-001`), pencampuran deduksi-induksi tidak padu (`ARG-002`), atau penumpukan urutan sebab-akibat pada konjungsi antarkalimat (`OPN-001`) → **Perbaikan:** batasi satu ide pokok per paragraf, jaga alur deduksi/induksi yang konsisten, dan luruskan urutan sebab-akibat konjungsi antarkalimat.
+2. **Pola:** repetisi leksikal monoton subjek/objek >3 kali berturut-turut (`KOH-004`), pelesapan nomina inti tidak konsisten pada perincian koordinatif (`KOH-006`), atau penumpukan formulaik penanda kutipan *menurut ... sedangkan menurut ...* (`MBI-001`) → **Perbaikan:** variasikan pengacuan secara alami, samakan pola elipsis nomina inti dalam perincian, dan sintesiskan kutipan tanpa formula paralel berulang.
+3. **Pola:** sanggahan debat menyerang personal (*ad hominem*) (`DBT-001`), narasi tabel/grafik menyalin seluruh sel mentah (`TBL-001`), atau ajakan pidato persuasif tanpa fakta penopang (`PRS-001`) → **Perbaikan:** ajukan sanggahan debat berbasis data/argumen logis; narasikan tabel/grafik berurutan (judul → tren umum → angka puncak/terendah); dan topang ajakan persuasif (*mari, ayo, -lah*) dengan bukti serta pronomina inklusif *kita*.
+
 

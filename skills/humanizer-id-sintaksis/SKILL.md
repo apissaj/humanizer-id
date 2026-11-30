@@ -291,3 +291,10 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 ### CW. Penghubung Surat Dinas Kontaminatif `Maka dengan ini` (Karenisa dkk., Badan Bahasa 2025, hlm. 46–47)
 
 1. **Pola:** *Maka dengan ini kami mengharapkan...* / *Menindaklanjuti surat..., maka dengan ini kami...* → **Perbaikan:** *Oleh karena itu, kami mengharapkan...* / langsung *... kami ...* — **Sebab:** *maka dengan ini* merupakan penghubung antarkalimat surat dinas tidak baku (`DIN-010`).
+
+---
+
+### CX. Kelogisan Kalimat, Kopula, Pemasifan Objek Ganda & Konstruksi Buntung (`TBBX-002`, `CX-001`, `PT-003`..`004`, `SNT-002`, `KAO-001`)
+
+1. **Pola:** *Hal ini karena...* / *Hal tersebut karena...* di awal kalimat tanpa predikat verba (`KAO-001`) → **Perbaikan:** *Kondisi ini terjadi karena...* / *Hal ini disebabkan oleh...* — **Sebab:** konstruksi buntung tanpa predikat melanggar keefektifan kalimat (Modul SMA Kemendikbud 2020).
+2. **Pola:** gagasan ganda dalam satu kalimat (`PT-003`), ketaklogisan semantik (`PT-004`), tertukarnya kopula kategori *adalah* vs *merupakan* (`CX-001`), ketimpangan hierarki kata umum-khusus (`TBBX-002`), atau pemasifan keliru pada kalimat berobjek ganda resipien vs benefaktif (`SNT-002`) → **Perbaikan:** pecah gagasan ganda menjadi kalimat terpisah, pastikan subjek-predikat bernalar logis, bedakan definisi identitas (*adalah*) dari keanggotaan/bagian (*merupakan*), urutkan kata umum-khusus secara logis, dan pasifkan objek resipien/benefaktif sesuai aturan verba dwitransitif.
