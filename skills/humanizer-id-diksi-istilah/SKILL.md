@@ -214,3 +214,9 @@ Catatan penelitian (Kobak dkk., 2025): Studi 15,1 juta abstrak PubMed membuktika
 ### CU. Padanan Konten Digital & Wacana MABBIM/Kridalaksana (Siklus 35–36)
 
 - **Padanan tambahan (`glosarium-lintas-bidang.json` 178 → 180):** *content creator* → **pencipta konten / kreator konten** (*Buletin MABBIM* Vol. 15, 2024, hlm. 19; `jurnalistik_dan_media`); *tautology* → **tautologi** (Kridalaksana 1979, hlm. 40; `linguistik_dan_ilmu_bahasa`).
+
+---
+
+### PNA. Jenjang Penamaan & Tata Letak Dwibahasa (`PNA-001`, Pedoman Pengindonesiaan Nama dan Kata Asing 1995, hlm. 4–10)
+
+- **Penamaan badan usaha, kawasan & bangunan (`PNA-001`):** prioritaskan sumber penamaan secara berjenjang (bahasa Indonesia → bahasa daerah → serapan asing lazim yang ringkas). Jika nama Indonesia dan asing dipakai bersamaan, letakkan nama Indonesia di atas nama asing dengan huruf Latin lebih besar serta patuhi hukum DM untuk dua kata atau lebih (*Bank Alita*, bukan *Alita Bank*; pola MD hanya sah untuk kata majemuk padu satu kata klasik seperti *Adikarya* atau *Swakarsa*).

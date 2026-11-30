@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 58: Pedoman Pengindonesiaan Nama, Seri Pelatihan UKBI Ed. 2, & EYD V / KBBI (`860 -> 870` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-130`..`EYD-137` (regex aktif + autofix): `adpokat` → `advokat`, `ambulan` → `ambulans`, `disain` → `desain`, `higenis` → `higienis`, `rejim` → `rezim`, `tahayul` → `takhayul`, `tropi` → `trofi`, `varitas` → `varietas`.
+- **Pedoman Pusat/Badan Bahasa:**
+  - `PNA-001` (`[telaah]`) — tata letak dwibahasa (Indonesia di atas asing), jenjang sumber penamaan, dan hukum DM badan usaha/kawasan (`Pedoman Pengindonesiaan Nama dan Kata Asing`, 1995, hlm. 4–10).
+  - `SPU-001` (`[telaah]`) — pencegahan *dangling modifier* pada anak kalimat pembuka dan kesejajaran kelas kata perincian koordinatif (`Seri Pelatihan UKBI` Ed. 2, 2018, hlm. 18–22).
+- Referensi baru: `references/pedoman-penamaan-ukbi-eydv.md`.
+
 ### Siklus 57: Ketepatan Kalimat, Ketuntasan Paragraf, & EYD V / KBBI (`850 -> 860` kaidah)
 
 - **EYD V, KBBI & Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025):**

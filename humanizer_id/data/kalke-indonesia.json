@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 860
+    "total_entri": 870
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4492,6 +4492,30 @@
           "penjelasan": "Selain kesatuan dan kepaduan, paragraf efektif wajib memenuhi syarat kelengkapan/ketuntasan (semua informasi dan klasifikasi yang dituntut kalimat topik terjabarkan penuh), keruntutan (alur urutan waktu, tempat, khusus-umum, atau kausalitas yang sistematis), serta konsistensi sudut pandang penulis-pembaca (Suladi, Seri Penyuluhan Paragraf, 2019, hlm. 55-62).",
           "contoh_salah": "Ada tiga faktor keberhasilan riset ini, yaitu ketelitian metode dan ketersediaan data. Anda perlu menguji ulang sampel sebelum para pembaca menarik kesimpulan akhir.",
           "contoh_benar": "Ada dua faktor keberhasilan riset ini, yaitu ketelitian metode dan ketersediaan data. Peneliti perlu menguji ulang sampel secara berurutan sebelum pembaca menarik simpulan akhir."
+        },
+        {
+          "id": "PNA-001",
+          "pola": "[telaah] tata letak dwibahasa terbalik & pengabaian jenjang sumber penamaan badan usaha, kawasan, serta bangunan (nama asing di atas nama Indonesia atau kata majemuk dua kata berpola MD)",
+          "asal_frasa": "Pedoman Pengindonesiaan Nama dan Kata Asing (Jumariam, Meity T. Qodratillah, & C. Ruddyanto; Penanggung Jawab Hasan Alwi, Pusat Pembinaan dan Pengembangan Bahasa Depdikbud, 1995, ISBN 979-459-596-9, Bagian I Butir 4-5 hlm. 4-10)",
+          "saran_pengganti": [
+            "Prioritaskan sumber penamaan badan usaha, kawasan, dan bangunan secara berjenjang: (1) bahasa Indonesia, (2) bahasa daerah, dan (3) serapan asing lazim yang ringkas (hotel, mal, plaza, vila), kecuali cabang badan usaha luar negeri atau merek dagang berhak paten",
+            "Jika nama Indonesia dan nama asing dipakai bersamaan di ruang publik atau dokumen properti, tempatkan nama Indonesia di atas nama asing dengan huruf Latin lebih besar serta patuhi pola DM untuk gabungan dua kata atau lebih (mis. 'Bank Alita', bukan 'Alita Bank'; pola MD hanya sah untuk kata majemuk padu satu kata klasik seperti 'Adikarya' atau 'Swakarsa')"
+          ],
+          "penjelasan": "Penamaan badan usaha, kawasan, bangunan, serta papan nama publik wajib mendahulukan bahasa Indonesia baik dari segi sumber kosakata maupun tata letak dwibahasa (nama Indonesia di atas nama asing dengan huruf lebih besar) serta menjaga kesejajaran bentuk-makna dan hukum Diterangkan-Menerangkan (Pedoman Pengindonesiaan Nama dan Kata Asing, 1995, hlm. 4-10).",
+          "contoh_salah": "Brosur properti itu mencantumkan tajuk 'Bogor Lakeside / Tepian Danau Bogor' di samping gerbang utama 'Alita Bank'.",
+          "contoh_benar": "Brosur properti itu mencantumkan tajuk 'Tepian Danau Bogor' (dengan subjudul lebih kecil 'Bogor Lakeside') di samping gerbang utama 'Bank Alita'."
+        },
+        {
+          "id": "SPU-001",
+          "pola": "[telaah] ketaksinkronan subjek anak kalimat keterangan/aposisi dengan subjek induk kalimat (dangling modifier seperti 'Ketika berusia..., Anda...') dan ketaksejajaran kelas kata pada perincian koordinatif",
+          "asal_frasa": "Seri Pelatihan UKBI (Uji Kemahiran Berbahasa Indonesia) Edisi Kedua (Atikah Solihah dkk., Badan Pengembangan dan Pembinaan Bahasa Kemendikbud, 2018, ISBN 978-602-437-558-4, Seksi II Butir 11, 16, 22, & 24 hlm. 18-22)",
+          "saran_pengganti": [
+            "Samakan subjek pada anak kalimat keterangan waktu/aposisi pembuka dengan subjek induk kalimat yang mengikutinya atau hadirkan subjek eksplisit di anak kalimat (mis. '*Ketika berusia tiga tahun, Anda dapat mengajari anak Anda...' -> 'Ketika anak Anda berusia tiga tahun, Anda dapat mengajarinya...'; '*Sebagai negara kepulauan, spesies beragam dimiliki Indonesia' -> 'Sebagai negara kepulauan, Indonesia memiliki spesies beragam')",
+            "Sejajarkan kelas kata seluruh unsur perincian yang dihubungkan konjungsi koordinatif (mis. '*berperan dalam mendetoksifikasi dan pembersihan' -> 'berperan dalam pendetoksifikasian dan pembersihan') serta serasikan pelaku verba aktif kausatif (mis. '*menyarankan kepada si ibu untuk lahir' -> 'menyarankan kepada si ibu untuk melahirkan')"
+          ],
+          "penjelasan": "Dalam kalimat majemuk bertingkat maupun apositif, subjek anak kalimat pembuka yang dilesapkan wajib merujuk pada maujud yang sama dengan subjek induk kalimat aktifnya agar tidak menimbulkan salah rujuk pelaku (dangling modifier), sementara unsur koordinatif wajib setara kelas katanya (Seri Pelatihan UKBI Edisi Kedua, 2018, hlm. 18-22).",
+          "contoh_salah": "Sebagai negara kepulauan tropis terbesar, spesies beragam dimiliki Indonesia sehingga berperan dalam mendetoksifikasi dan pemulihan ekosistem.",
+          "contoh_benar": "Sebagai negara kepulauan tropis terbesar, Indonesia memiliki spesies beragam sehingga berperan dalam pendetoksifikasian dan pemulihan ekosistem."
         }
       ]
     },
@@ -10518,9 +10542,97 @@
           "penjelasan": "Gugus konsonan 'ch' pada 'technique'/'techniek' yang dilafalkan /k/ diserap menjadi huruf tunggal 'k' dalam EYD V dan KBBI (BSE 2008, hlm. 1473; Seri Penyuluhan Bentuk dan Pilihan Kata v2, 2025, hlm. 55), sehingga bentuk bakunya adalah 'teknik', bukan 'tekhnik'.",
           "contoh_salah": "Penelitian ini menerapkan tekhnik pengambilan sampel acak berstrata.",
           "contoh_benar": "Penelitian ini menerapkan teknik pengambilan sampel acak berstrata."
+        },
+        {
+          "id": "EYD-130",
+          "pola": "adpokat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "advokat"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 83, hlm. 71) menetapkan bahwa huruf 'v' pada unsur serapan dipertahankan sebagai 'v', sehingga serapan kata Belanda 'advocaat' dibakukan menjadi 'advokat' dalam KBBI (BSE 2008, hlm. 14-15), bukan 'adpokat'.",
+          "contoh_salah": "Terdakwa didampingi oleh seorang adpokat senior selama persidangan berlangsung.",
+          "contoh_benar": "Terdakwa didampingi oleh seorang advokat senior selama persidangan berlangsung."
+        },
+        {
+          "id": "EYD-131",
+          "pola": "ambulan",
+          "asal_frasa": "EYD V, PUPI, & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ambulans"
+          ],
+          "penjelasan": "Berdasarkan PUPI (Bab II.4.2.2) dan KBBI (BSE 2008, hlm. 52), akhiran serapan '-ance' pada 'ambulance' diserap menjadi '-ans' sehingga bentuk bakunya adalah 'ambulans' (mempertahankan huruf '-s' akhir), bukan 'ambulan'.",
+          "contoh_salah": "Rumah sakit itu mengerahkan dua unit ambulan untuk mengevakuasi korban kecelakaan.",
+          "contoh_benar": "Rumah sakit itu mengerahkan dua unit ambulans untuk mengevakuasi korban kecelakaan."
+        },
+        {
+          "id": "EYD-132",
+          "pola": "disain",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "desain"
+          ],
+          "penjelasan": "Penyerapan unsur asing dalam EYD V (Bab IV, hlm. 56) memprioritaskan bentuk tulis bahasa sumber daripada pelafalan Inggris, sehingga kata 'design' diserap menjadi 'desain' (KBBI BSE 2008, hlm. 346; juga 'mendesain', 'pendesainan'), bukan 'disain'.",
+          "contoh_salah": "Tim perancang sedang menyempurnakan disain antarmuka aplikasi layanan publik.",
+          "contoh_benar": "Tim perancang sedang menyempurnakan desain antarmuka aplikasi layanan publik."
+        },
+        {
+          "id": "EYD-133",
+          "pola": "higenis",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "higienis"
+          ],
+          "penjelasan": "Penyerapan unsur asing dari 'hygienisch'/'hygienic' mempertahankan deret vokal 'ie' pada suku kata kedua sehingga bentuk baku menurut KBBI (BSE 2008, hlm. 522) dan EYD V adalah 'higienis' (serta 'higiene'), bukan 'higenis'.",
+          "contoh_salah": "Pengolahan pangan di kantin sekolah wajib memenuhi standar penyajian yang higenis.",
+          "contoh_benar": "Pengolahan pangan di kantin sekolah wajib memenuhi standar penyajian yang higienis."
+        },
+        {
+          "id": "EYD-134",
+          "pola": "rejim",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rezim"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 94, hlm. 73) menetapkan bahwa huruf 'z' pada unsur serapan tetap ditulis 'z', sehingga kata 'regime' diserap menjadi 'rezim' dalam KBBI (BSE 2008, hlm. 1207), bukan 'rejim'.",
+          "contoh_salah": "Kajian sejarah politik itu membandingkan kebijakan fiskal pada dua rejim berbeda.",
+          "contoh_benar": "Kajian sejarah politik itu membandingkan kebijakan fiskal pada dua rezim berbeda."
+        },
+        {
+          "id": "EYD-135",
+          "pola": "tahayul",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "takhayul"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 45, hlm. 64) menetapkan bahwa huruf Arab kha diserap menjadi gabungan huruf 'kh', sehingga bentuk baku serapan 'takhayyul' dalam KBBI (BSE 2008, hlm. 1417) adalah 'takhayul', bukan 'tahayul'.",
+          "contoh_salah": "Pendekatan ilmiah mendorong masyarakat membedakan bukti empiris dari cerita tahayul.",
+          "contoh_benar": "Pendekatan ilmiah mendorong masyarakat membedakan bukti empiris dari cerita takhayul."
+        },
+        {
+          "id": "EYD-136",
+          "pola": "tropi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "trofi"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 57, hlm. 66) menetapkan bahwa gabungan huruf 'ph' pada unsur serapan menjadi 'f', sehingga serapan 'trophy' dalam KBBI (BSE 2008, hlm. 1547) dibakukan menjadi 'trofi', bukan 'tropi'.",
+          "contoh_salah": "Kontingen pelajar Indonesia membawa pulang tiga tropi dari olimpiade sains internasional.",
+          "contoh_benar": "Kontingen pelajar Indonesia membawa pulang tiga trofi dari olimpiade sains internasional."
+        },
+        {
+          "id": "EYD-137",
+          "pola": "varitas",
+          "asal_frasa": "EYD V, KBBI, & Seri Pelatihan UKBI Edisi Kedua (Solihah dkk., Badan Bahasa, 2018, hlm. 21)",
+          "saran_pengganti": [
+            "varietas"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 43, hlm. 64) menetapkan bahwa gabungan huruf 'ie' bahasa Latin tetap 'ie' dan mencontohkan langsung kata 'varietas' (KBBI BSE 2008, hlm. 1605; Seri Pelatihan UKBI Ed. 2, 2018, hlm. 21), bukan 'varitas'.",
+          "contoh_salah": "Balai penelitian pertanian merilis varitas padi unggul yang tahan terhadap kekeringan.",
+          "contoh_benar": "Balai penelitian pertanian merilis varietas padi unggul yang tahan terhadap kekeringan."
         }
       ]
     }
   },
-  "total_entri": 860
+  "total_entri": 870
 }

@@ -316,3 +316,9 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 ### DA. Ketepatan Modifikator, Amfiboli & Valensi Pasif Kalimat (`TKS-001`, Seri Penyuluhan Kalimat v2, Bab 8.1.2)
 
 1. **Pola:** frasa berantai taksa/amfiboli (*Rumah seniman yang antik itu*), salah letak pewatas adverbial, atau subjek penerima memakai pasif *-kan* (*Dosen diberikan anggaran*) → **Perbaikan:** urai modifikator berantai (*Rumah antik milik seniman itu*), letakkan pewatas dekat unsur yang diterangkan, dan bedakan pasif *-i* untuk penerima (*Dosen diberi anggaran*) dari *-kan* untuk objek yang diserahkan (*Anggaran diberikan kepada dosen*) (`TKS-001`, hlm. 63–68).
+
+---
+
+### DB. Sinkronisasi Subjek Anak Kalimat (*Dangling Modifier*) & Kesejajaran Koordinatif (`SPU-001`, Seri Pelatihan UKBI Ed. 2, hlm. 18–22)
+
+1. **Pola:** subjek anak kalimat pembuka keterangan/aposisi tidak merujuk subjek induk kalimat (*Sebagai negara kepulauan, spesies beragam dimiliki Indonesia* atau *Ketika berusia tiga tahun, Anda dapat mengajari...*) atau perincian koordinatif tidak sejajar kelas katanya (*mendetoksifikasi dan pembersihan*) → **Perbaikan:** samakan subjek anak kalimat dengan subjek induk aktif (*Sebagai negara kepulauan, Indonesia memiliki spesies beragam*) atau eksplisitkan subjeknya (*Ketika anak Anda berusia tiga tahun...*), serta sejajarkan kelas kata perincian (*pendetoksifikasian dan pembersihan*) (`SPU-001`, hlm. 18–22).
