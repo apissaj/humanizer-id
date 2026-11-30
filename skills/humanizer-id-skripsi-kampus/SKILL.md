@@ -64,7 +64,8 @@ Sub-kaidah domain Humanizer ID untuk **skripsi, tesis, disertasi, dan proposal r
 4. **Bab Simpulan vs Saran:**
    - **Simpulan** wajib menjawab butir rumusan masalah secara lugas berbasis angka/temuan bab Hasil, **tanpa** menambah data baru atau opini umum.
    - **Saran** khusus memuat keterbatasan teknis penelitian dan rekomendasi terukur bagi penelitian lanjutan atau pengguna sistem.
-3. **Rujukan Visual:** ubah penunjuk spasial semu (*tabel di bawah ini*, *grafik di atas*) menjadi nomor eksplisit (*Tabel 4.1*, *Gambar 3.2*) mengikuti konvensi bab kampus aktif.
+5. **Rujukan Visual:** ubah penunjuk spasial semu (*tabel di bawah ini*, *grafik di atas*) menjadi nomor eksplisit (*Tabel 4.1*, *Gambar 3.2*) mengikuti konvensi bab kampus aktif.
+6. **Anatomi Artikel Jurnal Ilmiah (`PJK-001`):** batasi judul maksimal 14 kata spesifik bermuatan kata kunci, tulis nama penulis tanpa gelar/pangkat/jabatan, susun abstrak 1 paragraf 150–200 kata tanpa sitasi/catatan kaki/akronim/rumus, dan rumuskan simpulan yang langsung menjawab rumusan masalah (bukan salin-ulang pembahasan) dengan proporsi IMRaD `10%–15%–10%–50%–15%` (*Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan*, Balitbang Kemendikbud, hlm. 1–4).
 
 ```bash
 # Audit bab skripsi dengan preset akademik dan konvensi kampus spesifik

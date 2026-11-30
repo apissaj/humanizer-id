@@ -220,3 +220,9 @@ Catatan penelitian (Kobak dkk., 2025): Studi 15,1 juta abstrak PubMed membuktika
 ### PNA. Jenjang Penamaan & Tata Letak Dwibahasa (`PNA-001`, Pedoman Pengindonesiaan Nama dan Kata Asing 1995, hlm. 4–10)
 
 - **Penamaan badan usaha, kawasan & bangunan (`PNA-001`):** prioritaskan sumber penamaan secara berjenjang (bahasa Indonesia → bahasa daerah → serapan asing lazim yang ringkas). Jika nama Indonesia dan asing dipakai bersamaan, letakkan nama Indonesia di atas nama asing dengan huruf Latin lebih besar serta patuhi hukum DM untuk dua kata atau lebih (*Bank Alita*, bukan *Alita Bank*; pola MD hanya sah untuk kata majemuk padu satu kata klasik seperti *Adikarya* atau *Swakarsa*).
+
+---
+
+### TSR. Pemilihan Sinonim, Label Ragam & Relasi Hiponimi (`TSR-001`, *Tesaurus Bahasa Indonesia Pusat Bahasa* 2008, hlm. vii, xi–xii)
+
+- **Saring label ragam & presisi hiponimi (`TSR-001`):** saat memvariasikan diksi, singkirkan sinonim berlabel `cak` (cakapan, mis. *cowok*) dan `ki` (kiasan, mis. *gelap* untuk *haram*, *mencoret* untuk *membatalkan*) dari tulisan resmi/ilmiah, serta jaga relasi hipernim–hiponim agar istilah teknis spesifik (mis. *bordir, kelim, obras* vs *jahit*) tidak kabur.

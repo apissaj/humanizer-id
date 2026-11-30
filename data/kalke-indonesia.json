@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 870
+    "total_entri": 880
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4516,6 +4516,19 @@
           "penjelasan": "Dalam kalimat majemuk bertingkat maupun apositif, subjek anak kalimat pembuka yang dilesapkan wajib merujuk pada maujud yang sama dengan subjek induk kalimat aktifnya agar tidak menimbulkan salah rujuk pelaku (dangling modifier), sementara unsur koordinatif wajib setara kelas katanya (Seri Pelatihan UKBI Edisi Kedua, 2018, hlm. 18-22).",
           "contoh_salah": "Sebagai negara kepulauan tropis terbesar, spesies beragam dimiliki Indonesia sehingga berperan dalam mendetoksifikasi dan pemulihan ekosistem.",
           "contoh_benar": "Sebagai negara kepulauan tropis terbesar, Indonesia memiliki spesies beragam sehingga berperan dalam pendetoksifikasian dan pemulihan ekosistem."
+        },
+        {
+          "id": "PJK-001",
+          "pola": "[telaah] ketakselarasan anatomi artikel jurnal ilmiah (judul >14 kata, identitas penulis bergelar, abstrak memuat sitasi/akronim/rumus, dan simpulan mengulang ringkasan pembahasan)",
+          "asal_frasa": "Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan (Badan Penelitian dan Pengembangan [Balitbang], Kementerian Pendidikan dan Kebudayaan RI, hlm. 1-4)",
+          "saran_pengganti": [
+            "Ringkas judul artikel menjadi maksimal 14 kata spesifik bermuatan kata kunci (tidak termasuk subjudul dan kata penghubung) serta tulis nama lengkap penulis tanpa gelar akademik, pangkat, atau jabatan struktural",
+            "Susun abstrak dalam satu paragraf mandiri sepanjang 150-200 kata (memuat tujuan, metode, hasil, dan kesimpulan) tanpa acuan/sitasi, catatan kaki, kutipan pustaka, singkatan/akronim tak terjabarkan, maupun informasi matematis",
+            "Rumuskan bagian Simpulan untuk menjawab langsung pertanyaan/permasalahan penelitian berdasarkan temuan analitis, bukan tulisan ulang dari pembahasan maupun sekadar ringkasan, serta jaga proporsi IMRaD (Pendahuluan 10%, Kajian Literatur 15%, Metode 10%, Hasil & Pembahasan 50%, Simpulan & Saran 15%)"
+          ],
+          "penjelasan": "Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan (Balitbang Kemendikbud, hlm. 1-4) menetapkan standar editorial artikel ilmiah terakreditasi: judul maksimal 14 kata, nama penulis bebas gelar/pangkat/jabatan, abstrak 1 paragraf 150-200 kata yang steril dari sitasi/akronim/rumus, serta simpulan yang langsung menjawab rumusan masalah tanpa menyalin ulang pembahasan.",
+          "contoh_salah": "Oleh Dr. Budi Santoso, M.Pd. Abstrak: Menurut Robinson (2009), skor KKM meningkat dengan rumus y = ax + b [1]. Simpulan: Seperti telah dibahas di atas, berikut ringkasan ulang seluruh tabel hasil penelitian ini.",
+          "contoh_benar": "Oleh Budi Santoso. Abstrak: Penelitian ini menganalisis peningkatan kompetensi literasi siswa melalui pembelajaran berbasis proyek di sekolah menengah. Simpulan: Pembelajaran berbasis proyek terbukti menjawab rumusan masalah pertama dengan menaikkan rata-rata skor literasi sebesar dua belas poin."
         }
       ]
     },
@@ -10630,9 +10643,109 @@
           "penjelasan": "EYD V (Bab IV Butir 43, hlm. 64) menetapkan bahwa gabungan huruf 'ie' bahasa Latin tetap 'ie' dan mencontohkan langsung kata 'varietas' (KBBI BSE 2008, hlm. 1605; Seri Pelatihan UKBI Ed. 2, 2018, hlm. 21), bukan 'varitas'.",
           "contoh_salah": "Balai penelitian pertanian merilis varitas padi unggul yang tahan terhadap kekeringan.",
           "contoh_benar": "Balai penelitian pertanian merilis varietas padi unggul yang tahan terhadap kekeringan."
+        },
+        {
+          "id": "EYD-138",
+          "pola": "akherat",
+          "asal_frasa": "EYD V, SK PUEBI 321/2021, & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "akhirat"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 40, hlm. 64) menetapkan bahwa harakat kasrah atau bunyi /i/ bahasa Arab diserap menjadi 'i', dan SK PUEBI 321/2021 (hlm. 57) mencontohkan langsung serapan 'akhirat' (KBBI BSE 2008, hlm. 28), bukan 'akherat'.",
+          "contoh_salah": "Pendidikan karakter menanamkan tanggung jawab moral untuk kehidupan dunia dan akherat.",
+          "contoh_benar": "Pendidikan karakter menanamkan tanggung jawab moral untuk kehidupan dunia dan akhirat."
+        },
+        {
+          "id": "EYD-139",
+          "pola": "biskwit",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "biskuit"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 80, hlm. 71) menetapkan bahwa gabungan huruf 'ui' pada unsur serapan tetap ditulis 'ui', sehingga serapan 'biscuit' dibakukan dalam KBBI (BSE 2008, hlm. 209) menjadi 'biskuit', bukan 'biskwit'.",
+          "contoh_salah": "Pabrik pangan itu memproduksi biskwit gandum berserat tinggi untuk ekspor.",
+          "contoh_benar": "Pabrik pangan itu memproduksi biskuit gandum berserat tinggi untuk ekspor."
+        },
+        {
+          "id": "EYD-140",
+          "pola": "ceritera",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cerita"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 283) merujuksilangkan bentuk takbaku 'ceritera' ke entri baku 'cerita' (demikian pula 'bercerita', 'menceritakan', dan 'pencerita').",
+          "contoh_salah": "Naskah drama tersebut mengadaptasi ceritera rakyat dari pesisir utara Jawa.",
+          "contoh_benar": "Naskah drama tersebut mengadaptasi cerita rakyat dari pesisir utara Jawa."
+        },
+        {
+          "id": "EYD-141",
+          "pola": "giji",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "gizi"
+          ],
+          "penjelasan": "EYD V (Bab IV Butir 94-95, hlm. 73) menetapkan bahwa huruf 'z' pada unsur serapan Arab tetap ditulis 'z', sehingga bentuk baku dalam KBBI (BSE 2008, hlm. 482) adalah 'gizi' (serta 'bergizi'), bukan 'giji'.",
+          "contoh_salah": "Program posyandu memantau asupan giji seimbang bagi balita di desa terpencil.",
+          "contoh_benar": "Program posyandu memantau asupan gizi seimbang bagi balita di desa terpencil."
+        },
+        {
+          "id": "EYD-142",
+          "pola": "isteri",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "istri"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 566) dan EYD V (hlm. 48, contoh 'suami-istri') tidak menyisipkan vokal 'e' di antara 't' dan 'r', sehingga penulisan yang benar adalah 'istri', bukan 'isteri'.",
+          "contoh_salah": "Pejabat daerah menghadiri upacara kenegaraan bersama isteri masing-masing.",
+          "contoh_benar": "Pejabat daerah menghadiri upacara kenegaraan bersama istri masing-masing."
+        },
+        {
+          "id": "EYD-143",
+          "pola": "kedele",
+          "asal_frasa": "EYD V, SK PUEBI 321/2021, & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kedelai"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 662) merujuksilangkan bentuk takbaku 'kedele' ke lema baku 'kedelai' dengan pelambangan diftong 'ai' di akhir kata (EYD V, hlm. 7; SK PUEBI 321/2021, hlm. 2).",
+          "contoh_salah": "Petani lokal meningkatkan produktivitas panen kedele untuk memenuhi pasokan industri tahu.",
+          "contoh_benar": "Petani lokal meningkatkan produktivitas panen kedelai untuk memenuhi pasokan industri tahu."
+        },
+        {
+          "id": "EYD-144",
+          "pola": "kendor",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kendur"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 687) merujuksilangkan bentuk takbaku 'kendor' ke lema baku 'kendur' (serta 'mengendur' dan 'mengendurkan').",
+          "contoh_salah": "Pengawasan mutu di lini produksi tidak boleh kendor menjelang masa panen raya.",
+          "contoh_benar": "Pengawasan mutu di lini produksi tidak boleh kendur menjelang masa panen raya."
+        },
+        {
+          "id": "EYD-145",
+          "pola": "mantera",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mantra"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 916) merujuksilangkan bentuk takbaku 'mantera' ke lema baku 'mantra' (serta 'memantrai' dan 'memantrakan') tanpa vokal sisipan 'e'.",
+          "contoh_salah": "Penelitian filologi itu mendokumentasikan naskah mantera pengobatan tradisional Nusantara.",
+          "contoh_benar": "Penelitian filologi itu mendokumentasikan naskah mantra pengobatan tradisional Nusantara."
+        },
+        {
+          "id": "TSR-001",
+          "pola": "[telaah] substitusi sinonim mekanis tanpa menyaring label ragam (cak/ki) dan ketepatan relasi hipernim-hiponim dalam tesaurus",
+          "asal_frasa": "Tesaurus Bahasa Indonesia Pusat Bahasa (Edisi Pertama; Dendy Sugono, Sugiyono, Yeyen Maryani, Meity Taqdir Qodratillah dkk., Pusat Bahasa Depdiknas, 2008, hlm. vii, xi-xii)",
+          "saran_pengganti": [
+            "Saat memvariasikan diksi agar tidak berulang, saring kata bersinonim berdasarkan label ragam: singkirkan lema berlabel 'cak' (cakapan sehari-hari, mis. 'cowok') dan 'ki' (kiasan, mis. 'gelap' untuk 'haram' atau 'mencoret' untuk 'membatalkan') dari tulisan resmi atau ilmiah",
+            "Perhatikan relasi hipernim (kata umum) dan hiponim (kata khusus, mis. 'jahit' vs hiponim 'bordir, jelujur, kelim, obras, tisik, sulam') agar variasi istilah tetap presisi sesuai cakupan makna teknis yang dimaksud"
+          ],
+          "penjelasan": "Tesaurus Bahasa Indonesia Pusat Bahasa (2008, hlm. vii, xi-xii) menegaskan bahwa deret sinonim dalam satu lema menghimpun kosakata lintas ragam (baku, cakapan 'cak', kiasan 'ki', kontemporer, arkais) sekaligus relasi hiponimi. Penggantian kata secara mekanis tanpa memeriksa keselarasan ragam dan ketepatan hiponim merusak ketakziman laras serta ketepatan semantis kalimat.",
+          "contoh_salah": "Dalam laporan audit tata kelola, panitia mencoret aturan yang dianggap gelap serta mengganti istilah bordir menjadi jahit umum agar terasa lebih luwes bagi para cowok pekerja.",
+          "contoh_benar": "Dalam laporan audit tata kelola, panitia membatalkan aturan yang dinilai ilegal serta mempertahankan istilah teknis bordir agar lebih tepat bagi para pekerja laki-laki."
         }
       ]
     }
   },
-  "total_entri": 870
+  "total_entri": 880
 }

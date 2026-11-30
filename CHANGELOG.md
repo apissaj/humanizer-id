@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 59: Tesaurus Pusat Bahasa, Pedoman Jurnal Dikbud, & EYD V / KBBI (`870 -> 880` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-138`..`EYD-145` (regex aktif + autofix): `akherat` → `akhirat`, `biskwit` → `biskuit`, `ceritera` → `cerita`, `giji` → `gizi`, `isteri` → `istri`, `kedele` → `kedelai`, `kendor` → `kendur`, `mantera` → `mantra`.
+- **Pedoman Pusat/Balitbang Kemendikbud:**
+  - `TSR-001` (`[telaah]`) — penyaringan label ragam (`cak`/`ki`) dan relasi hipernim-hiponim dalam variasi sinonim (`Tesaurus Bahasa Indonesia Pusat Bahasa`, 2008, hlm. vii, xi–xii).
+  - `PJK-001` (`[telaah]`) — anatomi artikel jurnal (judul ≤14 kata, penulis tanpa gelar, abstrak 150–200 kata steril sitasi/rumus, simpulan menjawab rumusan masalah; `Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan`, hlm. 1–4).
+- Referensi baru: `references/tesaurus-jurnal-dikbud-eydv.md`.
+
 ### Siklus 58: Pedoman Pengindonesiaan Nama, Seri Pelatihan UKBI Ed. 2, & EYD V / KBBI (`860 -> 870` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
