@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 54: Modul Teks Anekdot, Hikayat, & EYD V / KBBI Lanjutan (`820 -> 830` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-098`..`EYD-105` (regex aktif + autofix): `materai` → `meterai`, `telpon` → `telepon`, `intruksi` → `instruksi`, `omset` → `omzet`, `cidera` → `cedera`, `handal` → `andal`, `detergen` → `deterjen`, `musium` → `museum`.
+- **Modul SMA Kelas X Kemendikbud (2020):**
+  - `ANK-001` (`[telaah]`) — kaidah kebahasaan teks anekdot (peristiwa lampau, pertanyaan retoris, konjungsi temporal, verba aksi, dialog langsung).
+  - `HKY-001` (`[telaah]`) — batas pemakaian kata arkais hikayat (*hatta, syahdan, arkian, sebermula*) agar tidak masuk ke tulisan modern.
+- Referensi baru: `references/modul-anekdot-hikayat-eydv-2020.md`.
+
 ### Dukungan Audit Berkas Word (`.docx`) & LaTeX (`.tex`) Tanpa Dependensi Tambahan
 
 - **`humanizer_id/readers.py` & `humanizer_id/engine.py`:**

@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 820
+    "total_entri": 830
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4398,6 +4398,28 @@
           "penjelasan": "Kebahasaan novel membangun daya imajinasi melalui kosakata emotif, ekspresif, serta kata khusus (hiponim) yang lebih tajam daripada kata umum, sambil menjaga keseimbangan makna denotatif dan konotatif (Modul Isi dan Kebahasaan Novel Kelas XII, Kemendikbud, 2020).",
           "contoh_salah": "Ia membawa tas berwarna merah sambil merasa sangat sedih sekali melihat langit.",
           "contoh_benar": "Ia menjinjing ransel marun dengan dada sesak menatap langit kelabu."
+        },
+        {
+          "id": "ANK-001",
+          "pola": "[telaah] kaidah kebahasaan teks anekdot (peristiwa lampau, kalimat retoris penyindir, konjungsi temporal, verba aksi, dan dialog langsung)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas X: Struktur dan Kebahasaan Teks Anekdot (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Pertahankan kelugasan cerita peristiwa lampau, pertanyaan retoris yang menyindir secara tajam, konjungsi temporal, verba aksi, serta dialog langsung bertanda petik tanpa menjelaskan ulang kelucuan/sindiran secara kaku"
+          ],
+          "penjelasan": "Teks anekdot memadukan narasi peristiwa lampau, kalimat retoris, konjungsi temporal, kata kerja aksi, dan kalimat seru/perintah dalam dialog untuk menyampaikan kritik sosial secara halus dan mengena (Modul Teks Anekdot Kelas X, Kemendikbud, 2020).",
+          "contoh_salah": "Cerita ini lucu karena menyindir pejabat secara langsung dengan penjelasan panjang lebar di akhir.",
+          "contoh_benar": "Setelah mendengar jawaban itu, sang hakim hanya terdiam. \"Siapa yang berani menolak amplop setebal itu?\" gumamnya pelan."
+        },
+        {
+          "id": "HKY-001",
+          "pola": "[telaah] batas pemakaian kata arkais hikayat (hatta, syahdan, arkian, sebermula, maka ... pun) pada tulisan modern",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas X: Hikayat (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Pertahankan kata arkais dan konjungsi kronologis klasik (hatta, syahdan, sebermula, arkian) hanya saat mengutip/menganalisis hikayat Melayu klasik; pada tulisan modern ganti dengan konjungsi baku (lalu, setelah itu, kemudian)"
+          ],
+          "penjelasan": "Kata arkais dan konjungsi awal kalimat seperti 'hatta', 'syahdan', 'arkian', dan 'sebermula' merupakan ciri khas hikayat klasik untuk membangun latar masa lampau, namun terasa usang dan janggal bila disisipkan ke dalam esai, berita, atau naskah ilmiah modern (Modul Hikayat Kelas X, Kemendikbud, 2020).",
+          "contoh_salah": "Hatta, syahdan sistem autentikasi dua faktor pun diaktifkan pada server produksi.",
+          "contoh_benar": "Setelah itu, sistem autentikasi dua faktor diaktifkan pada server produksi."
         }
       ]
     },
@@ -10072,9 +10094,97 @@
           "penjelasan": "Akhiran serapan Yunani-Latin '-sis' dipertahankan dalam bentuk nomina baku 'sintesis' (selaras dengan 'analisis' dan 'hipotesis'), bukan 'sintesa'.",
           "contoh_salah": "Bab terakhir menyajikan sintesa temuan dari lima studi kasus.",
           "contoh_benar": "Bab terakhir menyajikan sintesis temuan dari lima studi kasus."
+        },
+        {
+          "id": "EYD-098",
+          "pola": "materai",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "meterai"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI adalah 'meterai' (suku pertama 'me-'), bukan 'materai'.",
+          "contoh_salah": "Surat perjanjian itu dibubuhi materai sepuluh ribu rupiah.",
+          "contoh_benar": "Surat perjanjian itu dibubuhi meterai sepuluh ribu rupiah."
+        },
+        {
+          "id": "EYD-099",
+          "pola": "telpon",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "telepon"
+          ],
+          "penjelasan": "Penyerapan 'telephone' dalam KBBI mempertahankan vokal sisipan 'e' menjadi 'telepon', bukan 'telpon'.",
+          "contoh_salah": "Cantumkan nomor telpon yang aktif pada formulir pendaftaran.",
+          "contoh_benar": "Cantumkan nomor telepon yang aktif pada formulir pendaftaran."
+        },
+        {
+          "id": "EYD-100",
+          "pola": "intruksi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "instruksi"
+          ],
+          "penjelasan": "Gugus konsonan '-str-' pada 'instruction' wajib dipertahankan menjadi 'instruksi', bukan 'intruksi'.",
+          "contoh_salah": "Operator menjalankan intruksi sesuai prosedur operasional baku.",
+          "contoh_benar": "Operator menjalankan instruksi sesuai prosedur operasional baku."
+        },
+        {
+          "id": "EYD-101",
+          "pola": "omset",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "omzet"
+          ],
+          "penjelasan": "Kata serapan Belanda 'omzet' dibakukan dalam KBBI dengan huruf 'z', bukan 'omset'.",
+          "contoh_salah": "Omset penjualan kuartal ketiga meningkat sebesar 14%.",
+          "contoh_benar": "Omzet penjualan kuartal ketiga meningkat sebesar 14%."
+        },
+        {
+          "id": "EYD-102",
+          "pola": "cidera",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cedera"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI untuk luka/cacat adalah 'cedera' (vokal 'e'), bukan 'cidera'.",
+          "contoh_salah": "Atlet tersebut mengalami cidera lutut saat pemanasan.",
+          "contoh_benar": "Atlet tersebut mengalami cedera lutut saat pemanasan."
+        },
+        {
+          "id": "EYD-103",
+          "pola": "handal",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "andal"
+          ],
+          "penjelasan": "Kata dasar baku dalam KBBI adalah 'andal' (tanpa 'h' awal), demikian pula turunannya 'keandalan' dan 'mengandalkan'.",
+          "contoh_salah": "Sistem basis data terdistribusi ini terbukti handal pada beban puncak.",
+          "contoh_benar": "Sistem basis data terdistribusi ini terbukti andal pada beban puncak."
+        },
+        {
+          "id": "EYD-104",
+          "pola": "detergen",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "deterjen"
+          ],
+          "penjelasan": "Penyerapan 'detergent' dalam KBBI menggunakan huruf 'j' menjadi 'deterjen', bukan 'detergen'.",
+          "contoh_salah": "Limbah detergen rumah tangga memicu eutrofikasi sungai.",
+          "contoh_benar": "Limbah deterjen rumah tangga memicu eutrofikasi sungai."
+        },
+        {
+          "id": "EYD-105",
+          "pola": "musium",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "museum"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI mempertahankan vokal 'e' menjadi 'museum', bukan 'musium'.",
+          "contoh_salah": "Koleksi manuskrip tersebut disimpan di musium nasional.",
+          "contoh_benar": "Koleksi manuskrip tersebut disimpan di museum nasional."
         }
       ]
     }
   },
-  "total_entri": 820
+  "total_entri": 830
 }
