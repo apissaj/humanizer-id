@@ -13,3 +13,5 @@ Setiap kali melakukan siklus bedah buku / modul resmi dan menambahkan kaidah bar
 4. **Verifikasi & Sinkronisasi Lokal:**
    - Jalankan `python work/status.py`, `python tests/test_benchmark.py`, dan `pytest -q`.
    - Commit, `git push origin main`, dan sinkronkan skill lokal Antigravity via `humanizer_id.installer.install`.
+5. **Saat Rilis Versi Baru (`vX.Y.Z`):**
+   - Push tag `git push origin vX.Y.Z` (memicu PyPI) **dan** terbitkan catatan rilis di GitHub lewat `gh release create vX.Y.Z ... --latest` agar halaman Releases GitHub selalu sinkron dengan PyPI.
