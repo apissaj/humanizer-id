@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 850
+    "total_entri": 860
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4468,6 +4468,30 @@
           "penjelasan": "Penyusunan paragraf argumentatif dan ilmiah menuntut keabsahan pernalaran induktif (analogi esensial, generalisasi memadai, kausalitas akurat) serta pernalaran deduktif (silogisme kategorik/hipotesis/alternatif bertalian term penengah dan entimem yang logis) (Suladi, Seri Penyuluhan Paragraf, 2019, hlm. 107-118).",
           "contoh_salah": "Dua responden di kelurahan itu menyukai layanan daring, jadi seluruh penduduk kota pasti setuju menghapus loket tatap muka.",
           "contoh_benar": "Survei terhadap 420 responden lintas kecamatan menunjukkan 78% warga memilih layanan daring, sedangkan 22% lainnya masih memerlukan loket tatap muka."
+        },
+        {
+          "id": "TKS-001",
+          "pola": "[telaah] ketaksaan modifikator frasa berantai (amfiboli seperti 'Rumah seniman yang antik itu'), salah letak pewatas adverbial, dan kekeliruan subjek penerima pada verba pasif '-kan' ('*Dosen diberikan anggaran' alih-alih 'Dosen diberi anggaran' / 'Anggaran diberikan kepada dosen')",
+          "asal_frasa": "Seri Penyuluhan Bahasa Indonesia: Kalimat (Wawan Prihartono, S.S.T. Wisnu Sasangka, & M. Rival Fedrian, Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen, 2025, Bab VIII subbab 8.1.2 Ketepatan, hlm. 63-68)",
+          "saran_pengganti": [
+            "Urai frasa nomina berantai yang bermakna ganda dengan penanda kepemilikan atau anak kalimat eksplisit (mis. '*Rumah seniman yang antik itu' -> 'Rumah antik milik seniman itu') dan letakkan pewatas adverbial langsung di dekat unsur yang diterangkan",
+            "Bedakan valensi pasif '-i' (subjek penerima: 'Dosen diberi anggaran') dari pasif '-kan' (subjek objek yang diserahkan: 'Anggaran diberikan kepada dosen'), serta pecah keterangan klausa subordinatif bersayap menjadi kalimat atau ayat terpisah"
+          ],
+          "penjelasan": "Ketepatan kalimat efektif mensyaratkan penempatan kata dan pilihan afiks verba pasif yang jitu agar terhindar dari ketaksaan makna (amfiboli) pada frasa nomina berpewatas, pewatas adverbial, keterangan bersayap dalam pasal/aturan, maupun subjek penerima verba '-kan' (Seri Penyuluhan Kalimat v2, 2025, Bab 8.1.2 hlm. 63-68).",
+          "contoh_salah": "Dosen yang meneliti bidang langka diberikan fasilitas khusus, sementara rumah seniman yang antik itu baru dapat dijual bulan depan.",
+          "contoh_benar": "Dosen yang meneliti bidang langka diberi fasilitas khusus, sementara rumah antik milik seniman itu baru dapat dijual pada bulan depan."
+        },
+        {
+          "id": "KTT-001",
+          "pola": "[telaah] ketuntasan pengembangan & klasifikasi gagasan utama, keruntutan alur urutan paragraf (kronologis/spasial/umum-khusus/sebab-akibat), dan konsistensi sudut pandang penulis-pembaca dalam paragraf",
+          "asal_frasa": "Paragraf: Buku Seri Penyuluhan Bahasa Indonesia (Suladi, Badan Pengembangan Bahasa dan Perbukuan Kemendikbud, 2019, Bab 1 subbab 1.4.3-1.4.5, hlm. 55-62)",
+          "saran_pengganti": [
+            "Tuntaskan seluruh rincian atau klasifikasi yang dijanjikan kalimat topik (mis. jika menyebut 'tiga faktor', uraikan ketiganya secara lengkap) serta susun kalimat pengembang mengikuti satu pola urutan sistematis (kronologis, spasial, umum-khusus, atau sebab-akibat) tanpa melompat",
+            "Pertahankan satu sudut pandang penulis dan penyapaan pembaca yang konsisten di dalam paragraf/bagian (mis. ajeg memakai pelibatan 'kita'/'Anda' atau ragam netral 'penulis'/'pembaca', tanpa berganti di tengah paragraf)"
+          ],
+          "penjelasan": "Selain kesatuan dan kepaduan, paragraf efektif wajib memenuhi syarat kelengkapan/ketuntasan (semua informasi dan klasifikasi yang dituntut kalimat topik terjabarkan penuh), keruntutan (alur urutan waktu, tempat, khusus-umum, atau kausalitas yang sistematis), serta konsistensi sudut pandang penulis-pembaca (Suladi, Seri Penyuluhan Paragraf, 2019, hlm. 55-62).",
+          "contoh_salah": "Ada tiga faktor keberhasilan riset ini, yaitu ketelitian metode dan ketersediaan data. Anda perlu menguji ulang sampel sebelum para pembaca menarik kesimpulan akhir.",
+          "contoh_benar": "Ada dua faktor keberhasilan riset ini, yaitu ketelitian metode dan ketersediaan data. Peneliti perlu menguji ulang sampel secara berurutan sebelum pembaca menarik simpulan akhir."
         }
       ]
     },
@@ -10406,9 +10430,97 @@
           "penjelasan": "Fonem 'f' pada serapan Arab dipertahankan dalam EYD V dan KBBI menjadi 'daftar' (serta 'mendaftar' dan 'pendaftaran'), bukan 'daptar'.",
           "contoh_salah": "Panitia memeriksa daptar hadir peserta sebelum sidang pleno dimulai.",
           "contoh_benar": "Panitia memeriksa daftar hadir peserta sebelum sidang pleno dimulai."
+        },
+        {
+          "id": "EYD-122",
+          "pola": "amandemen",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "amendemen"
+          ],
+          "penjelasan": "Penyerapan dari bahasa Belanda 'amendement' dan Inggris 'amendment' dibakukan dalam KBBI (edisi BSE 2008, hlm. 48, 52) menjadi 'amendemen' dengan vokal 'e' pada suku kedua, bukan 'amandemen'.",
+          "contoh_salah": "Rancangan amandemen peraturan daerah itu dibahas dalam rapat paripurna.",
+          "contoh_benar": "Rancangan amendemen peraturan daerah itu dibahas dalam rapat paripurna."
+        },
+        {
+          "id": "EYD-123",
+          "pola": "kementrian",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kementerian"
+          ],
+          "penjelasan": "Kata dasar baku dalam KBBI adalah 'menteri' (bukan 'mentri'), sehingga konfiks 'ke-...-an' membentuk 'kementerian' (KBBI BSE 2008, hlm. 943), bukan 'kementrian'.",
+          "contoh_salah": "Kementrian terkait menerbitkan petunjuk teknis pelaksanaan anggaran.",
+          "contoh_benar": "Kementerian terkait menerbitkan petunjuk teknis pelaksanaan anggaran."
+        },
+        {
+          "id": "EYD-124",
+          "pola": "konfrensi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "konferensi"
+          ],
+          "penjelasan": "Penyerapan 'conference' dalam KBBI (BSE 2008, hlm. 746) dan EYD V mempertahankan vokal sisipan 'e' sebelum 'r' menjadi 'konferensi', bukan 'konfrensi'.",
+          "contoh_salah": "Makalah tersebut dipresentasikan pada konfrensi internasional tahunan.",
+          "contoh_benar": "Makalah tersebut dipresentasikan pada konferensi internasional tahunan."
+        },
+        {
+          "id": "EYD-125",
+          "pola": "kwalifikasi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kualifikasi"
+          ],
+          "penjelasan": "Sesuai kaidah penyesuaian gugus 'qu' menjadi 'ku' dalam EYD V dan KBBI (BSE 2008, hlm. 763), bentuk bakunya adalah 'kualifikasi', bukan 'kwalifikasi'.",
+          "contoh_salah": "Pelamar wajib memenuhi kwalifikasi akademik yang dipersyaratkan.",
+          "contoh_benar": "Pelamar wajib memenuhi kualifikasi akademik yang dipersyaratkan."
+        },
+        {
+          "id": "EYD-126",
+          "pola": "realita",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "realitas"
+          ],
+          "penjelasan": "Akhiran serapan '-iteit' / '-ity' pada 'realiteit'/'reality' dibakukan menjadi '-itas' dalam KBBI (BSE 2008, hlm. 1179), sehingga bentuk bakunya adalah 'realitas', bukan 'realita'.",
+          "contoh_salah": "Kebijakan publik harus berpijak pada realita sosial di lapangan.",
+          "contoh_benar": "Kebijakan publik harus berpijak pada realitas sosial di lapangan."
+        },
+        {
+          "id": "EYD-127",
+          "pola": "rohaniawan",
+          "asal_frasa": "EYD V, KBBI, & Seri Penyuluhan Bentuk dan Pilihan Kata v2 (Mustakim dkk., Badan Bahasa, 2025, hlm. 24)",
+          "saran_pengganti": [
+            "rohaniwan"
+          ],
+          "penjelasan": "Pembentukan nomina pelaku dari dasar 'rohani' dan akhiran '-wan' berlangsung langsung tanpa sisipan '-a-', menghasilkan bentuk baku 'rohaniwan' (KBBI BSE 2008, hlm. 1216; Seri Penyuluhan Bentuk dan Pilihan Kata v2, 2025, hlm. 24), bukan 'rohaniawan'.",
+          "contoh_salah": "Sejumlah rohaniawan lintas agama menghadiri forum dialog kebangsaan.",
+          "contoh_benar": "Sejumlah rohaniwan lintas agama menghadiri forum dialog kebangsaan."
+        },
+        {
+          "id": "EYD-128",
+          "pola": "tahta",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "takhta"
+          ],
+          "penjelasan": "Unsur serapan bahasa Arab-Persia mempertahankan gabungan konsonan 'kh' dalam EYD V dan KBBI (BSE 2008, hlm. 1413, 1418) menjadi 'takhta' (serta 'bertakhta'), bukan 'tahta'.",
+          "contoh_salah": "Naskah babad itu mengisahkan perebutan tahta pada abad ketujuh belas.",
+          "contoh_benar": "Naskah babad itu mengisahkan perebutan takhta pada abad ketujuh belas."
+        },
+        {
+          "id": "EYD-129",
+          "pola": "tekhnik",
+          "asal_frasa": "EYD V, KBBI, & Seri Penyuluhan Bentuk dan Pilihan Kata v2 (Mustakim dkk., Badan Bahasa, 2025, hlm. 55)",
+          "saran_pengganti": [
+            "teknik"
+          ],
+          "penjelasan": "Gugus konsonan 'ch' pada 'technique'/'techniek' yang dilafalkan /k/ diserap menjadi huruf tunggal 'k' dalam EYD V dan KBBI (BSE 2008, hlm. 1473; Seri Penyuluhan Bentuk dan Pilihan Kata v2, 2025, hlm. 55), sehingga bentuk bakunya adalah 'teknik', bukan 'tekhnik'.",
+          "contoh_salah": "Penelitian ini menerapkan tekhnik pengambilan sampel acak berstrata.",
+          "contoh_benar": "Penelitian ini menerapkan teknik pengambilan sampel acak berstrata."
         }
       ]
     }
   },
-  "total_entri": 850
+  "total_entri": 860
 }

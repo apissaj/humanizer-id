@@ -310,3 +310,9 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 ### CZ. Keserasian Makna Semantis & Bentuk Kalimat (`SRS-001`, Seri Penyuluhan Kalimat v2, Bab III)
 
 1. **Pola:** pelaku noninsani pada verba insani, konstruksi pragmatis taksa (*Yang merokok harap dimatikan*), kalimat tulis nirpredikat (*Rapat secara periodik*), atau pronomina tunggal untuk anteseden jamak (*Banyak peserta mengeluh sehingga dia...*) → **Perbaikan:** selaraskan fitur semantis pelaku-verba (*Rokok harap dimatikan*), lengkapi subjek-predikat utuh (*Rapat dilakukan secara periodik*), dan gunakan pronomina jamak *mereka* untuk anteseden jamak (`SRS-001`, hlm. 10–12).
+
+---
+
+### DA. Ketepatan Modifikator, Amfiboli & Valensi Pasif Kalimat (`TKS-001`, Seri Penyuluhan Kalimat v2, Bab 8.1.2)
+
+1. **Pola:** frasa berantai taksa/amfiboli (*Rumah seniman yang antik itu*), salah letak pewatas adverbial, atau subjek penerima memakai pasif *-kan* (*Dosen diberikan anggaran*) → **Perbaikan:** urai modifikator berantai (*Rumah antik milik seniman itu*), letakkan pewatas dekat unsur yang diterangkan, dan bedakan pasif *-i* untuk penerima (*Dosen diberi anggaran*) dari *-kan* untuk objek yang diserahkan (*Anggaran diberikan kepada dosen*) (`TKS-001`, hlm. 63–68).

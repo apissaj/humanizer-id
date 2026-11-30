@@ -202,4 +202,10 @@ Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/
 
 1. **Pola:** analogi dangkal tanpa kesamaan ciri esensial, generalisasi prematur tanpa sampel representatif (*Dua responden setuju, jadi seluruh kota setuju*), atau silogisme tanpa term penengah yang bertaut → **Perbaikan:** pastikan analogi bertumpu pada ciri esensial, generalisasi ditopang fakta/sampel memadai, kausalitas sahih, silogisme menautkan premis mayor-minor lewat term penengah konsisten, dan entimem hanya melesapkan premis yang sudah pasti (`PNL-001`, Suladi 2019, hlm. 107–118).
 
+---
+
+### CA. Kelengkapan-Ketuntasan, Keruntutan Urutan & Konsistensi Sudut Pandang Paragraf (`KTT-001`, Seri Penyuluhan Paragraf, Bab 1.4.3–1.4.5)
+
+1. **Pola:** jumlah rincian tidak cocok dengan janji kalimat topik (*tiga faktor* hanya dijelaskan dua), alur urutan melompat, atau berganti sudut pandang (*Anda* → *para pembaca*) di tengah paragraf → **Perbaikan:** tuntaskan seluruh klasifikasi yang dijanjikan, ikuti satu pola urutan sistematis (kronologis/spasial/umum-khusus/sebab-akibat), dan jaga konsistensi sudut pandang penulis-pembaca (`KTT-001`, Suladi 2019, hlm. 55–62).
+
 

@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 57: Ketepatan Kalimat, Ketuntasan Paragraf, & EYD V / KBBI (`850 -> 860` kaidah)
+
+- **EYD V, KBBI & Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025):**
+  - `EYD-122`..`EYD-129` (regex aktif + autofix): `amandemen` → `amendemen`, `kementrian` → `kementerian`, `konfrensi` → `konferensi`, `kwalifikasi` → `kualifikasi`, `realita` → `realitas`, `rohaniawan` → `rohaniwan`, `tahta` → `takhta`, `tekhnik` → `teknik`.
+- **Seri Penyuluhan Bahasa Indonesia (Badan Bahasa):**
+  - `TKS-001` (`[telaah]`) — ketaksaan modifikator frasa berantai (amfiboli), pewatas adverbial, dan valensi pasif `-i` vs `-kan` (`Seri Penyuluhan Kalimat` v2, 2025, Bab 8.1.2 hlm. 63–68).
+  - `KTT-001` (`[telaah]`) — ketuntasan pengembangan gagasan, keruntutan urutan paragraf, dan konsistensi sudut pandang (`Seri Penyuluhan Paragraf`, Suladi 2019, Bab 1.4.3–1.4.5 hlm. 55–62).
+- Referensi baru: `references/seri-penyuluhan-ketepatan-ketuntasan-eydv.md`.
+
 ### Siklus 56: Seri Penyuluhan Kalimat/Paragraf (Keserasian & Pernalaran) & EYD V / KBBI (`840 -> 850` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
