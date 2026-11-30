@@ -4,6 +4,17 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+## [2.6.0] - 2026-11-30
+
+### Siklus 55: Modul Puisi, Seri Penyuluhan Kalimat, & EYD V / KBBI (`830 -> 840` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-106`..`EYD-113` (regex aktif + autofix): `jendral` → `jenderal`, `konsleting` → `korsleting`, `mubadzir` → `mubazir`, `netto` → `neto`, `perioda` → `periode`, `rejeki` → `rezeki`, `anugrah` → `anugerah`, `hapal` → `hafal`.
+- **Modul Puisi Kelas X (Kemendikbud, 2020) & Seri Penyuluhan Kalimat (Badan Bahasa):**
+  - `PSI-001` (`[telaah]`) — kaidah struktur & kebahasaan puisi serta larangan gaya puitis dalam prosa informatif/ilmiah.
+  - `KLM-001` (`[telaah]`) — kemasan informasi kalimat (lama→baru, topikalisasi nomina takrif) dan pengingkaran baku `tidak` vs `bukan`.
+- Referensi baru: `references/modul-puisi-kalimat-eydv-2020.md`.
+
 ### Fitur Akademik: `--cek-sitasi`, `--score`, dan `--json` (`humanizer_id/academic.py`)
 
 - **`--cek-sitasi`:** Mengaudit konsistensi sitasi *in-text* (`(Nama, 2022)`, `Nama (2022)`) terhadap bagian `Daftar Pustaka / Referensi`, mendeteksi sitasi hilang, entri tak dikutip, serta campur-aduk `et al.` vs `dkk.`.

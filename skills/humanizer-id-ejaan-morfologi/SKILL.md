@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-ejaan-morfologi
 description: Use when fixing ejaan, morfologi, dan bentuk baku Indonesia.
-version: 2.5.0
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -356,7 +356,7 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 
 ---
 
-### CY. Pembakuan EYD V, KBBI & Peluluhan KTSP Lanjutan (`EYD-077`..`EYD-097`, Siklus 51–53)
+### CY. Pembakuan EYD V, KBBI & Peluluhan KTSP Lanjutan (`EYD-077`..`EYD-113`, Siklus 51–55)
 
-1. **Pola:** serapan dan ejaan tidak baku (*otentik*, *nomer*, *suri tauladan*, *tekhnologi*, *ma'af*, *barbekyu*, *objektifitas*, *subjektifitas*, *sportifitas*, *berfikir*, *selebriti*, *kadaluarsa*, *komersil*, *konsekwensi*, *milyar*, *moderen*, *penasehat*, *seksama*, *sintesa*, *responsip*, *ksatria*, *materai*, *telpon*, *intruksi*, *omset*, *cidera*, *handal*, *detergen*, *musium*) → **Perbaikan:** *autentik*, *nomor*, *suri teladan*, *teknologi*, *maaf*, *barbeku*, *objektivitas*, *subjektivitas*, *sportivitas*, *berpikir*, *selebritas*, *kedaluwarsa*, *komersial*, *konsekuensi*, *miliar*, *modern*, *penasihat*, *saksama*, *sintesis*, *responsif*, *kesatria*, *meterai*, *telepon*, *instruksi*, *omzet*, *cedera*, *andal*, *deterjen*, *museum* (`EYD-077`..`085`, `EYD-088`..`105`, `SJR-002`; EYD V & KBBI Badan Bahasa).
+1. **Pola:** serapan dan ejaan tidak baku (*otentik*, *nomer*, *suri tauladan*, *tekhnologi*, *ma'af*, *barbekyu*, *objektifitas*, *subjektifitas*, *sportifitas*, *berfikir*, *selebriti*, *kadaluarsa*, *komersil*, *konsekwensi*, *milyar*, *moderen*, *penasehat*, *seksama*, *sintesa*, *responsip*, *ksatria*, *materai*, *telpon*, *intruksi*, *omset*, *cidera*, *handal*, *detergen*, *musium*, *jendral*, *konsleting*, *mubadzir*, *netto*, *perioda*, *rejeki*, *anugrah*, *hapal*) → **Perbaikan:** *autentik*, *nomor*, *suri teladan*, *teknologi*, *maaf*, *barbeku*, *objektivitas*, *subjektivitas*, *sportivitas*, *berpikir*, *selebritas*, *kedaluwarsa*, *komersial*, *konsekuensi*, *miliar*, *modern*, *penasihat*, *saksama*, *sintesis*, *responsif*, *kesatria*, *meterai*, *telepon*, *instruksi*, *omzet*, *cedera*, *andal*, *deterjen*, *museum*, *jenderal*, *korsleting*, *mubazir*, *neto*, *periode*, *rezeki*, *anugerah*, *hafal* (`EYD-077`..`085`, `EYD-088`..`113`, `SJR-002`; EYD V & KBBI Badan Bahasa).
 2. **Pola:** gagal luluh KTSP pada kata dasar berawalan *k-*/*p-* (*mengkonsumsi*, *mempesona*) → **Perbaikan:** *mengonsumsi*, *memesona* (`EYD-086`, `EYD-087`; EYD V & TBBBI).

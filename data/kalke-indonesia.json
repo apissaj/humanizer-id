@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "metadata": {
     "title": "Kamus Terbuka Kalke, Verba Ringan, & Kaidah Baku Bahasa Indonesia (EYD V & TBBBI)",
-    "version": "2.5.0",
+    "version": "2.6.0",
     "license": "MIT",
     "author": "Hafizh Muzani (apissaj)",
     "repository": "https://github.com/apissaj/humanizer-id",
@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 830
+    "total_entri": 840
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4420,6 +4420,30 @@
           "penjelasan": "Kata arkais dan konjungsi awal kalimat seperti 'hatta', 'syahdan', 'arkian', dan 'sebermula' merupakan ciri khas hikayat klasik untuk membangun latar masa lampau, namun terasa usang dan janggal bila disisipkan ke dalam esai, berita, atau naskah ilmiah modern (Modul Hikayat Kelas X, Kemendikbud, 2020).",
           "contoh_salah": "Hatta, syahdan sistem autentikasi dua faktor pun diaktifkan pada server produksi.",
           "contoh_benar": "Setelah itu, sistem autentikasi dua faktor diaktifkan pada server produksi."
+        },
+        {
+          "id": "PSI-001",
+          "pola": "[telaah] kaidah kebahasaan & struktur puisi (pemadatan diksi, bahasa kias, rima/irama, suasana-tema-makna tersirat, dan jeda pembacaan / vs //)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas X: Puisi KD 3.16 & 4.16 (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Pada penulisan/telaah puisi: padatkan gagasan lewat diksi spesifik, citraan, bahasa kias, dan makna tersirat alih-alih penjelasan prosaik gamblang; gunakan tanda jeda pendek (/) antarfrasa dan jeda panjang (//) pada akhir klausa/kalimat",
+            "Pada prosa informatif/ilmiah: hindari menyisipkan larik puitis, rima paksaan, atau majas berbunga-bunga yang mengaburkan kejelasan denotatif"
+          ],
+          "penjelasan": "Puisi memadatkan unsur bahasa melalui diksi, bahasa kias, rima, dan irama untuk membangun suasana, tema, dan makna tersirat (Modul Puisi Kelas X, Kemendikbud, 2020, hlm. 6-18). Sebaliknya, gaya puitis tidak semestinya dicampur ke dalam laporan atau artikel ilmiah yang menuntut ketepatan makna lugas.",
+          "contoh_salah": "Sistem server ini bak rembulan sunyi yang menari di pelukan malam demi menjaga data pengguna tetap abadi.",
+          "contoh_benar": "Server cadangan ini menyalin data setiap malam agar arsip pengguna tetap aman."
+        },
+        {
+          "id": "KLM-001",
+          "pola": "[telaah] kemasan informasi kalimat (informasi lama mendahului fokus baru, topikalisasi nomina takrif) & pengingkaran baku (tidak vs bukan)",
+          "asal_frasa": "Seri Penyuluhan Bahasa Indonesia: Kalimat (Badan Pengembangan dan Pembinaan Bahasa, Bab 6.5 hlm. 54-59 & Bab VII hlm. 60)",
+          "saran_pengganti": [
+            "Tempatkan informasi lama di awal dan fokus/informasi baru di akhir; saat mengedepankan keterangan tempat/waktu atau topik di awal kalimat, pastikan nominanya takrif (mis. Di desa itu..., bukan *Di sebuah desa...)",
+            "Gunakan kata ingkar tidak (tak) untuk predikat verbal, adjektival, numeral, atau preposisional, dan kata ingkar bukan untuk predikat nominal"
+          ],
+          "penjelasan": "Pengemasan informasi yang efektif menempatkan unsur yang sudah dikenal sebelum fokus baru serta mensyaratkan nomina takrif pada keterangan yang dikedepankan; sementara itu, pengingkaran memakai tidak/tak bagi frasa verbal/adjektival/preposisional dan bukan bagi frasa nominal (Seri Penyuluhan Kalimat, Badan Bahasa, hlm. 54-60).",
+          "contoh_salah": "Di sebuah desa warga bukan memahami jadwal vaksinasi itu, melainkan mereka kurang menerima informasi.",
+          "contoh_benar": "Di desa itu, warga tidak memahami jadwal vaksinasi karena informasi belum tersampaikan dengan jelas."
         }
       ]
     },
@@ -10182,9 +10206,97 @@
           "penjelasan": "Bentuk baku dalam KBBI mempertahankan vokal 'e' menjadi 'museum', bukan 'musium'.",
           "contoh_salah": "Koleksi manuskrip tersebut disimpan di musium nasional.",
           "contoh_benar": "Koleksi manuskrip tersebut disimpan di museum nasional."
+        },
+        {
+          "id": "EYD-106",
+          "pola": "jendral",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "jenderal"
+          ],
+          "penjelasan": "Bentuk baku serapan Belanda 'generaal' dalam KBBI mempertahankan vokal sisipan 'e' menjadi 'jenderal', bukan 'jendral'.",
+          "contoh_salah": "Rapat koordinasi keamanan itu dipimpin langsung oleh seorang jendral purnawirawan.",
+          "contoh_benar": "Rapat koordinasi keamanan itu dipimpin langsung oleh seorang jenderal purnawirawan."
+        },
+        {
+          "id": "EYD-107",
+          "pola": "konsleting",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "korsleting"
+          ],
+          "penjelasan": "Penyerapan istilah Belanda 'kortsluiting' dalam KBBI mempertahankan gugus 'rs' menjadi 'korsleting', bukan 'konsleting'.",
+          "contoh_salah": "Kebakaran gudang arsip diduga dipicu oleh konsleting arus listrik.",
+          "contoh_benar": "Kebakaran gudang arsip diduga dipicu oleh korsleting arus listrik."
+        },
+        {
+          "id": "EYD-108",
+          "pola": "mubadzir",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mubazir"
+          ],
+          "penjelasan": "Huruf Arab 'dzal' pada serapan 'mubazzir' dibakukan dalam EYD V dan KBBI menjadi huruf tunggal 'z' ('mubazir'), bukan 'mubadzir'.",
+          "contoh_salah": "Pengadaan perangkat ganda tanpa kajian kebutuhan akan menjadi mubadzir.",
+          "contoh_benar": "Pengadaan perangkat ganda tanpa kajian kebutuhan akan menjadi mubazir."
+        },
+        {
+          "id": "EYD-109",
+          "pola": "netto",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "neto"
+          ],
+          "penjelasan": "Sesuai kaidah penyederhanaan konsonan kembar pada unsur serapan EYD V, 'netto' dibakukan menjadi 'neto' (satu huruf 't').",
+          "contoh_salah": "Kemasan produk pangan itu mencantumkan berat netto sebesar 250 gram.",
+          "contoh_benar": "Kemasan produk pangan itu mencantumkan berat neto sebesar 250 gram."
+        },
+        {
+          "id": "EYD-110",
+          "pola": "perioda",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "periode"
+          ],
+          "penjelasan": "Akhiran serapan Belanda '-e' pada kata ini dipertahankan dalam KBBI menjadi 'periode', bukan 'perioda'.",
+          "contoh_salah": "Evaluasi capaian anggaran dilakukan setiap akhir perioda pelaporan.",
+          "contoh_benar": "Evaluasi capaian anggaran dilakukan setiap akhir periode pelaporan."
+        },
+        {
+          "id": "EYD-111",
+          "pola": "rejeki",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rezeki"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI untuk nafkah atau penghidupan adalah 'rezeki' (dengan huruf 'z' dan vokal 'e'), bukan 'rejeki'.",
+          "contoh_salah": "Usaha kuliner keluarga tersebut menjadi pintu rejeki bagi warga sekitar.",
+          "contoh_benar": "Usaha kuliner keluarga tersebut menjadi pintu rezeki bagi warga sekitar."
+        },
+        {
+          "id": "EYD-112",
+          "pola": "anugrah",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "anugerah"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI mempertahankan vokal 'e' menjadi 'anugerah' (termasuk turunannya 'menganugerahkan'), bukan 'anugrah'.",
+          "contoh_salah": "Tim peneliti menerima anugrah inovasi teknologi dari kementerian terkait.",
+          "contoh_benar": "Tim peneliti menerima anugerah inovasi teknologi dari kementerian terkait."
+        },
+        {
+          "id": "EYD-113",
+          "pola": "hapal",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "hafal"
+          ],
+          "penjelasan": "Konsonan 'f' pada serapan Arab dipertahankan dalam bentuk baku KBBI 'hafal' (serta 'menghafal' dan 'hafalan'), bukan 'hapal'.",
+          "contoh_salah": "Petugas arsip sudah hapal kode klasifikasi setiap berkas perkara.",
+          "contoh_benar": "Petugas arsip sudah hafal kode klasifikasi setiap berkas perkara."
         }
       ]
     }
   },
-  "total_entri": 830
+  "total_entri": 840
 }

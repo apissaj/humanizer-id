@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-sintaksis
 description: Use when fixing sintaksis & kalimat efektif Indonesia.
-version: 2.5.0
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -298,3 +298,9 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 
 1. **Pola:** *Hal ini karena...* / *Hal tersebut karena...* di awal kalimat tanpa predikat verba (`KAO-001`) → **Perbaikan:** *Kondisi ini terjadi karena...* / *Hal ini disebabkan oleh...* — **Sebab:** konstruksi buntung tanpa predikat melanggar keefektifan kalimat (Modul SMA Kemendikbud 2020).
 2. **Pola:** gagasan ganda dalam satu kalimat (`PT-003`), ketaklogisan semantik (`PT-004`), tertukarnya kopula kategori *adalah* vs *merupakan* (`CX-001`), ketimpangan hierarki kata umum-khusus (`TBBX-002`), atau pemasifan keliru pada kalimat berobjek ganda resipien vs benefaktif (`SNT-002`) → **Perbaikan:** pecah gagasan ganda menjadi kalimat terpisah, pastikan subjek-predikat bernalar logis, bedakan definisi identitas (*adalah*) dari keanggotaan/bagian (*merupakan*), urutkan kata umum-khusus secara logis, dan pasifkan objek resipien/benefaktif sesuai aturan verba dwitransitif.
+
+---
+
+### CY. Kemasan Informasi, Topikalisasi Takrif & Pengingkaran Baku (`KLM-001`, Seri Penyuluhan Kalimat v2, Bab 6.5 & VII)
+
+1. **Pola:** topikalisasi keterangan tak takrif di awal kalimat (*Di sebuah desa warga...*) atau tertukarnya kata ingkar *tidak* vs *bukan* (*warga bukan memahami...*) → **Perbaikan:** tempatkan informasi lama mendahului fokus baru, pastikan nomina pada keterangan yang dikedepankan bersifat takrif (*Di desa itu...*), serta gunakan *tidak/tak* untuk predikat verbal/adjektival/numeral/preposisional dan *bukan* untuk predikat nominal (`KLM-001`, hlm. 54–60).

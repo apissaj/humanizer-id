@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-diksi-istilah
 description: Use when fixing diksi, pleonasme, dan padanan istilah.
-version: 2.5.0
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]

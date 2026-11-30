@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-esai-konten-digital
 description: Use when editing Indonesian essays, blog posts, newsletters, LinkedIn/social thought leadership, presentation slides, or web/digital content.
-version: 2.5.0
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -35,6 +35,7 @@ Sub-kaidah domain Humanizer ID untuk esai populer, artikel blog, buletin (*newsl
 4. **Pola:** naskah naratif/fiksi memakai kata umum hambar (*membawa tas berwarna merah*) atau teks drama mencampur sudut pandang prolog/dialog tanpa kramagung → **Perbaikan:** pada novel/prosa naratif padukan kosakata emotif, ekspresif, konotatif/denotatif seimbang, dan kata khusus/*hiponim* (*menjinjing ransel marun*) (`NVL-001`); pada teks drama pisahkan prolog/epilog orang ketiga dari dialog langsung, sertakan kramagung dalam tanda kurung, konjungsi temporal, dan verba tindakan/mental (`DRM-001`; Modul SMA Kemendikbud 2020).
 5. **Pola:** teks biografi mengulang nama tokoh/pronomina secara kaku atau teks sejarah nonfiksi mencampur fakta terverifikasi dengan imajinasi fiktif (`BIO-001`, `SJR-001`) → **Perbaikan:** variasikan pronomina ketiga (*ia, dia, beliau*) secara wajar dengan verba pasif peristiwa dan kronologi terstruktur pada biografi (`BIO-001`); jaga batas objektivitas teks sejarah nonfiksi berbasis fakta dan sumber terverifikasi (`SJR-001`; Modul Kemendikbud 2020).
 6. **Pola:** teks anekdot kehilangan sindiran karena penjelasan kaku, atau tulisan modern menyisipkan kata arkais hikayat (*hatta, syahdan, arkian, sebermula*) (`ANK-001`, `HKY-001`) → **Perbaikan:** jaga alur peristiwa lampau, pertanyaan retoris, konjungsi temporal, verba aksi, dan dialog langsung pada anekdot (`ANK-001`); batasi kata arkais hanya untuk kutipan/telaah hikayat klasik dan ganti dengan *lalu, setelah itu, kemudian* pada tulisan modern (`HKY-001`; Modul Kelas X Kemendikbud 2020).
+7. **Pola:** laporan/prosa informatif disisipi larik puitis berbunga-bunga (*bak rembulan sunyi*), atau puisi ditulis gamblang seperti prosa (`PSI-001`) → **Perbaikan:** jaga ketepatan denotatif pada naskah informatif/ilmiah; pada penulisan/telaah puisi padatkan diksi, bahasa kias, rima/irama, makna tersirat, serta tanda jeda `/` vs `//` (`PSI-001`; Modul Puisi Kelas X Kemendikbud 2020).
 
 ---
 
