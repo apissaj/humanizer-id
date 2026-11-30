@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 53: Modul Drama, Novel, & EYD V / KBBI Lanjutan (`810 -> 820` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-090`..`EYD-097` (regex aktif + autofix): `kadaluarsa` → `kedaluwarsa`, `komersil` → `komersial`, `konsekwensi` → `konsekuensi`, `milyar` → `miliar`, `moderen` → `modern`, `penasehat` → `penasihat`, `seksama` → `saksama`, `sintesa` → `sintesis`.
+- **Modul SMA Kemendikbud (2020):**
+  - `DRM-001` (`[telaah]`) — kaidah kebahasaan teks drama (prolog/epilog orang ketiga vs dialog langsung, kramagung dalam tanda kurung, konjungsi temporal, verba tindakan/mental).
+  - `NVL-001` (`[telaah]`) — kaidah kebahasaan novel (kosakata emotif/ekspresif, keseimbangan konotatif-denotatif, kata khusus/hiponim).
+- Referensi baru: `references/modul-drama-novel-eydv-2020.md`.
+
 ### Siklus 52: Modul Karya Ilmiah, Seri Penyuluhan Paragraf, & EYD V / KTSP (`800 -> 810` kaidah)
 
 - **EYD V, KBBI & Peluluhan KTSP (Badan Pengembangan dan Pembinaan Bahasa):**

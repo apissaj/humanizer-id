@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 810
+    "total_entri": 820
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4376,6 +4376,28 @@
           "penjelasan": "Paragraf efektif memenuhi syarat kesatuan (hanya satu gagasan pokok) dan kepaduan (hubungan antarkalimat bertautan lewat pengacuan serta konjungsi transisi seperti 'oleh karena itu', 'di samping itu', 'namun') (Seri Penyuluhan Paragraf, Badan Bahasa).",
           "contoh_salah": "Kualitas air menurun drastis. Selain itu, jadwal kuliah semester depan sudah diumumkan di portal akademik.",
           "contoh_benar": "Kualitas air sungai menurun drastis akibat limbah domestik. Oleh karena itu, pemerintah daerah memperketat pengawasan instalasi pengolahan air limbah."
+        },
+        {
+          "id": "DRM-001",
+          "pola": "[telaah] kaidah kebahasaan teks drama (prolog/epilog orang ketiga vs dialog langsung, kramagung, konjungsi temporal, dan kata kerja tindakan/mental)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XI: Drama (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Pisahkan narasi prolog/epilog (kata ganti orang ketiga) dari dialog langsung tokoh (orang pertama/kedua), sertakan petunjuk lakuan (kramagung) dalam tanda kurung, serta gunakan konjungsi temporal dan verba tindakan/mental yang hidup"
+          ],
+          "penjelasan": "Teks drama membedakan ragam narasi prolog/epilog dari percakapan langsung tokoh, menuliskan kramagung sebagai petunjuk pementasan dalam tanda kurung, dan merangkai adegan lewat konjungsi temporal serta kata kerja tindakan dan mental (Modul Drama Kelas XI, Kemendikbud, 2020).",
+          "contoh_salah": "Prolog: Aku menyuruh tokoh utama pergi ke pasar lalu dia merasa sedih sekali tanpa petunjuk adegan.",
+          "contoh_benar": "Prolog: Ia berdiri di beranda senja. Raka (menatap ke luar jendela): \"Sebelum gelap turun, kita harus berangkat.\""
+        },
+        {
+          "id": "NVL-001",
+          "pola": "[telaah] kaidah kebahasaan novel (keselarasan kosakata emotif, ekspresif, makna konotatif/denotatif, dan kata khusus/hiponim)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XII KD 3.9: Isi dan Kebahasaan Novel (Direktorat SMA Kemendikbud, 2020)",
+          "saran_pengganti": [
+            "Gunakan kata khusus (hiponim) yang spesifik serta padukan kosakata emotif, ekspresif, dan makna konotatif/denotatif secara proporsional tanpa meluber ke klise melodramatis"
+          ],
+          "penjelasan": "Kebahasaan novel membangun daya imajinasi melalui kosakata emotif, ekspresif, serta kata khusus (hiponim) yang lebih tajam daripada kata umum, sambil menjaga keseimbangan makna denotatif dan konotatif (Modul Isi dan Kebahasaan Novel Kelas XII, Kemendikbud, 2020).",
+          "contoh_salah": "Ia membawa tas berwarna merah sambil merasa sangat sedih sekali melihat langit.",
+          "contoh_benar": "Ia menjinjing ransel marun dengan dada sesak menatap langit kelabu."
         }
       ]
     },
@@ -9962,9 +9984,97 @@
           "penjelasan": "Akhiran serapan '-ity' dari 'celebrity' dibakukan menjadi '-itas' dalam KBBI, sehingga bentuk bakunya adalah 'selebritas'.",
           "contoh_salah": "Sejumlah selebriti turut menghadiri acara amal tersebut.",
           "contoh_benar": "Sejumlah selebritas turut menghadiri acara amal tersebut."
+        },
+        {
+          "id": "EYD-090",
+          "pola": "kadaluarsa",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kedaluwarsa"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI adalah 'kedaluwarsa' (vokal e pada suku pertama dan sisipan w), bukan 'kadaluarsa'.",
+          "contoh_salah": "Data pelatihan model sudah kadaluarsa dan perlu diperbarui.",
+          "contoh_benar": "Data pelatihan model sudah kedaluwarsa dan perlu diperbarui."
+        },
+        {
+          "id": "EYD-091",
+          "pola": "komersil",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "komersial"
+          ],
+          "penjelasan": "Akhiran serapan '-ial' dari 'commercial' dipertahankan menjadi 'komersial' dalam KBBI, bukan 'komersil'.",
+          "contoh_salah": "Perangkat lunak tersebut dirilis untuk penggunaan komersil.",
+          "contoh_benar": "Perangkat lunak tersebut dirilis untuk penggunaan komersial."
+        },
+        {
+          "id": "EYD-092",
+          "pola": "konsekwensi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "konsekuensi"
+          ],
+          "penjelasan": "Gugus 'qu' pada 'consequence' diserap menjadi 'ku' dalam EYD V, sehingga bentuk bakunya adalah 'konsekuensi', bukan 'konsekwensi'.",
+          "contoh_salah": "Kebijakan baru itu membawa konsekwensi anggaran yang besar.",
+          "contoh_benar": "Kebijakan baru itu membawa konsekuensi anggaran yang besar."
+        },
+        {
+          "id": "EYD-093",
+          "pola": "milyar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "miliar"
+          ],
+          "penjelasan": "Penyerapan konsonan /j/ menjadi huruf 'i' (bukan 'y') menetapkan bentuk baku 'miliar' dalam KBBI dan EYD V.",
+          "contoh_salah": "Investasi infrastruktur digital mencapai dua milyar rupiah.",
+          "contoh_benar": "Investasi infrastruktur digital mencapai dua miliar rupiah."
+        },
+        {
+          "id": "EYD-094",
+          "pola": "moderen",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "modern"
+          ],
+          "penjelasan": "Gugus konsonan akhir '-rn' pada kata serapan 'modern' dipertahankan tanpa sisipan vokal 'e', sehingga bakunya adalah 'modern'.",
+          "contoh_salah": "Arsitektur komputasi moderen menuntut latensi rendah.",
+          "contoh_benar": "Arsitektur komputasi modern menuntut latensi rendah."
+        },
+        {
+          "id": "EYD-095",
+          "pola": "penasehat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "penasihat"
+          ],
+          "penjelasan": "Kata dasar baku dalam KBBI adalah 'nasihat' (bukan 'nasehat'), sehingga bentuk turunannya ialah 'penasihat'.",
+          "contoh_salah": "Ia ditunjuk sebagai penasehat hukum perusahaan.",
+          "contoh_benar": "Ia ditunjuk sebagai penasihat hukum perusahaan."
+        },
+        {
+          "id": "EYD-096",
+          "pola": "seksama",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "saksama"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI untuk makna cermat/teliti adalah 'saksama', bukan 'seksama'.",
+          "contoh_salah": "Pemeriksaan berkas dilakukan secara seksama oleh tim auditor.",
+          "contoh_benar": "Pemeriksaan berkas dilakukan secara saksama oleh tim auditor."
+        },
+        {
+          "id": "EYD-097",
+          "pola": "sintesa",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sintesis"
+          ],
+          "penjelasan": "Akhiran serapan Yunani-Latin '-sis' dipertahankan dalam bentuk nomina baku 'sintesis' (selaras dengan 'analisis' dan 'hipotesis'), bukan 'sintesa'.",
+          "contoh_salah": "Bab terakhir menyajikan sintesa temuan dari lima studi kasus.",
+          "contoh_benar": "Bab terakhir menyajikan sintesis temuan dari lima studi kasus."
         }
       ]
     }
   },
-  "total_entri": 810
+  "total_entri": 820
 }
