@@ -4,6 +4,14 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Dukungan Audit Berkas Word (`.docx`) & LaTeX (`.tex`) Tanpa Dependensi Tambahan
+
+- **`humanizer_id/readers.py` & `humanizer_id/engine.py`:**
+  - Mendukung pembacaan langsung `.docx` (ekstraksi paragraf `word/document.xml` via `zipfile` + `xml.etree.ElementTree`, 100% pustaka standar Python).
+  - Mendukung pembacaan `.tex` dengan pelindungan otomatis zona LaTeX (`\cite{}`, `\ref{}`, `\label{}`, `$...$`, `$$...$$`, blok `equation`/`align`/`verbatim`/`lstlisting`, dan komentar `%`) sambil menjaga nomor baris tetap identik.
+  - Menyertakan pengaman `--write` pada `.docx` dan `.tex` agar format/perintah dokumen asli tidak tertimpa (`--fix --diff`, `--compact`, `--report`, `--extract` tetap berjalan penuh).
+  - Pengujian baru di `tests/test_readers.py`.
+
 ### Siklus 53: Modul Drama, Novel, & EYD V / KBBI Lanjutan (`810 -> 820` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**

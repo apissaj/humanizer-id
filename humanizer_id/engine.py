@@ -15,6 +15,7 @@ import json
 import re
 import functools
 from .matchers import match_custom_rules, _find_custom_rule
+from .readers import read_document
 from .report import URUT_PRIORITAS, klasifikasi_prioritas
 
 # Pengecualian kaidah per preset domain (audit terfokus)
@@ -604,8 +605,11 @@ def main():
         if not os.path.exists(filepath):
             print(f"[!] Berkas tidak ditemukan: {filepath}", file=sys.stderr)
             sys.exit(1)
-        with open(filepath, "r", encoding="utf-8", errors="ignore") as f:
-            content = f.read()
+        try:
+            content, _doc_type = read_document(filepath)
+        except ValueError as exc:
+            print(f"[!] {exc}", file=sys.stderr)
+            sys.exit(1)
         from .report import tulis_laporan
         findings = audit_text(content, kalke_dict, glosarium_dict, kampus_dict, preset)
         report_path = tulis_laporan(findings, filepath, report_dir)
@@ -646,10 +650,19 @@ Meskipun akurat, bukan berarti arsitektur ini tanpa kompromi performa.
         print(f"[!] Berkas tidak ditemukan: {filepath}", file=sys.stderr)
         sys.exit(1)
 
-    with open(filepath, "r", encoding="utf-8", errors="ignore") as f:
-        content = f.read()
+    try:
+        content, doc_type = read_document(filepath)
+    except ValueError as exc:
+        print(f"[!] {exc}", file=sys.stderr)
+        sys.exit(1)
 
     if do_fix:
+        if write_in_place and doc_type in ("docx", "tex"):
+            print(
+                f"[!] --write belum didukung untuk berkas .{doc_type} agar struktur dokumen tetap aman; gunakan --fix --diff atau --report.",
+                file=sys.stderr,
+            )
+            sys.exit(1)
         fixed_content, fix_count, fix_log = fix_text(content, kalke_dict, glosarium_dict, kampus_dict, preset)
         if write_in_place:
             with open(filepath, "w", encoding="utf-8") as f:
