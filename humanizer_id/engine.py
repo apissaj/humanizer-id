@@ -14,6 +14,12 @@ import os
 import json
 import re
 import functools
+from .academic import (
+    check_citations,
+    compute_readiness_score,
+    format_citation_report,
+    format_score_report,
+)
 from .matchers import match_custom_rules, _find_custom_rule
 from .readers import read_document
 from .report import URUT_PRIORITAS, klasifikasi_prioritas
@@ -496,16 +502,22 @@ def main():
         print("    --top <N>        Batasi ke N temuan teratas berdasarkan prioritas tertinggi")
         print("    --diff           Tampilkan hanya selisih perbaikan (digunakan bersama --fix)")
         print("    --extract        Ekstrak hanya baris naskah yang mengandung temuan")
+        print("    --cek-sitasi     Audit konsistensi sitasi in-text vs Daftar Pustaka & et al./dkk.")
+        print("    --score          Hitung Skor Kesiapan Akademik (0-100) & metrik panjang kalimat")
+        print("    --json           Keluarkan hasil audit/sitasi/skor dalam format JSON terstruktur")
         sys.exit(0)
 
     args = sys.argv[1:]
 
-    # Parse --fix, --write, --compact, --diff, --extract flags
+    # Parse --fix, --write, --compact, --diff, --extract, --cek-sitasi, --score, --json flags
     do_fix = False
     write_in_place = False
     compact_mode = False
     diff_mode = False
     extract_mode = False
+    cek_sitasi = False
+    score_mode = False
+    json_mode = False
     if "--fix" in args:
         do_fix = True
         args.remove("--fix")
@@ -524,6 +536,15 @@ def main():
     if "--extract" in args:
         extract_mode = True
         args.remove("--extract")
+    if "--cek-sitasi" in args:
+        cek_sitasi = True
+        args.remove("--cek-sitasi")
+    if "--score" in args:
+        score_mode = True
+        args.remove("--score")
+    if "--json" in args:
+        json_mode = True
+        args.remove("--json")
 
     # Parse --only flag
     only_priorities = None
@@ -684,6 +705,30 @@ Meskipun akurat, bukan berarti arsitektur ini tanpa kompromi performa.
         return
 
     selected, total_before = filter_findings(findings, only_priorities, top_n)
+    if json_mode:
+        payload = {
+            "file": filepath,
+            "doc_type": doc_type,
+            "total_findings": total_before,
+            "shown_findings": len(selected),
+            "findings": selected,
+        }
+        if cek_sitasi:
+            payload["citations"] = check_citations(content)
+        if score_mode:
+            payload["score"] = compute_readiness_score(content, deduplicate_report_findings(findings))
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return
+
+    if cek_sitasi or score_mode:
+        if cek_sitasi:
+            print(format_citation_report(check_citations(content), filepath))
+        if score_mode:
+            print(format_score_report(compute_readiness_score(content, deduplicate_report_findings(findings)), filepath))
+        if compact_mode:
+            print(format_compact_report(selected, filepath, total_before))
+        return
+
     if compact_mode:
         print(format_compact_report(selected, filepath, total_before))
     else:

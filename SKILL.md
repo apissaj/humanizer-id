@@ -251,6 +251,9 @@ Repositori [apissaj/humanizer-id](https://github.com/apissaj/humanizer-id) menye
   # Autofix dan tampilkan hanya selisih perubahannya
   python scripts/audit.py path/ke/naskah.md --fix --diff
 
+  # Audit naskah Word (.docx) / LaTeX (.tex) dengan cek sitasi & skor kesiapan akademik
+  python scripts/audit.py path/ke/skripsi.docx --cek-sitasi --score --compact
+
   # Pindai naskah dengan kepatuhan format kampus tertentu (misal: IPB, UGM, UDINUS)
   python scripts/audit.py path/ke/naskah.md --kampus ipb
   ```

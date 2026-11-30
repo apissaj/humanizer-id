@@ -4,6 +4,13 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Fitur Akademik: `--cek-sitasi`, `--score`, dan `--json` (`humanizer_id/academic.py`)
+
+- **`--cek-sitasi`:** Mengaudit konsistensi sitasi *in-text* (`(Nama, 2022)`, `Nama (2022)`) terhadap bagian `Daftar Pustaka / Referensi`, mendeteksi sitasi hilang, entri tak dikutip, serta campur-aduk `et al.` vs `dkk.`.
+- **`--score`:** Menghitung **Skor Kesiapan Akademik (0–100)** beserta jumlah kata, jumlah kalimat, rata-rata panjang kalimat, kalimat panjang (>30 kata), dan kerapatan temuan per 100 kata.
+- **`--json`:** Mengeluarkan hasil audit, sitasi, dan skor dalam format JSON terstruktur untuk integrasi skrip/pipeline.
+- Pengujian baru di `tests/test_academic_cli.py` (total **58 passed**).
+
 ### Siklus 54: Modul Teks Anekdot, Hikayat, & EYD V / KBBI Lanjutan (`820 -> 830` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
