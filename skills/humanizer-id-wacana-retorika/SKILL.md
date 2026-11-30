@@ -181,4 +181,11 @@ Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/
 3. **Pola:** sisa percakapan asisten (*Tentu, berikut...*, *Pertanyaan yang bagus*, *Semoga membantu!*), inflasi signifikansi (*berdiri sebagai simbol*, *menandai tonggak bersejarah*), paralelisme negatif (*bukan sekadar X, melainkan sebuah Y*), dan templat tantangan/prospek (*Meskipun memiliki banyak kelebihan, X menghadapi sejumlah tantangan*) → **Perbaikan:** bersihkan artefak chatbot dan sajikan fakta serta keterbatasan secara denotatif-spesifik (`AIS-004`..`AIS-007`).
 4. **Pola:** tanda pisah em-dash berspasi khas LLM (` — `), *synonym cycling* (mengganti nomina entitas yang sama di tiap kalimat), rentang semu (*mulai dari inovasi teknologi hingga dampak sosial*), *rule of three* mekanis, daftar ber-**boldface** di tiap kepala butir, *Title Case* ala Inggris, atau emoji di naskah formal → **Perbaikan:** tulis tanda pisah EYD V **tanpa spasi** (`kata—kata`) atau ganti koma/kurung (`AIS-008`), jaga konsistensi istilah (`AIS-009`), dan ikuti kapitalisasi judul serta penebalan proporsional EYD V (`AIS-010`).
 
+---
+
+### BX. Kohesi Paragraf, Kritik Sastra/Ilmiah & Esai (`PRG-003`, `KRT-001`..`002`, Siklus 51–52)
+
+1. **Pola:** paragraf melompat antaride tanpa konjungsi transisi yang logis → **Perbaikan:** pastikan satu gagasan pokok per paragraf yang ditopang kalimat pengembang terpadu dan transisi antarkalimat logis (`PRG-003`, Seri Penyuluhan Paragraf Badan Bahasa).
+2. **Pola:** ulasan kritik berupa pujian/celaan emosional tanpa kriteria (*sangat bagus sekali dan wajib dibaca*), atau esai opini tanpa penopang logis → **Perbaikan:** kritik wajib memakai penilaian evaluatif objektif berbasis kriteria analitis dan bukti tekstual (`KRT-001`); esai memadukan pernyataan persuasif, verba mental, konjungsi kausalitas, dan kata rujukan terukur (`KRT-002`; Modul Kritik Sastra & Esai Kelas XII Kemendikbud 2020).
+
 

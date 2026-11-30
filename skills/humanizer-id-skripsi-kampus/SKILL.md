@@ -58,8 +58,9 @@ Sub-kaidah domain Humanizer ID untuk **skripsi, tesis, disertasi, dan proposal r
 
 ### C. Pemisahan Simpulan vs Saran & Konsistensi Bab Akhir
 
-1. **Bab Metodologi & Hasil:** pertahankan kalimat pasif ilmiah (*Sampel diekstraksi...*, *Pengujian dilakukan...*), jangan diubah ke aktif personal (*kami mengekstraksi*).
-2. **Bab Simpulan vs Saran:**
+1. **Bab Metodologi & Hasil:** pertahankan kalimat pasif ilmiah (*Sampel diekstraksi...*, *Pengujian dilakukan...*), jangan diubah ke aktif personal (*kami mengekstraksi*), dan hindari kata ganti orang pertama (*saya, aku, kami*) pada paparan metode/analisis dengan subjek netral (*penelitian ini, bab ini, peneliti*) (`KTI-006`; Modul Karya Ilmiah Kelas XI Kemendikbud 2020).
+2. **Ragam Denotatif-Reproduktif (`KTI-005`):** pastikan seluruh istilah dan kalimat dalam karya ilmiah bermakna denotatif, lugas, bebas dari kiasan atau makna ganda sehingga pesan diterima pembaca persis sesuai maksud penulis (Modul Karya Ilmiah Kelas XI Kemendikbud 2020).
+3. **Bab Simpulan vs Saran:**
    - **Simpulan** wajib menjawab butir rumusan masalah secara lugas berbasis angka/temuan bab Hasil, **tanpa** menambah data baru atau opini umum.
    - **Saran** khusus memuat keterbatasan teknis penelitian dan rekomendasi terukur bagi penelitian lanjutan atau pengguna sistem.
 3. **Rujukan Visual:** ubah penunjuk spasial semu (*tabel di bawah ini*, *grafik di atas*) menjadi nomor eksplisit (*Tabel 4.1*, *Gambar 3.2*) mengikuti konvensi bab kampus aktif.

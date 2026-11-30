@@ -353,3 +353,10 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 3. **Pola:** kapitalisasi kata sandang *Si* / *Sang* di tengah kalimat/judul bukan unsur Tuhan (*Teladan Si Kambing*, *Rumah Sang Harimau*) → **Perbaikan:** *si Kambing*, *sang Harimau* (kapital hanya untuk *Sang Pencipta* / *Sang Hyang*) — **Sebab:** *si* dan *sang* adalah kata tugas (`PPN-003`, hlm. 62–63).
 4. **Pola:** ungkapan terbata-bata memakai tanda hubung (*Si-si-siapa namamu?*) → **Perbaikan:** gunakan elipsis berspasi (*Si ... si ... siapa namamu?*) — **Sebab:** kaidah penyuntingan ungkapan terputus-putus (`PPN-004`, hlm. 65).
 5. **Pola:** unsur serapan dan gabungan tidak baku (*khromosom*, *rhetorika*, *thema*, *hidrolik*, *seyogyanya*, *fotocopy*, *transkip*, *ijasah*, *pas photo*, `CV.`/`UD.`/`PD.` bertitik) → **Perbaikan:** *kromosom*, *retorika*, *tema*, *hidraulik*, *seyogianya*, *fotokopi*, *transkrip*, *ijazah*, *pasfoto*, serta `CV`/`UD`/`PD` tanpa titik (`RSN-001`, `SLM-001`, `SLM-002`; Modul SMA XI–XII Kemendikbud 2020).
+
+---
+
+### CY. Pembakuan EYD V, KBBI & Peluluhan KTSP Lanjutan (`EYD-077`..`EYD-097`, Siklus 51–53)
+
+1. **Pola:** serapan dan ejaan tidak baku (*otentik*, *nomer*, *suri tauladan*, *tekhnologi*, *ma'af*, *barbekyu*, *objektifitas*, *subjektifitas*, *sportifitas*, *berfikir*, *selebriti*, *kadaluarsa*, *komersil*, *konsekwensi*, *milyar*, *moderen*, *penasehat*, *seksama*, *sintesa*) → **Perbaikan:** *autentik*, *nomor*, *suri teladan*, *teknologi*, *maaf*, *barbeku*, *objektivitas*, *subjektivitas*, *sportivitas*, *berpikir*, *selebritas*, *kedaluwarsa*, *komersial*, *konsekuensi*, *miliar*, *modern*, *penasihat*, *saksama*, *sintesis* (`EYD-077`..`085`, `EYD-088`..`097`; EYD V & KBBI Badan Bahasa).
+2. **Pola:** gagal luluh KTSP pada kata dasar berawalan *k-*/*p-* (*mengkonsumsi*, *mempesona*) → **Perbaikan:** *mengonsumsi*, *memesona* (`EYD-086`, `EYD-087`; EYD V & TBBBI).
