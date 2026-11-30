@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 56: Seri Penyuluhan Kalimat/Paragraf (Keserasian & Pernalaran) & EYD V / KBBI (`840 -> 850` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-114`..`EYD-121` (regex aktif + autofix): `gubug` → `gubuk`, `iklas` → `ikhlas`, `lajim` → `lazim`, `lapal` → `lafal`, `madzhab` → `mazhab`, `mashur` → `masyhur`, `mentri` → `menteri`, `daptar` → `daftar`.
+- **Seri Penyuluhan Bahasa Indonesia (Badan Bahasa):**
+  - `SRS-001` (`[telaah]`) — keserasian makna semantis-pragmatis dan keserasian bentuk S-P serta pronomina jamak (`Seri Penyuluhan Kalimat` v2, 2025, Bab III hlm. 10–12).
+  - `PNL-001` (`[telaah]`) — keabsahan pernalaran paragraf induktif-deduktif (`Seri Penyuluhan Paragraf`, Suladi 2019, Bab 4 hlm. 107–118).
+- Referensi baru: `references/seri-penyuluhan-keserasian-pernalaran-eydv.md`.
+
 ## [2.6.0] - 2026-11-30
 
 ### Siklus 55: Modul Puisi, Seri Penyuluhan Kalimat, & EYD V / KBBI (`830 -> 840` kaidah)

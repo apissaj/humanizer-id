@@ -196,4 +196,10 @@ Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/
 2. **Pola:** repetisi leksikal monoton subjek/objek >3 kali berturut-turut (`KOH-004`), pelesapan nomina inti tidak konsisten pada perincian koordinatif (`KOH-006`), atau penumpukan formulaik penanda kutipan *menurut ... sedangkan menurut ...* (`MBI-001`) → **Perbaikan:** variasikan pengacuan secara alami, samakan pola elipsis nomina inti dalam perincian, dan sintesiskan kutipan tanpa formula paralel berulang.
 3. **Pola:** sanggahan debat menyerang personal (*ad hominem*) (`DBT-001`), narasi tabel/grafik menyalin seluruh sel mentah (`TBL-001`), atau ajakan pidato persuasif tanpa fakta penopang (`PRS-001`) → **Perbaikan:** ajukan sanggahan debat berbasis data/argumen logis; narasikan tabel/grafik berurutan (judul → tren umum → angka puncak/terendah); dan topang ajakan persuasif (*mari, ayo, -lah*) dengan bukti serta pronomina inklusif *kita*.
 
+---
+
+### BZ. Keabsahan Pernalaran Paragraf Induktif-Deduktif (`PNL-001`, Seri Penyuluhan Paragraf, Bab 4)
+
+1. **Pola:** analogi dangkal tanpa kesamaan ciri esensial, generalisasi prematur tanpa sampel representatif (*Dua responden setuju, jadi seluruh kota setuju*), atau silogisme tanpa term penengah yang bertaut → **Perbaikan:** pastikan analogi bertumpu pada ciri esensial, generalisasi ditopang fakta/sampel memadai, kausalitas sahih, silogisme menautkan premis mayor-minor lewat term penengah konsisten, dan entimem hanya melesapkan premis yang sudah pasti (`PNL-001`, Suladi 2019, hlm. 107–118).
+
 

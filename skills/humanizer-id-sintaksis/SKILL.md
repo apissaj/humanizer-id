@@ -304,3 +304,9 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 ### CY. Kemasan Informasi, Topikalisasi Takrif & Pengingkaran Baku (`KLM-001`, Seri Penyuluhan Kalimat v2, Bab 6.5 & VII)
 
 1. **Pola:** topikalisasi keterangan tak takrif di awal kalimat (*Di sebuah desa warga...*) atau tertukarnya kata ingkar *tidak* vs *bukan* (*warga bukan memahami...*) → **Perbaikan:** tempatkan informasi lama mendahului fokus baru, pastikan nomina pada keterangan yang dikedepankan bersifat takrif (*Di desa itu...*), serta gunakan *tidak/tak* untuk predikat verbal/adjektival/numeral/preposisional dan *bukan* untuk predikat nominal (`KLM-001`, hlm. 54–60).
+
+---
+
+### CZ. Keserasian Makna Semantis & Bentuk Kalimat (`SRS-001`, Seri Penyuluhan Kalimat v2, Bab III)
+
+1. **Pola:** pelaku noninsani pada verba insani, konstruksi pragmatis taksa (*Yang merokok harap dimatikan*), kalimat tulis nirpredikat (*Rapat secara periodik*), atau pronomina tunggal untuk anteseden jamak (*Banyak peserta mengeluh sehingga dia...*) → **Perbaikan:** selaraskan fitur semantis pelaku-verba (*Rokok harap dimatikan*), lengkapi subjek-predikat utuh (*Rapat dilakukan secara periodik*), dan gunakan pronomina jamak *mereka* untuk anteseden jamak (`SRS-001`, hlm. 10–12).

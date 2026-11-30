@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 840
+    "total_entri": 850
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4444,6 +4444,30 @@
           "penjelasan": "Pengemasan informasi yang efektif menempatkan unsur yang sudah dikenal sebelum fokus baru serta mensyaratkan nomina takrif pada keterangan yang dikedepankan; sementara itu, pengingkaran memakai tidak/tak bagi frasa verbal/adjektival/preposisional dan bukan bagi frasa nominal (Seri Penyuluhan Kalimat, Badan Bahasa, hlm. 54-60).",
           "contoh_salah": "Di sebuah desa warga bukan memahami jadwal vaksinasi itu, melainkan mereka kurang menerima informasi.",
           "contoh_benar": "Di desa itu, warga tidak memahami jadwal vaksinasi karena informasi belum tersampaikan dengan jelas."
+        },
+        {
+          "id": "SRS-001",
+          "pola": "[telaah] ketakserasian makna semantis-pragmatis (pelaku noninsani pada verba insani, konstruksi ambigu '*Yang merokok harap dimatikan') dan ketakserasian bentuk (kalimat nirpredikat & pronomina tunggal untuk anteseden jamak)",
+          "asal_frasa": "Seri Penyuluhan Bahasa Indonesia: Kalimat (Wawan Prihartono, S.S.T. Wisnu Sasangka, & M. Rival Fedrian, Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen, 2025, Bab III hlm. 10-12)",
+          "saran_pengganti": [
+            "Pastikan pelaku verba memenuhi fitur semantis yang selaras (mis. nomina insani untuk verba tindakan manusia) dan hindari konstruksi ambigu seperti '*Yang merokok harap dimatikan' (ubah menjadi 'Rokok harap dimatikan')",
+            "Lengkapi setiap kalimat tulis dengan subjek dan predikat utuh (mis. '*Rapat secara periodik' -> 'Rapat dilakukan secara periodik') serta serasikan pronomina jamak 'mereka' untuk anteseden bermakna jamak"
+          ],
+          "penjelasan": "Penggabungan kata dalam kalimat wajib memenuhi keserasian makna (kesesuaian fitur semantis dan keberterimaan budaya tanpa taksa) serta keserasian bentuk (kelengkapan S-P wajib dan kesesuaian jumlah antara anteseden jamak dan pronomina pengganti) (Seri Penyuluhan Kalimat v2, 2025, Bab III hlm. 10-12).",
+          "contoh_salah": "Rapat evaluasi secara periodik karena banyak peserta mengeluhkan layanan sehingga dia meminta perbaikan segera.",
+          "contoh_benar": "Rapat evaluasi dilakukan secara periodik karena banyak peserta mengeluhkan layanan sehingga mereka meminta perbaikan segera."
+        },
+        {
+          "id": "PNL-001",
+          "pola": "[telaah] cacat pernalaran paragraf induktif-deduktif (analogi tanpa kesamaan ciri esensial, generalisasi prematur tanpa data representatif, dan silogisme tanpa term penengah yang bertaut)",
+          "asal_frasa": "Paragraf: Seri Penyuluhan Bahasa Indonesia (Suladi, Badan Pengembangan Bahasa dan Perbukuan Kemendikbud, 2019, Bab 4 Pernalaran hlm. 107-118)",
+          "saran_pengganti": [
+            "Pada pernalaran induktif: pastikan analogi bertumpu pada kesamaan ciri esensial dua hal, generalisasi didukung fakta atau sampel representatif, dan hubungan kausal mencerminkan sebab-akibat yang sahih",
+            "Pada pernalaran deduktif: tautkan premis mayor umum dan premis minor khusus melalui term penengah yang konsisten pada silogisme, serta pastikan premis yang dilesapkan pada entimem benar-benar sahih dan diketahui umum"
+          ],
+          "penjelasan": "Penyusunan paragraf argumentatif dan ilmiah menuntut keabsahan pernalaran induktif (analogi esensial, generalisasi memadai, kausalitas akurat) serta pernalaran deduktif (silogisme kategorik/hipotesis/alternatif bertalian term penengah dan entimem yang logis) (Suladi, Seri Penyuluhan Paragraf, 2019, hlm. 107-118).",
+          "contoh_salah": "Dua responden di kelurahan itu menyukai layanan daring, jadi seluruh penduduk kota pasti setuju menghapus loket tatap muka.",
+          "contoh_benar": "Survei terhadap 420 responden lintas kecamatan menunjukkan 78% warga memilih layanan daring, sedangkan 22% lainnya masih memerlukan loket tatap muka."
         }
       ]
     },
@@ -10294,9 +10318,97 @@
           "penjelasan": "Konsonan 'f' pada serapan Arab dipertahankan dalam bentuk baku KBBI 'hafal' (serta 'menghafal' dan 'hafalan'), bukan 'hapal'.",
           "contoh_salah": "Petugas arsip sudah hapal kode klasifikasi setiap berkas perkara.",
           "contoh_benar": "Petugas arsip sudah hafal kode klasifikasi setiap berkas perkara."
+        },
+        {
+          "id": "EYD-114",
+          "pola": "gubug",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "gubuk"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (edisi BSE 2008, hlm. 466) menggunakan huruf akhir 'k' menjadi 'gubuk', bukan 'gubug'.",
+          "contoh_salah": "Para petani beristirahat di sebuah gubug kayu di tepi sawah.",
+          "contoh_benar": "Para petani beristirahat di sebuah gubuk kayu di tepi sawah."
+        },
+        {
+          "id": "EYD-115",
+          "pola": "iklas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ikhlas"
+          ],
+          "penjelasan": "Unsur serapan bahasa Arab mempertahankan gabungan konsonan 'kh' dalam EYD V dan KBBI menjadi 'ikhlas' (termasuk 'keikhlasan' dan 'mengikhlaskan'), bukan 'iklas'.",
+          "contoh_salah": "Relawan membantu warga terdampak banjir dengan hati yang iklas.",
+          "contoh_benar": "Relawan membantu warga terdampak banjir dengan hati yang ikhlas."
+        },
+        {
+          "id": "EYD-116",
+          "pola": "lajim",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "lazim"
+          ],
+          "penjelasan": "Konsonan 'z' pada serapan Arab dipertahankan dalam EYD V dan KBBI menjadi 'lazim' (serta 'kelaziman' dan 'melazimkan'), bukan 'lajim'.",
+          "contoh_salah": "Penggunaan catatan kaki merupakan praktik yang lajim dalam penulisan hukum.",
+          "contoh_benar": "Penggunaan catatan kaki merupakan praktik yang lazim dalam penulisan hukum."
+        },
+        {
+          "id": "EYD-117",
+          "pola": "lapal",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "lafal"
+          ],
+          "penjelasan": "Fonem 'f' pada serapan Arab dipertahankan dalam EYD V dan KBBI menjadi 'lafal' (serta 'pelafalan' dan 'melafalkan'), bukan 'lapal'.",
+          "contoh_salah": "Kamus fonetik ini mencantumkan lapal baku setiap istilah serapan.",
+          "contoh_benar": "Kamus fonetik ini mencantumkan lafal baku setiap istilah serapan."
+        },
+        {
+          "id": "EYD-118",
+          "pola": "madzhab",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mazhab"
+          ],
+          "penjelasan": "Sesuai kaidah penyesuaian huruf Arab 'dzal' dalam EYD V dan KBBI, serapan ini dibakukan dengan huruf tunggal 'z' menjadi 'mazhab', bukan 'madzhab'.",
+          "contoh_salah": "Kajian fikih perbandingan itu menelaah empat madzhab utama.",
+          "contoh_benar": "Kajian fikih perbandingan itu menelaah empat mazhab utama."
+        },
+        {
+          "id": "EYD-119",
+          "pola": "mashur",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "masyhur"
+          ],
+          "penjelasan": "Gabungan huruf konsonan 'sy' pada serapan Arab dipertahankan dalam EYD V dan KBBI menjadi 'masyhur' (serta 'kemasyhuran' dan 'termasyhur'), bukan 'mashur'.",
+          "contoh_salah": "Naskah kuno tersebut ditulis oleh seorang pujangga yang sangat mashur.",
+          "contoh_benar": "Naskah kuno tersebut ditulis oleh seorang pujangga yang sangat masyhur."
+        },
+        {
+          "id": "EYD-120",
+          "pola": "mentri",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "menteri"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI mempertahankan vokal sisipan 'e' menjadi 'menteri' (demikian pula 'kementerian'), bukan 'mentri'.",
+          "contoh_salah": "Rapat terbatas itu dipimpin langsung oleh mentri koordinator terkait.",
+          "contoh_benar": "Rapat terbatas itu dipimpin langsung oleh menteri koordinator terkait."
+        },
+        {
+          "id": "EYD-121",
+          "pola": "daptar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "daftar"
+          ],
+          "penjelasan": "Fonem 'f' pada serapan Arab dipertahankan dalam EYD V dan KBBI menjadi 'daftar' (serta 'mendaftar' dan 'pendaftaran'), bukan 'daptar'.",
+          "contoh_salah": "Panitia memeriksa daptar hadir peserta sebelum sidang pleno dimulai.",
+          "contoh_benar": "Panitia memeriksa daftar hadir peserta sebelum sidang pleno dimulai."
         }
       ]
     }
   },
-  "total_entri": 840
+  "total_entri": 850
 }
