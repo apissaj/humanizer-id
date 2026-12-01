@@ -77,3 +77,10 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 
 1. **Pola:** menukar penamaan **Kata Pengantar**, **Sambutan**, **Prakata**, dan **Sekapur Sirih** → **Perbaikan:** bedakan sesuai penulisnya: **Kata Pengantar** ditulis orang lain/pimpinan (≤1 hlm.), **Sambutan** ditulis pemangku kepentingan di atas penulis Kata Pengantar, **Prakata** ditulis penulis buku sendiri, dan **Sekapur Sirih** adalah prakata khusus karya sastra (`PPN-005`, hlm. 84–88).
 2. **Pola:** judul buku memakai bentuk ulang berimbuhan kapital di kedua unsur (*Saat Lily Berjalan-Jalan*) → **Perbaikan:** hanya bentuk ulang utuh yang dikapitalkan kedua unsurnya (*Orang-Orang Pemberani*), sedangkan bentuk ulang berimbuhan tidak (*Saat Lily Berjalan-jalan*) (`PPN-005`, hlm. 62).
+
+---
+
+### BP. Pengutamaan Bahasa Negara & 11 Aspek Pengawasan Dokumen (Prihartono dkk., Badan Bahasa 2023, `PGW-001`)
+
+1. **Pola:** teks bahasa asing diletakkan di atas/depan bahasa Indonesia pada dokumen resmi, layanan publik, rambu, atau informasi produk multibahasa → **Perbaikan:** tempatkan bahasa Indonesia sebagai bahasa utama (tunggal, di atas, atau di depan), posisikan bahasa daerah sebagai pelengkap dan bahasa asing sebagai penyerta (`PGW-001`, hlm. 15, 23, 32).
+2. **Pola:** dokumen resmi lolos tanpa evaluasi kelaikan menyeluruh → **Perbaikan:** audit terhadap 11 aspek pengawasan (pembentukan kata, penyusunan kalimat, teknik penulisan, pengejaan, kejernihan pengertian, kelugasan, kebakuan, keserasian, ketaatasasan, bahasa daerah pelengkap, bahasa asing penyerta) dengan tiga indikator utama: ejaan, diksi, dan kalimat efektif (`PGW-001`).

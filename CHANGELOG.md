@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 60: Pengawasan Bahasa Negara, Karangan Khas (*Feature*), & EYD V / KBBI (`880 -> 890` kaidah)
+
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-146`..`EYD-153` (regex aktif + autofix): `bolpen` → `bolpoin`, `ekspress` → `ekspres`, `kemaren` → `kemarin`, `kuwalahan` → `kewalahan`, `mangkok` → `mangkuk`, `rapih` → `rapi`, `seprei` → `seprai`, `trilyun` → `triliun`.
+- **Badan Bahasa (2023) & Kemendikdasmen (2025):**
+  - `PGW-001` (`[telaah]`) — pengutamaan bahasa negara di atas/depan bahasa daerah (pelengkap) dan bahasa asing (penyerta) serta 11 aspek pengawasan dokumen resmi (`Tata Cara Pengawasan Bahasa Indonesia`, 2023, hlm. 15, 23, 32).
+  - `FTR-001` (`[telaah]`) — kaidah struktur & etika karangan khas/*feature* (`judul -> lead -> bridge -> body -> punch`, bebas stereotipe/SARA, perlindungan data pribadi; `Panduan Guru Bahasa Indonesia Tingkat Lanjut Kelas XII`, 2025, hlm. 228–237).
+- Referensi baru: `references/pengawasan-bahasa-feature-eydv.md`.
+
 ### Siklus 59: Tesaurus Pusat Bahasa, Pedoman Jurnal Dikbud, & EYD V / KBBI (`870 -> 880` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**

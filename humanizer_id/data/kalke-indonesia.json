@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 880
+    "total_entri": 890
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4529,6 +4529,30 @@
           "penjelasan": "Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan (Balitbang Kemendikbud, hlm. 1-4) menetapkan standar editorial artikel ilmiah terakreditasi: judul maksimal 14 kata, nama penulis bebas gelar/pangkat/jabatan, abstrak 1 paragraf 150-200 kata yang steril dari sitasi/akronim/rumus, serta simpulan yang langsung menjawab rumusan masalah tanpa menyalin ulang pembahasan.",
           "contoh_salah": "Oleh Dr. Budi Santoso, M.Pd. Abstrak: Menurut Robinson (2009), skor KKM meningkat dengan rumus y = ax + b [1]. Simpulan: Seperti telah dibahas di atas, berikut ringkasan ulang seluruh tabel hasil penelitian ini.",
           "contoh_benar": "Oleh Budi Santoso. Abstrak: Penelitian ini menganalisis peningkatan kompetensi literasi siswa melalui pembelajaran berbasis proyek di sekolah menengah. Simpulan: Pembelajaran berbasis proyek terbukti menjawab rumusan masalah pertama dengan menaikkan rata-rata skor literasi sebesar dua belas poin."
+        },
+        {
+          "id": "PGW-001",
+          "pola": "[telaah] peminggiran kedudukan bahasa negara pada dokumen resmi/lanskap multibahasa (bahasa Indonesia di bawah/belakang bahasa asing atau tanpa peran pelengkap-penyerta) serta pengabaian 11 aspek pengawasan dokumen",
+          "asal_frasa": "Tata Cara dan Mekanisme Pengawasan terhadap Penggunaan Bahasa Indonesia (Wawan Prihartono, Riza Sukma, dkk., Pusat Pembinaan Bahasa dan Sastra, Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek, 2023, ISBN 978-623-118-878-6, hlm. 15, 23, 32)",
+          "saran_pengganti": [
+            "Pada dokumen resmi, layanan publik, rambu, dan informasi produk/media multibahasa, tempatkan bahasa Indonesia secara utama (tunggal, di atas, atau di depan bahasa daerah/asing); posisikan bahasa daerah hanya sebagai pelengkap dan bahasa asing sebagai penyerta",
+            "Audit kelaikan dokumen resmi terhadap 11 aspek pengawasan (pembentukan kata, penyusunan kalimat, teknik penulisan, pengejaan, kejernihan pengertian, kelugasan, kebakuan, keserasian, ketaatasasan, bahasa daerah pelengkap, bahasa asing penyerta) dengan tiga indikator utama: ejaan, diksi, dan kalimat efektif"
+          ],
+          "penjelasan": "Pedoman Pengawasan Bahasa Indonesia (Prihartono dkk., Badan Bahasa 2023, hlm. 15, 23, 32) menetapkan kriteria operasional pengutamaan bahasa negara sesuai Perpres 63/2019: bahasa Indonesia wajib menempati posisi paling atas/depan, sementara bahasa daerah berfungsi sebagai pelengkap dan bahasa asing sebagai penyerta. Dokumen resmi diperiksa secara preventif dan klinis menggunakan 11 tolok ukur kelayakan bahasa.",
+          "contoh_salah": "Papan informasi layanan publik menuliskan 'PUBLIC INFORMATION DESK' di baris atas dengan huruf besar, lalu terjemahan kecil 'Meja Informasi Publik' di bawahnya tanpa keserasian ejaan.",
+          "contoh_benar": "Papan informasi layanan publik menuliskan 'Meja Informasi Publik' di baris paling atas dengan ukuran huruf utama, disertai teks penyerta *Public Information Desk* di bawahnya."
+        },
+        {
+          "id": "FTR-001",
+          "pola": "[telaah] pencampuradukan kaidah kebahasaan dan struktur teks karangan khas/feature (judul-lead-bridge-body-punch, naratif-deskriptif berimbang) dengan berita langsung (straight news), atau penyisipan stereotipe budaya dan data pribadi tanpa izin",
+          "asal_frasa": "Panduan Guru Bahasa Indonesia Tingkat Lanjut untuk SMA/MA Kelas XII Edisi Revisi (Nurul Lutfia Rochmah, Ramajani Sinaga, & Sa'bani, Pusat Perbukuan BSKAP Kemendikdasmen RI, 2025, ISBN 978-634-00-2486-9, Bab IV hlm. 228-237, Tabel 4.7 hlm. 230)",
+          "saran_pengganti": [
+            "Bedakan tegas teks berita langsung (objektif, lugas, berstruktur tetap, berjangka pendek) dari karangan khas/feature (naratif-deskriptif sastrawi yang memadukan observasi, wawancara, serta riset dalam alur judul -> teras/lead -> jembatan/bridge -> tubuh/body -> penutup/punch)",
+            "Saat menyusun karangan khas sosial-budaya, hindari reduksi budaya sempit hanya pada seni pertunjukan, singkirkan generalisasi/stereotipe serta unsur SARA, dan lindungi privasi narasumber dengan tidak mencantumkan data pribadi tanpa izin"
+          ],
+          "penjelasan": "Panduan Guru Bahasa Indonesia Tingkat Lanjut Kelas XII Edisi Revisi (Rochmah dkk., Kemendikdasmen 2025, hlm. 228-237; Tabel 4.7 hlm. 230) membedakan karakter teks karangan khas (feature) dari teks berita biasa: karangan khas menekankan penceritaan mendalam berbasis riset dan wawancara dengan struktur judul-lead-bridge-body-punch, bukan laporan fakta kering; penulisannya wajib bebas stereotipe, bebas SARA, serta menjaga kerahasiaan data pribadi subjek.",
+          "contoh_salah": "Tulisan karangan khas budaya itu hanya menyalin deret angka statistik tanpa alur penceritaan, menyebut tradisi masyarakat lokal sebagai kebiasaan terbelakang, dan mencantumkan nomor telepon pribadi narasumber.",
+          "contoh_benar": "Tulisan karangan khas budaya itu dibuka dengan teras naratif hasil observasi, mengalir menuju pembahasan tradisi lokal secara objektif dan respektif berdasarkan wawancara, serta menjaga kerahasiaan data pribadi narasumber."
         }
       ]
     },
@@ -10743,9 +10767,97 @@
           "penjelasan": "Tesaurus Bahasa Indonesia Pusat Bahasa (2008, hlm. vii, xi-xii) menegaskan bahwa deret sinonim dalam satu lema menghimpun kosakata lintas ragam (baku, cakapan 'cak', kiasan 'ki', kontemporer, arkais) sekaligus relasi hiponimi. Penggantian kata secara mekanis tanpa memeriksa keselarasan ragam dan ketepatan hiponim merusak ketakziman laras serta ketepatan semantis kalimat.",
           "contoh_salah": "Dalam laporan audit tata kelola, panitia mencoret aturan yang dianggap gelap serta mengganti istilah bordir menjadi jahit umum agar terasa lebih luwes bagi para cowok pekerja.",
           "contoh_benar": "Dalam laporan audit tata kelola, panitia membatalkan aturan yang dinilai ilegal serta mempertahankan istilah teknis bordir agar lebih tepat bagi para pekerja laki-laki."
+        },
+        {
+          "id": "EYD-146",
+          "pola": "bolpen",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "bolpoin"
+          ],
+          "penjelasan": "Serapan bahasa Inggris 'ballpoint' dibakukan dalam KBBI (BSE 2008, hlm. 214) dan Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025, hlm. 64) menjadi 'bolpoin', bukan 'bolpen'.",
+          "contoh_salah": "Peserta ujian diwajibkan membawa bolpen bertinta hitam ke ruang tes.",
+          "contoh_benar": "Peserta ujian diwajibkan membawa bolpoin bertinta hitam ke ruang tes."
+        },
+        {
+          "id": "EYD-147",
+          "pola": "ekspress",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ekspres"
+          ],
+          "penjelasan": "EYD V (Bab IV.B.3, hlm. 74; Bab IV.A.87, hlm. 72) menetapkan penyerapan huruf 'x' tengah kata menjadi 'ks' serta penyederhanaan konsonan ganda menjadi konsonan tunggal, sehingga bentuk baku dalam KBBI (BSE 2008, hlm. 380) adalah 'ekspres', bukan 'ekspress'.",
+          "contoh_salah": "Layanan pengiriman ekspress menjangkau seluruh kecamatan dalam dua puluh empat jam.",
+          "contoh_benar": "Layanan pengiriman ekspres menjangkau seluruh kecamatan dalam dua puluh empat jam."
+        },
+        {
+          "id": "EYD-148",
+          "pola": "kemaren",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kemarin"
+          ],
+          "penjelasan": "Bentuk baku adverbia penunjuk hari sebelum hari ini dalam KBBI (BSE 2008, hlm. 678) dan Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025, hlm. 70) adalah 'kemarin', bukan bentuk lisan takbaku 'kemaren'.",
+          "contoh_salah": "Rapat koordinasi anggaran telah dilaksanakan kemaren sore di ruang aula.",
+          "contoh_benar": "Rapat koordinasi anggaran telah dilaksanakan kemarin sore di ruang aula."
+        },
+        {
+          "id": "EYD-149",
+          "pola": "kuwalahan",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kewalahan"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 717, 1614) adalah 'kewalahan' (tidak sanggup mengatasi karena terlalu banyak beban), bukan varian takbaku 'kuwalahan'.",
+          "contoh_salah": "Petugas loket sempat kuwalahan melayani lonjakan pemohon pada hari terakhir pendaftaran.",
+          "contoh_benar": "Petugas loket sempat kewalahan melayani lonjakan pemohon pada hari terakhir pendaftaran."
+        },
+        {
+          "id": "EYD-150",
+          "pola": "mangkok",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mangkuk"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 913) merujuksilangkan bentuk takbaku 'mangkok' ke lema baku 'mangkuk'.",
+          "contoh_salah": "Sampel cairan ditempatkan ke dalam mangkok porselen sebelum dipanaskan di laboratorium.",
+          "contoh_benar": "Sampel cairan ditempatkan ke dalam mangkuk porselen sebelum dipanaskan di laboratorium."
+        },
+        {
+          "id": "EYD-151",
+          "pola": "rapih",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rapi"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 1171) dan Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025, hlm. 61) adalah 'rapi' (serta 'merapikan', 'kerapian') tanpa huruf 'h' di akhir kata, bukan 'rapih'.",
+          "contoh_salah": "Seluruh berkas arsip dinas disusun dengan rapih berdasarkan tahun penerbitan.",
+          "contoh_benar": "Seluruh berkas arsip dinas disusun dengan rapi berdasarkan tahun penerbitan."
+        },
+        {
+          "id": "EYD-152",
+          "pola": "seprei",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "seprai"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1324) merujuksilangkan bentuk takbaku 'seprei' ke lema baku 'seprai' dengan pelambangan diftong 'ai' di akhir kata (EYD V Bab I.D.2, hlm. 7).",
+          "contoh_salah": "Standar kebersihan asrama mewajibkan penggantian seprei setiap pekan.",
+          "contoh_benar": "Standar kebersihan asrama mewajibkan penggantian seprai setiap pekan."
+        },
+        {
+          "id": "EYD-153",
+          "pola": "trilyun",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "triliun"
+          ],
+          "penjelasan": "EYD V (Bab III.G.5, hlm. 31; Bab IV.A.91, hlm. 73) membakukan penulisan bilangan besar menjadi 'triliun' (menggunakan 'i', bukan 'y'), selaras dengan lema KBBI (BSE 2008, hlm. 1546).",
+          "contoh_salah": "Realisasi investasi infrastruktur tahun ini mencapai seratus dua puluh trilyun rupiah.",
+          "contoh_benar": "Realisasi investasi infrastruktur tahun ini mencapai seratus dua puluh triliun rupiah."
         }
       ]
     }
   },
-  "total_entri": 880
+  "total_entri": 890
 }
