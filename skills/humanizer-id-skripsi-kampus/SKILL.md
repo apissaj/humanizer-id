@@ -66,6 +66,7 @@ Sub-kaidah domain Humanizer ID untuk **skripsi, tesis, disertasi, dan proposal r
    - **Saran** khusus memuat keterbatasan teknis penelitian dan rekomendasi terukur bagi penelitian lanjutan atau pengguna sistem.
 5. **Rujukan Visual:** ubah penunjuk spasial semu (*tabel di bawah ini*, *grafik di atas*) menjadi nomor eksplisit (*Tabel 4.1*, *Gambar 3.2*) mengikuti konvensi bab kampus aktif.
 6. **Anatomi Artikel Jurnal Ilmiah (`PJK-001`):** batasi judul maksimal 14 kata spesifik bermuatan kata kunci, tulis nama penulis tanpa gelar/pangkat/jabatan, susun abstrak 1 paragraf 150–200 kata tanpa sitasi/catatan kaki/akronim/rumus, dan rumuskan simpulan yang langsung menjawab rumusan masalah (bukan salin-ulang pembahasan) dengan proporsi IMRaD `10%–15%–10%–50%–15%` (*Pedoman Penulisan Artikel Jurnal Pendidikan dan Kebudayaan*, Balitbang Kemendikbud, hlm. 1–4).
+7. **Pembahasan Berbasis Teori, Pemaknaan Simpulan & Daftar Pustaka Alfabetis (`MKI-003`, `MKI-004`):** lengkapi pembahasan makalah dengan data empiris serta landasan teori/pandangan ahli dan susun simpulan sebagai pemaknaan yang merujuk kembali ke rumusan masalah pendahuluan (`MKI-003`); susun daftar pustaka secara alfabetis dengan lima unsur lengkap berformat baku `Penulis. Tahun. Judul. Kota: Penerbit.` (`MKI-004`; Modul Karya Ilmiah Kelas XI Kemendikbud 2020, hlm. 13–18).
 
 ```bash
 # Audit bab skripsi dengan preset akademik dan konvensi kampus spesifik

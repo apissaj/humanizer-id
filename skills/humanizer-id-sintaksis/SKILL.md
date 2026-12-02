@@ -322,3 +322,9 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 ### DB. Sinkronisasi Subjek Anak Kalimat (*Dangling Modifier*) & Kesejajaran Koordinatif (`SPU-001`, Seri Pelatihan UKBI Ed. 2, hlm. 18–22)
 
 1. **Pola:** subjek anak kalimat pembuka keterangan/aposisi tidak merujuk subjek induk kalimat (*Sebagai negara kepulauan, spesies beragam dimiliki Indonesia* atau *Ketika berusia tiga tahun, Anda dapat mengajari...*) atau perincian koordinatif tidak sejajar kelas katanya (*mendetoksifikasi dan pembersihan*) → **Perbaikan:** samakan subjek anak kalimat dengan subjek induk aktif (*Sebagai negara kepulauan, Indonesia memiliki spesies beragam*) atau eksplisitkan subjeknya (*Ketika anak Anda berusia tiga tahun...*), serta sejajarkan kelas kata perincian (*pendetoksifikasian dan pembersihan*) (`SPU-001`, hlm. 18–22).
+
+---
+
+### DC. Koma Subjek-Predikat, Kausal Ganda & Preposisi Frekuensi (`MRK-001`, `MRK-002`, Oktavia dkk., Badan Bahasa 2017)
+
+1. **Pola:** tanda koma tunggal memisahkan subjek-predikat (*Pernikahan, merupakan...*), konjungsi *karena* ganda dalam satu kalimat majemuk bertingkat, atau preposisi mubazir sebelum keterangan frekuensi (*Di setiap akhir pekan...*) → **Perbaikan:** hapus koma tunggal S-P, ganti salah satu *karena* dengan *disebabkan* / susun ulang klausa kausal, dahulukan inti klausa sesudah kopula *adalah*, dan hilangkan preposisi *di/pada* sebelum *setiap...* (`MRK-001`, `MRK-002`, hlm. 34, 39, 49, 78, 82, 85, 93).

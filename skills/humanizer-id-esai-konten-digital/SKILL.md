@@ -43,6 +43,7 @@ Sub-kaidah domain Humanizer ID untuk esai populer, artikel blog, buletin (*newsl
 
 1. **Pola:** judul salindia (*slide*) berupa label hampa (*Hasil*, *Latar Belakang*) berisi paragraf penuh 80 kata → **Perbaikan:** ubah judul salindia menjadi simpulan inti (*Waktu muat turun 42% setelah pemangkasan kueri*) dengan maksimal 3–5 butir paralel ringkas berverba aktif.
 2. **Pola:** istilah digital mentah pada teks publik/web (*download*, *upload*, *link*, *podcast*, *selfie*, *content creator*, *live streaming*, *online/offline*) → **Perbaikan:** gunakan padanan baku yang sudah akrab di publik (*unduh*, *unggah*, *tautan*, *siniar*, *swafoto*, *kreator konten*, *siaran langsung daring*, *daring/luring*) sesuai `data/glosarium-lintas-bidang.json`.
+3. **Pola:** publikasi insidental ruang publik (brosur, poster, spanduk, selebaran) menulis istilah asing/daerah tegak, memenggal kalimat tanpa S-P, atau membalik hukum DM (*Padang Restaurant*) → **Perbaikan:** cetak miring istilah asing/daerah belum terserap, lengkapi S-P dalam paragraf padu, bedakan `di`/`di-` & kapital geografi, serta utamakan padanan Indonesia berhukum DM sesuai UU 24/2009 Pasal 37 (`PBI-001`, Jerniati, KBI XI 2018, hlm. 5–12).
 
 ---
 

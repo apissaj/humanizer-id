@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 900
+    "total_entri": 930
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4577,6 +4577,66 @@
           "penjelasan": "Kaidah pembentukan kata dan penyuntingan kalimat artikel ilmiah mewajibkan tanda hubung pada afiksasi singkatan kapital serta menghindari pemborosan unsur jamak ganda maupun kata cakapan lisan (Harijanti & Harianto, Modul Kohesi dan Koherensi Kelas XII, 2020, hlm. 19-21).",
           "contoh_salah": "Para ibu-ibu serta temen-temen pekerja menolak rencana memPHKan karyawan secara sepihak.",
           "contoh_benar": "Para ibu serta teman-teman pekerja menolak rencana mem-PHK-an karyawan secara sepihak."
+        },
+        {
+          "id": "MRK-001",
+          "pola": "[telaah] kerancuan deiksis wacana ini vs itu, koma pemisah langsung subjek-predikat, & pengulangan konjungsi kausal karena dalam satu kalimat",
+          "asal_frasa": "Bahan Ajar Pengayaan Bahasa Indonesia: Latihan Merespons Kaidah dan Pemahaman Bacaan (Wenny Oktavia, Kaniah, Kity Karenisa, Reza Zahrotunissa, & Tiara Prameswari, Badan Pengembangan dan Pembinaan Bahasa, 2017, hlm. 4, 34, 49, 66, 78, 82, 93; ISBN 978-602-437-388-7)",
+          "saran_pengganti": [
+            "Gunakan pemarkah 'itu' untuk acuan anaforis (merujuk kalimat/pernyataan yang sudah disebut sebelumnya), sedangkan 'ini' untuk acuan kataforis yang dijelaskan kemudian (hlm. 4, 66)",
+            "Hapus tanda koma yang memisahkan subjek dan predikat secara langsung ('Pernikahan merupakan...', bukan '*Pernikahan, merupakan...', hlm. 49, 93), serta jangan mengawali komplemen kalimat ekuatif 'adalah' dengan keterangan waktu sebelum inti klausa (hlm. 78)",
+            "Hindari pengulangan konjungsi kausal 'karena' dua kali dalam satu kalimat majemuk bertingkat; ganti salah satunya dengan 'disebabkan' atau susun ulang klausa sebab-akibatnya (hlm. 34, 82)"
+          ],
+          "penjelasan": "Oktavia dkk. (Badan Bahasa, 2017, hlm. 66, 78, 82, 93) menetapkan batas ketat efektivitas dan kohesi kalimat: (1) pemarkah 'ini' mengacu pada bagian yang disebutkan kemudian, sedangkan acuan mundur memakai 'itu'; (2) fungsi subjek dan predikat bertaut erat sehingga tidak boleh dipisahkan tanda koma tunggal; (3) komplemen definisi sesudah 'adalah' langsung memuat klausa inti sebelum keterangan situasi; serta (4) dua klausa kausal beruntun tidak boleh sama-sama memakai konjungsi 'karena'.",
+          "contoh_salah": "Pernikahan, merupakan ikatan sakral yang menuntut kesiapan matang. Hal ini juga berlaku bagi pasangan muda karena banyak rencana tertunda karena biaya belum mencukupi.",
+          "contoh_benar": "Pernikahan merupakan ikatan sakral yang menuntut kesiapan matang. Hal itu juga berlaku bagi pasangan muda karena banyak rencana tertunda disebabkan biaya belum mencukupi."
+        },
+        {
+          "id": "IKL-001",
+          "pola": "[telaah] ketidakbakuan, ketidaklaziman, ketidakehematan, dan ketidakcermatan diksi pada iklan media cetak/penawaran (istilah asing mentah, sinonim mubazir seperti kredit dan angsuran, atau kolokasi tidak tepat)",
+          "asal_frasa": "Pemakaian Bahasa Indonesia dalam Iklan Surat Kabar Kalimantan Barat (Wahyu Damayanti, Pusat Bahasa Depdiknas / Balai Bahasa Provinsi Kalimantan Barat, 2006, ISBN 978-979-685-617-6, Bab II hlm. 13-31, Bab III hlm. 71-91, Bab IV hlm. 92-93)",
+          "saran_pengganti": [
+            "Gunakan kata baku dan serapan sesuai ejaan resmi (mis. servis, diskon, aksesori, kuitansi, purnajual, subagen; pisahkan preposisi di dari prefiks di-), serta prioritaskan kata populer yang lazim dipahami masyarakat umum dibanding jargon asing/ilmiah tertutup pada iklan massal",
+            "Terapkan asas kehematan dan kecermatan diksi: hapus pasangan sinonim atau hipernim tersirat (kredit dan angsuran, wisata dan tour, melayani service -> memperbaiki, ramuan jamu -> jamu, alat penyadap -> penyadap) serta pilih kolokasi dan afiksasi yang tepat konteks (membasmi jamur bukan mematikan jamur; baja berlapis bukan baja lapis)"
+          ],
+          "penjelasan": "Bahasa iklan surat kabar berfungsi sebagai sarana komunikasi massal sekaligus teladan pemakaian bahasa Indonesia di ruang media cetak; oleh sebab itu redaktur, penulis iklan, dan korektor bahasa wajib menegakkan empat syarat diksi — kebakuan, kelaziman, kehematan, dan kecermatan (Damayanti, Pusat Bahasa 2006, hlm. 2-5, 92-93).",
+          "contoh_salah": "Melayani service dan reparasi segala macam-macam alat penghemat listrik dengan garansi warranty serta lapisan anti karat baja lapis.",
+          "contoh_benar": "Memperbaiki segala penghemat listrik dengan jaminan resmi serta pelapis antikarat dari baja berlapis."
+        },
+        {
+          "id": "PBI-001",
+          "pola": "[telaah] pengabaian cetak miring istilah asing/daerah, kalimat buntung tanpa subjek/predikat, serta peminggiran padanan Indonesia berhukum DM pada publikasi insidental ruang publik (brosur, poster, spanduk, selebaran)",
+          "asal_frasa": "Penggunaan Bahasa Indonesia dalam Publikasi Insidental di Kabupaten Selayar Sulawesi Selatan (Jerniati I., Balai Bahasa Provinsi Sulawesi Selatan, Prosiding Kongres Bahasa Indonesia XI [KBI XI], Kemendikbud, 2018, hlm. 1-12)",
+          "saran_pengganti": [
+            "Cetak miring (italic) setiap kata asing maupun kosakata bahasa daerah yang belum terserap dalam naskah publikasi insidental berbahasa Indonesia, pisahkan preposisi di dengan prefiks di-, dan terapkan huruf kapital pada nama geografi (mis. Kota Benteng, Kampung Tenro)",
+            "Pastikan setiap kalimat informasi/promosi pada brosur, poster, atau spanduk memiliki Subjek dan Predikat yang utuh dalam paragraf yang padu (tidak memenggal klausa tanpa subjek atau predikat), serta utamakan penamaan/keterangan jasa berbahasa Indonesia sesuai hukum DM dan UU No. 24 Tahun 2009 Pasal 37 (mis. Restoran Padang, bukan Padang Restaurant)"
+          ],
+          "penjelasan": "Kajian publikasi insidental (brosur, buletin, poster, selebaran, dan spanduk) menunjukkan kesalahan paling menonjol berupa istilah asing/daerah yang dicetak tegak, kalimat fragmentaris tanpa subjek atau predikat, paragraf satu-dua kalimat yang terputus, serta penamaan produk/jasa berstruktur bahasa asing (Jerniati, KBI XI 2018, hlm. 5-12).",
+          "contoh_salah": "Selayar Beach Hotel dekat spot diving dan songkabala. Sangat cocok untuk menikmati sunset. Dibangun dikampung pesisir kota Benteng.",
+          "contoh_benar": "Hotel Pantai Selayar terletak dekat lokasi penyelaman (*diving*) dan tradisi *songkabala*. Lokasi ini sangat cocok untuk menikmati matahari terbenam (*sunset*). Fasilitas tersebut dibangun di kampung pesisir Kota Benteng."
+        },
+        {
+          "id": "MKI-003",
+          "pola": "[telaah] pembahasan makalah tanpa data pendukung dan landasan teori ahli, serta simpulan sekadar meringkas uraian tanpa pemaknaan yang mengacu kembali ke rumusan masalah pendahuluan",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XI: Karya Ilmiah KD 3.15 (Direktorat SMA Kemendikbud, 2020, hlm. 13)",
+          "saran_pengganti": [
+            "Lengkapi bagian pembahasan dengan data pendukung empiris dan argumentasi berlandaskan pandangan ahli serta teori yang relevan",
+            "Rumuskan simpulan sebagai pemaknaan atas hasil diskusi pembahasan yang mengacu kembali ke permasalahan pada bagian pendahuluan, bukan sekadar ringkasan"
+          ],
+          "penjelasan": "Bagian pembahasan makalah harus mengeksplorasi jawaban masalah dengan data pendukung dan argumentasi berlandaskan pandangan ahli serta teori relevan, sedangkan simpulan bukan ringkasan pembahasan melainkan pemaknaan penulis terhadap hasil kajian yang mengacu kembali ke permasalahan pada pendahuluan (Modul Karya Ilmiah Kelas XI, Direktorat SMA Kemendikbud, 2020, hlm. 13).",
+          "contoh_salah": "Simpulan ini meringkas kembali seluruh uraian pembahasan tanpa menautkan maknanya pada rumusan masalah pendahuluan dan tanpa dukungan data maupun teori ahli.",
+          "contoh_benar": "Berdasarkan data observasi dan kajian teori literasi, simpulan ini memaknai peningkatan ketuntasan membaca sebagai jawaban atas dua rumusan masalah pada pendahuluan."
+        },
+        {
+          "id": "MKI-004",
+          "pola": "[telaah] daftar pustaka makalah tidak disusun alfabetis, tidak memuat lima unsur lengkap (nama penulis, tahun terbit, judul, kota penerbit, nama penerbit), atau menyalahi tanda baca baku",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa Indonesia Kelas XI: Karya Ilmiah KD 3.15 (Direktorat SMA Kemendikbud, 2020, hlm. 13-14, 17-18)",
+          "saran_pengganti": [
+            "Susun daftar pustaka secara alfabetis dengan format baku: Nama Penulis. Tahun. Judul Karya. Kota Penerbit: Nama Penerbit."
+          ],
+          "penjelasan": "Sumber daftar pustaka makalah (buku, jurnal, majalah, surat kabar, atau laman internet) wajib disusun secara alfabetis dan memuat lima unsur berurutan—nama penulis, tahun/edisi penerbitan, judul, kota penerbit, dan nama penerbit—dengan tanda titik pemisah antarunsur serta titik dua di antara kota dan penerbit (Modul Karya Ilmiah Kelas XI, Direktorat SMA Kemendikbud, 2020, hlm. 13-14 & Evaluasi butir 5 hlm. 17-18).",
+          "contoh_salah": "Koentjaraningrat, Kebudayaan Mentalitas dan Pembangunan. Gramedia, Jakarta. 2019",
+          "contoh_benar": "Koentjaraningrat. 2019. Kebudayaan Mentalitas dan Pembangunan. Jakarta: Gramedia."
         }
       ]
     },
@@ -10967,9 +11027,287 @@
           "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) adalah 'surga' (vokal 'u' pada suku pertama), bukan 'sorga'.",
           "contoh_salah": "Naskah sastra klasik itu melukiskan taman firdaus sebagai gambaran sorga.",
           "contoh_benar": "Naskah sastra klasik itu melukiskan taman firdaus sebagai gambaran surga."
+        },
+        {
+          "id": "EYD-162",
+          "pola": "absorbsi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "absorpsi"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 5) merujuksilangkan bentuk takbaku 'absorbsi' ke lema baku 'absorpsi' (Fisika/Kedokteran: serapan; proses penyerapan), selaras dengan penyesuaian konsonan serapan 'ps' dalam EYD V.",
+          "contoh_salah": "Pengukuran tingkat absorbsi cahaya dilakukan menggunakan spektrofotometer pada suhu ruang.",
+          "contoh_benar": "Pengukuran tingkat absorpsi cahaya dilakukan menggunakan spektrofotometer pada suhu ruang."
+        },
+        {
+          "id": "EYD-163",
+          "pola": "afdol",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "afdal"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 16) dan EYD V (Bab IV.A.1 & 33, hlm. 62) adalah 'afdal' (lebih baik, terbaik, lebih utama), bukan 'afdol'.",
+          "contoh_salah": "Musyawarah langsung menjadi cara yang paling afdol untuk menyelesaikan sengketa warga.",
+          "contoh_benar": "Musyawarah langsung menjadi cara yang paling afdal untuk menyelesaikan sengketa warga."
+        },
+        {
+          "id": "EYD-164",
+          "pola": "aktuil",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "aktual"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 32) merujuksilangkan bentuk takbaku 'aktuil' (pengaruh ejaan Belanda) ke lema baku 'aktual'.",
+          "contoh_salah": "Artikel opini tersebut mengulas persoalan ekonomi yang masih sangat aktuil di masyarakat.",
+          "contoh_benar": "Artikel opini tersebut mengulas persoalan ekonomi yang masih sangat aktual di masyarakat."
+        },
+        {
+          "id": "EYD-165",
+          "pola": "ampibi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "amfibi"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 55) merujuksilangkan bentuk takbaku 'ampibi' ke lema baku 'amfibi' (satwa bertulang belakang yang hidup di air dan di darat, atau kendaraan dua alam).",
+          "contoh_salah": "Tim konservasi mencatat penurunan populasi satwa ampibi di kawasan lahan basah itu.",
+          "contoh_benar": "Tim konservasi mencatat penurunan populasi satwa amfibi di kawasan lahan basah itu."
+        },
+        {
+          "id": "EYD-166",
+          "pola": "amuba",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ameba"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 56) merujuksilangkan bentuk takbaku 'amuba' ke lema baku 'ameba' untuk menyebut organisme bersel tunggal dalam kajian biologi.",
+          "contoh_salah": "Pengamatan mikroskopis terhadap sampel air kolam menemukan beberapa koloni amuba.",
+          "contoh_benar": "Pengamatan mikroskopis terhadap sampel air kolam menemukan beberapa koloni ameba."
+        },
+        {
+          "id": "EYD-167",
+          "pola": "cicak",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cecak"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 286) merujuksilangkan bentuk takbaku 'cicak' ke lema baku 'cecak' (hewan melata yang merayap di dinding dan langit-langit).",
+          "contoh_salah": "Laporan observasi fauna permukiman mencatat keberadaan cicak rumah di sudut ruangan.",
+          "contoh_benar": "Laporan observasi fauna permukiman mencatat keberadaan cecak rumah di sudut ruangan."
+        },
+        {
+          "id": "EYD-168",
+          "pola": "donatir",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "donator"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 362) merujuksilangkan bentuk takbaku 'donatir' ke lema baku 'donator' (penyumbang tetap; kata baku lain yang bermakna penyumbang dana adalah 'donatur').",
+          "contoh_salah": "Panitia beasiswa menyampaikan laporan pertanggungjawaban dana kepada para donatir tetap.",
+          "contoh_benar": "Panitia beasiswa menyampaikan laporan pertanggungjawaban dana kepada para donator tetap."
+        },
+        {
+          "id": "EYD-169",
+          "pola": "enersi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "energi"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 392) merujuksilangkan bentuk takbaku 'enersi' ke lema baku 'energi' (tenaga; daya kekuatan), selaras dengan pelafalan dan penulisan huruf 'g' pada serapan baku.",
+          "contoh_salah": "Transisi menuju sumber enersi terbarukan membutuhkan investasi jaringan listrik yang memadai.",
+          "contoh_benar": "Transisi menuju sumber energi terbarukan membutuhkan investasi jaringan listrik yang memadai."
+        },
+        {
+          "id": "EYD-170",
+          "pola": "hipnose",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "hipnosis"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 525) untuk keadaan seperti tidur karena sugesti adalah 'hipnosis' (berakhiran -sis), bukan 'hipnose'.",
+          "contoh_salah": "Terapi klinis tersebut memanfaatkan teknik hipnose untuk mengurangi kecemasan pasien.",
+          "contoh_benar": "Terapi klinis tersebut memanfaatkan teknik hipnosis untuk mengurangi kecemasan pasien."
+        },
+        {
+          "id": "EYD-171",
+          "pola": "ihtiar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ikhtiar"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 539 & 542) membakukan bentuk 'ikhtiar' dengan digraf 'kh' sesuai penyerapan huruf kha dalam EYD V Bab IV, bukan 'ihtiar'.",
+          "contoh_salah": "Pemulihan ekonomi daerah memerlukan ihtiar bersama antara pemerintah dan pelaku usaha.",
+          "contoh_benar": "Pemulihan ekonomi daerah memerlukan ikhtiar bersama antara pemerintah dan pelaku usaha."
+        },
+        {
+          "id": "EYD-172",
+          "pola": "influensa",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "influenza"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.94, hlm. 73) mempertahankan huruf 'z' pada kata serapan, selaras dengan lema baku KBBI (BSE 2008, hlm. 553) 'influenza', bukan 'influensa'.",
+          "contoh_salah": "Puskesmas menyelenggarakan vaksinasi tahunan untuk mencegah penularan virus influensa.",
+          "contoh_benar": "Puskesmas menyelenggarakan vaksinasi tahunan untuk mencegah penularan virus influenza."
+        },
+        {
+          "id": "EYD-173",
+          "pola": "kawatir",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "khawatir"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 653 & 718) dan Seri Penyuluhan Ejaan v2 (2025, hlm. 8) adalah 'khawatir' dengan gugus konsonan 'kh', bukan 'kawatir'.",
+          "contoh_salah": "Warga pesisir merasa kawatir terhadap potensi gelombang tinggi pada puncak musim hujan.",
+          "contoh_benar": "Warga pesisir merasa khawatir terhadap potensi gelombang tinggi pada puncak musim hujan."
+        },
+        {
+          "id": "EYD-174",
+          "pola": "kongkret",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "konkret"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 747-748), Seri Penyuluhan Ejaan v2 (2025, hlm. 103), dan Seri Penyuluhan Bentuk dan Pilihan Kata v2 (2025, hlm. 38) membakukan 'konkret', bukan 'kongkret'.",
+          "contoh_salah": "Rapat kerja tahunan merumuskan langkah kongkret untuk menekan angka pengangguran.",
+          "contoh_benar": "Rapat kerja tahunan merumuskan langkah konkret untuk menekan angka pengangguran."
+        },
+        {
+          "id": "EYD-175",
+          "pola": "ligitimasi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "legitimasi"
+          ],
+          "penjelasan": "Bentuk baku serapan dalam KBBI (BSE 2008, hlm. 833 & 859) mempertahankan vokal 'e' pada suku kata pertama menjadi 'legitimasi', bukan 'ligitimasi'.",
+          "contoh_salah": "Partisipasi pemilih yang tinggi memperkuat ligitimasi kebijakan pemerintahan daerah.",
+          "contoh_benar": "Partisipasi pemilih yang tinggi memperkuat legitimasi kebijakan pemerintahan daerah."
+        },
+        {
+          "id": "EYD-176",
+          "pola": "mujizat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mukjizat"
+          ],
+          "penjelasan": "Sesuai EYD V (Bab IV.A.3, hlm. 57) huruf 'ain pada akhir suku kata menjadi 'k', sehingga bentuk baku dalam KBBI (BSE 2008, hlm. 977 & 979) adalah 'mukjizat', bukan 'mujizat'.",
+          "contoh_salah": "Keselamatan seluruh penumpang dalam kecelakaan pesawat itu dianggap sebagai mujizat.",
+          "contoh_benar": "Keselamatan seluruh penumpang dalam kecelakaan pesawat itu dianggap sebagai mukjizat."
+        },
+        {
+          "id": "EYD-177",
+          "pola": "napsu",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "nafsu"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 992 & 996) merujuksilangkan bentuk takbaku 'napsu' ke lema baku 'nafsu' dengan mempertahankan huruf 'f' sesuai kaidah EYD V.",
+          "contoh_salah": "Pasien pascaoperasi mengalami penurunan napsu makan selama masa pemulihan.",
+          "contoh_benar": "Pasien pascaoperasi mengalami penurunan nafsu makan selama masa pemulihan."
+        },
+        {
+          "id": "EYD-178",
+          "pola": "rokhani",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rohani"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008, hlm. 1216-1217) adalah 'rohani' (tanpa sisipan 'k'), karena gabungan konsonan 'kh' dalam EYD V hanya digunakan untuk melambangkan bunyi kha Arab yang sesuai, bukan kata serapan yang sudah baku memakai 'h'.",
+          "contoh_salah": "Pembinaan jasmani dan rokhani peserta didik dilaksanakan secara berkala di sekolah.",
+          "contoh_benar": "Pembinaan jasmani dan rohani peserta didik dilaksanakan secara berkala di sekolah."
+        },
+        {
+          "id": "EYD-179",
+          "pola": "samudera",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "samudra"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1258) merujuksilangkan bentuk takbaku 'samudera' ke lema baku 'samudra' tanpa vokal sisipan 'e' di antara 'd' dan 'r'.",
+          "contoh_salah": "Kapal riset kelautan itu memetakan arus dalam di tengah samudera.",
+          "contoh_benar": "Kapal riset kelautan itu memetakan arus dalam di tengah samudra."
+        },
+        {
+          "id": "EYD-180",
+          "pola": "sariawan",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "seriawan"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1270, 1331) merujuksilangkan bentuk takbaku 'sariawan' ke lema baku 'seriawan' dengan vokal 'e' pada suku kata pertama.",
+          "contoh_salah": "Kekurangan vitamin C sering memicu keluhan sariawan pada mukosa mulut.",
+          "contoh_benar": "Kekurangan vitamin C sering memicu keluhan seriawan pada mukosa mulut."
+        },
+        {
+          "id": "EYD-181",
+          "pola": "sunnah",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sunah"
+          ],
+          "penjelasan": "EYD V (Bab IV.B.3, hlm. 74) menetapkan penyederhanaan konsonan ganda menjadi konsonan tunggal, selaras dengan KBBI (BSE 2008, hlm. 1389, 1392) yang membakukan 'sunah', bukan 'sunnah'.",
+          "contoh_salah": "Kajian fikih tersebut menguraikan perbedaan antara amalan wajib dan sunnah.",
+          "contoh_benar": "Kajian fikih tersebut menguraikan perbedaan antara amalan wajib dan sunah."
+        },
+        {
+          "id": "EYD-182",
+          "pola": "terlentang",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "telentang"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1478, 1510) membakukan bentuk dasar 'telentang' (berbaring dengan dada menghadap ke atas) dan merujuksilangkan bentuk hiperkoreksi takbaku 'terlentang' ke 'telentang'.",
+          "contoh_salah": "Pasien diminta berbaring terlentang selama pemeriksaan ultrasonografi berlangsung.",
+          "contoh_benar": "Pasien diminta berbaring telentang selama pemeriksaan ultrasonografi berlangsung."
+        },
+        {
+          "id": "EYD-183",
+          "pola": "tipes",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tifus"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1518, 1530) merujuksilangkan bentuk percakapan takbaku 'tipes' ke lema baku 'tifus' untuk penyakit usus menular disertai demam.",
+          "contoh_salah": "Pasien dirawat inap setelah hasil pemeriksaan darah mengonfirmasi gejala demam tipes.",
+          "contoh_benar": "Pasien dirawat inap setelah hasil pemeriksaan darah mengonfirmasi gejala demam tifus."
+        },
+        {
+          "id": "EYD-184",
+          "pola": "tribulan",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "triwulan"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1546-1547) merujuksilangkan bentuk takbaku 'tribulan' ke lema baku 'triwulan' untuk kurun waktu tiga bulan atau satu kuartal.",
+          "contoh_salah": "Laporan realisasi anggaran disusun setiap akhir tribulan untuk diaudit inspektorat.",
+          "contoh_benar": "Laporan realisasi anggaran disusun setiap akhir triwulan untuk diaudit inspektorat."
+        },
+        {
+          "id": "EYD-185",
+          "pola": "vulkanisir",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "vulkanisasi"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1611) merujuksilangkan akhiran '-ir' takbaku 'vulkanisir' ke lema baku 'vulkanisasi' (proses kimia membentuk karet mentah agar lebih kuat atau elastis).",
+          "contoh_salah": "Bengkel industri itu menerapkan proses vulkanisir pada ban kendaraan niaga.",
+          "contoh_benar": "Bengkel industri itu menerapkan proses vulkanisasi pada ban kendaraan niaga."
+        },
+        {
+          "id": "MRK-002",
+          "pola": "[telaah] preposisi mubazir sebelum keterangan frekuensi (*di setiap...), pemilahan mendengar vs mendengarkan & sufiks -i berulang, nomina inti bagi verba indekos, serta ejaan nama virus nonbinomial",
+          "asal_frasa": "Bahan Ajar Pengayaan Bahasa Indonesia: Latihan Merespons Kaidah dan Pemahaman Bacaan (Wenny Oktavia, Kaniah, Kity Karenisa, Reza Zahrotunissa, & Tiara Prameswari, Badan Pengembangan dan Pembinaan Bahasa, 2017, hlm. 21, 39, 44, 72, 75, 85-86, 90, 94; ISBN 978-602-437-388-7)",
+          "saran_pengganti": [
+            "Hilangkan preposisi 'pada' atau 'di' sebelum keterangan waktu frekuensi seperti 'setiap musim panen' atau 'setiap hari' (hlm. 39, 85)",
+            "Bedakan 'mendengar' dari 'mendengarkan' (untuk menyimak dengan serius, hlm. 21, 75) dan gunakan sufiks '-i' untuk tindakan berulang pada objek jamak (mis. 'memetiki apel-apel', hlm. 39, 86)",
+            "Lengkapi lema berkelas verba 'indekos' dengan nomina inti seperti 'rumah indekos' saat menyebut jenis bangunan/properti, bukan '*indekos' atau '*kos' berdiri sendiri (hlm. 44, 90)",
+            "Tulis kata serapan 'virus' secara tegak diikuti nama virus nonbinomial berhuruf kecil cetak miring sesuai hukum DM (mis. 'virus human papiloma', bukan '*Human Papiloma Virus', hlm. 72), serta tulis kata seru bahasa Indonesia ('wah') tegak tanpa tanda petik atau miring (hlm. 94)"
+          ],
+          "penjelasan": "Oktavia dkk. (Badan Bahasa, 2017, hlm. 72, 75, 85-86, 90, 94) merinci sejumlah kaidah diksi, morfologi, dan ejaan kontekstual: keterangan waktu frekuensi tidak memerlukan preposisi pendahulu; penyimakan aktif memakai 'mendengarkan' dan aksi berulang pada objek jamak memakai sufiks '-i'; lema verba 'indekos' memerlukan nomina 'rumah' untuk mengacu pada bangunan; nama virus bukanlah nama ilmiah binomial sehingga 'virus' ditulis tegak dan nama asingnya nonkapital cetak miring; serta kata seru bahasa Indonesia tidak perlu diapit tanda petik maupun dimiringkan.",
+          "contoh_salah": "Di setiap akhir pekan, mahasiswa yang tinggal di rumah kos itu sering memetik apel-apel kebun sambil mendengar rekaman kuliah tentang Human Papiloma Virus.",
+          "contoh_benar": "Setiap akhir pekan, mahasiswa yang tinggal di rumah indekos itu sering memetiki apel-apel kebun sambil mendengarkan rekaman kuliah tentang virus *human papiloma*."
         }
       ]
     }
   },
-  "total_entri": 900
+  "total_entri": 930
 }

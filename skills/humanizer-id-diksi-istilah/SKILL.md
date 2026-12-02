@@ -226,3 +226,4 @@ Catatan penelitian (Kobak dkk., 2025): Studi 15,1 juta abstrak PubMed membuktika
 ### TSR. Pemilihan Sinonim, Label Ragam & Relasi Hiponimi (`TSR-001`, *Tesaurus Bahasa Indonesia Pusat Bahasa* 2008, hlm. vii, xi–xii)
 
 - **Saring label ragam & presisi hiponimi (`TSR-001`):** saat memvariasikan diksi, singkirkan sinonim berlabel `cak` (cakapan, mis. *cowok*) dan `ki` (kiasan, mis. *gelap* untuk *haram*, *mencoret* untuk *membatalkan*) dari tulisan resmi/ilmiah, serta jaga relasi hipernim–hiponim agar istilah teknis spesifik (mis. *bordir, kelim, obras* vs *jahit*) tidak kabur.
+- **Presisi kelas kata & verba penyimakan (`MRK-002`):** bedakan *mendengar* dari *mendengarkan* (menyimak serius), dan lengkapi lema verba *indekos* dengan nomina inti *rumah indekos* saat menyebut jenis bangunan (Oktavia dkk., Badan Bahasa 2017, hlm. 21, 44, 75, 90).

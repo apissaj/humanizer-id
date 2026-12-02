@@ -4,6 +4,18 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Batch Besar Siklus 62–64: 4 Buku Resmi API EPrints & 24 Kaidah EYD V / KBBI (`900 -> 930` kaidah)
+
+- **EYD V & KBBI (`EYD-162`..`EYD-185`, 24 regex aktif + autofix):**
+  - Siklus 62 (A–G): `absorbsi`→`absorpsi`, `afdol`→`afdal`, `aktuil`→`aktual`, `ampibi`→`amfibi`, `amuba`→`ameba`, `cicak`→`cecak`, `donatir`→`donator`, `enersi`→`energi`.
+  - Siklus 63 (H–N): `hipnose`→`hipnosis`, `ihtiar`→`ikhtiar`, `influensa`→`influenza`, `kawatir`→`khawatir`, `kongkret`→`konkret`, `ligitimasi`→`legitimasi`, `mujizat`→`mukjizat`, `napsu`→`nafsu`.
+  - Siklus 64 (O–Z): `rokhani`→`rohani`, `samudera`→`samudra`, `sariawan`→`seriawan`, `sunnah`→`sunah`, `terlentang`→`telentang`, `tipes`→`tifus`, `tribulan`→`triwulan`, `vulkanisir`→`vulkanisasi`.
+- **6 Kaidah Telaah Editorial dari 4 Buku Resmi API EPrints (`repo_15968`, `repo_3316`, `repo_10463`, `repo_21898`):**
+  - `MRK-001`, `MRK-002`: deiksis `itu` vs `ini`, larangan koma S-P & `karena` ganda, preposisi frekuensi, `mendengarkan` & sufiks `-i`, `rumah indekos`, ejaan nama virus nonbinomial (*Bahan Ajar Pengayaan Bahasa Indonesia*, Badan Bahasa 2017).
+  - `IKL-001`, `PBI-001`: 4 syarat diksi iklan media cetak (*Pusat Bahasa* 2006) serta cetak miring istilah asing/daerah & keutuhan S-P publikasi insidental ruang publik (*KBI XI* 2018).
+  - `MKI-003`, `MKI-004`: landasan data/teori pada pembahasan & simpulan pemaknaan, serta format alfabetis 5 unsur daftar pustaka (*Modul Karya Ilmiah Kelas XI*, Kemendikbud 2020).
+- Seluruh 30 kaidah tersinkron penuh ke `skills/*/SKILL.md`; rujukan baru di `references/batch-api-siklus-62-64.md`.
+
 ### Siklus 61: Modul Kohesi & Koherensi (via API EPrints Kemendikdasmen) & EYD V / KBBI (`890 -> 900` kaidah)
 
 - **Pengambil Buku via API (`work/cari_buku.py`):** menambahkan utilitas pencari dan pengunduh PDF resmi dari API EPrints `repositori.kemendikdasmen.go.id` (mengunduh `repo_20200` dan `repo_15968` ke `books/`).

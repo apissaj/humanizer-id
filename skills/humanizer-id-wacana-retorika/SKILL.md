@@ -208,5 +208,6 @@ Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/
 
 1. **Pola:** jumlah rincian tidak cocok dengan janji kalimat topik (*tiga faktor* hanya dijelaskan dua), alur urutan melompat, atau berganti sudut pandang (*Anda* → *para pembaca*) di tengah paragraf → **Perbaikan:** tuntaskan seluruh klasifikasi yang dijanjikan, ikuti satu pola urutan sistematis (kronologis/spasial/umum-khusus/sebab-akibat), dan jaga konsistensi sudut pandang penulis-pembaca (`KTT-001`, Suladi 2019, hlm. 55–62).
 2. **Pola:** paragraf artikel ilmiah kehilangan tautan kohesif antarkalimat atau memuat kalimat fragmen tanpa subjek (*Akan terjadi di lebih dari separuh wilayah...*) → **Perbaikan:** pastikan satu gagasan utama bertautan lewat konjungsi antarparagraf/antarkalimat tepat dan lengkapi subjek pada kalimat fragmen (`KHS-001`, Modul Kohesi & Koherensi Kelas XII Kemendikbud 2020, hlm. 13–25).
+3. **Pola:** kerancuan deiksis wacana *ini* vs *itu* (*Hal ini juga berlaku...* untuk merujuk pernyataan sebelumnya) → **Perbaikan:** gunakan pemarkah anaforis *itu* untuk mengacu pernyataan yang telah disebut sebelumnya dan *ini* untuk acuan kataforis yang dijelaskan sesudahnya (`MRK-001`, Oktavia dkk., Badan Bahasa 2017, hlm. 4, 66).
 
 
