@@ -13,8 +13,9 @@ _SKIP_ENVS = {
     "verbatim*", "lstlisting", "minted", "tikzpicture",
 }
 
+_ITALIC_CMD_RE = re.compile(r"\\(?:textit|emph)\{([^{}]*)\}")
 _PROSE_CMD_RE = re.compile(
-    r"\\(?:section|subsection|subsubsection|paragraph|chapter|title|textbf|textit|emph|underline|caption)\*?\{([^{}]*)\}"
+    r"\\(?:section|subsection|subsubsection|paragraph|chapter|title|textbf|underline|caption)\*?\{([^{}]*)\}"
 )
 _HREF_RE = re.compile(r"\\href\{[^{}]*\}\{([^{}]*)\}")
 _STRIP_WITH_ARG_RE = re.compile(
@@ -22,6 +23,26 @@ _STRIP_WITH_ARG_RE = re.compile(
 )
 _INLINE_MATH_RE = re.compile(r"(?<!\\)\$[^$\n]+\$")
 _COMMENT_RE = re.compile(r"(?<!\\)%.*$")
+
+
+def _is_run_italic(r_elem) -> bool:
+    rpr = r_elem.find(f"{_W_NS}rPr")
+    if rpr is None:
+        return False
+    i_elem = rpr.find(f"{_W_NS}i")
+    if i_elem is None:
+        return False
+    val = i_elem.attrib.get(f"{_W_NS}val", "true").lower()
+    return val not in ("0", "false", "off")
+
+
+def _wrap_italic_segment(seg: str) -> str:
+    if not seg.strip():
+        return seg
+    lead = len(seg) - len(seg.lstrip())
+    trail = len(seg) - len(seg.rstrip())
+    core = seg[lead : len(seg) - trail if trail else len(seg)]
+    return f"{seg[:lead]}*{core}*{seg[len(seg) - trail:] if trail else ''}"
 
 
 def read_docx_text(filepath: str) -> str:
@@ -37,15 +58,34 @@ def read_docx_text(filepath: str) -> str:
     root = ET.fromstring(xml_bytes)
     paragraphs = []
     for p_elem in root.iter(f"{_W_NS}p"):
-        parts = []
-        for elem in p_elem.iter():
-            if elem.tag == f"{_W_NS}t" and elem.text:
-                parts.append(elem.text)
-            elif elem.tag in (f"{_W_NS}tab", f"{_W_NS}br"):
-                parts.append(" ")
-        text = "".join(parts).strip()
-        if text:
-            paragraphs.append(text)
+        segments: list[tuple[bool, str]] = []
+        for elem in p_elem:
+            if elem.tag == f"{_W_NS}r":
+                is_it = _is_run_italic(elem)
+                run_parts = []
+                for child in elem:
+                    if child.tag == f"{_W_NS}t" and child.text:
+                        run_parts.append(child.text)
+                    elif child.tag in (f"{_W_NS}tab", f"{_W_NS}br"):
+                        run_parts.append(" ")
+                run_text = "".join(run_parts)
+                if run_text:
+                    if segments and segments[-1][0] == is_it:
+                        segments[-1] = (is_it, segments[-1][1] + run_text)
+                    else:
+                        segments.append((is_it, run_text))
+            elif elem.tag == f"{_W_NS}hyperlink":
+                for sub_r in elem.iter(f"{_W_NS}r"):
+                    is_it = _is_run_italic(sub_r)
+                    sub_text = "".join(t.text for t in sub_r.iter(f"{_W_NS}t") if t.text)
+                    if sub_text:
+                        if segments and segments[-1][0] == is_it:
+                            segments[-1] = (is_it, segments[-1][1] + sub_text)
+                        else:
+                            segments.append((is_it, sub_text))
+        rendered = "".join(_wrap_italic_segment(t) if is_it else t for is_it, t in segments).strip()
+        if rendered:
+            paragraphs.append(rendered)
     return "\n".join(paragraphs)
 
 
@@ -87,6 +127,7 @@ def strip_latex_zones(raw_text: str) -> str:
         cleaned = _COMMENT_RE.sub("", line)
         cleaned = _HREF_RE.sub(r"\1", cleaned)
         for _ in range(3):
+            cleaned = _ITALIC_CMD_RE.sub(r"*\1*", cleaned)
             cleaned = _PROSE_CMD_RE.sub(r"\1", cleaned)
         cleaned = _STRIP_WITH_ARG_RE.sub(" ", cleaned)
         cleaned = _INLINE_MATH_RE.sub(" ", cleaned)

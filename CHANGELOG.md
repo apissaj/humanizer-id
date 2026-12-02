@@ -4,6 +4,13 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Pemeriksa Cetak Miring Istilah Inggris/Asing (`--cek-miring`) & Pelestarian *Italic* `.docx`/`.tex`
+
+- **`humanizer_id/readers.py`:** mempertahankan penanda `*italic*` saat mengekstrak `.docx` (`<w:i/>`) dan `.tex` (`\textit{...}` / `\emph{...}`).
+- **`humanizer_id/academic.py` & `humanizer_id/engine.py`:** menambahkan `check_italic_foreign` dan flag CLI **`--cek-miring`** (terintegrasi dengan `--json`) untuk mendeteksi istilah bahasa Inggris/asing non-KBBI di naskah jurnal/skripsi yang masih ditulis tegak, sambil melewati istilah yang sudah `*miring*`, blok kode, `Daftar Pustaka`, dan bagian `Abstract` berbahasa Inggris.
+- **`skills/humanizer-id-skripsi-kampus/SKILL.md`:** menambahkan kewajiban cetak miring (*italic*) istilah Inggris/asing di artikel jurnal & skripsi.
+- Pengujian baru di `tests/test_italic_check.py`.
+
 ### Batch Besar Siklus 62–64: 4 Buku Resmi API EPrints & 24 Kaidah EYD V / KBBI (`900 -> 930` kaidah)
 
 - **EYD V & KBBI (`EYD-162`..`EYD-185`, 24 regex aktif + autofix):**

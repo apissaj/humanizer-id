@@ -16,8 +16,10 @@ import re
 import functools
 from .academic import (
     check_citations,
+    check_italic_foreign,
     compute_readiness_score,
     format_citation_report,
+    format_italic_report,
     format_score_report,
 )
 from .matchers import match_custom_rules, _find_custom_rule
@@ -503,19 +505,21 @@ def main():
         print("    --diff           Tampilkan hanya selisih perbaikan (digunakan bersama --fix)")
         print("    --extract        Ekstrak hanya baris naskah yang mengandung temuan")
         print("    --cek-sitasi     Audit konsistensi sitasi in-text vs Daftar Pustaka & et al./dkk.")
+        print("    --cek-miring     Deteksi istilah Inggris/asing non-KBBI yang belum dicetak miring (*italic*)")
         print("    --score          Hitung Skor Kesiapan Akademik (0-100) & metrik panjang kalimat")
         print("    --json           Keluarkan hasil audit/sitasi/skor dalam format JSON terstruktur")
         sys.exit(0)
 
     args = sys.argv[1:]
 
-    # Parse --fix, --write, --compact, --diff, --extract, --cek-sitasi, --score, --json flags
+    # Parse --fix, --write, --compact, --diff, --extract, --cek-sitasi, --cek-miring, --score, --json flags
     do_fix = False
     write_in_place = False
     compact_mode = False
     diff_mode = False
     extract_mode = False
     cek_sitasi = False
+    cek_miring = False
     score_mode = False
     json_mode = False
     if "--fix" in args:
@@ -539,6 +543,9 @@ def main():
     if "--cek-sitasi" in args:
         cek_sitasi = True
         args.remove("--cek-sitasi")
+    if "--cek-miring" in args:
+        cek_miring = True
+        args.remove("--cek-miring")
     if "--score" in args:
         score_mode = True
         args.remove("--score")
@@ -715,14 +722,18 @@ Meskipun akurat, bukan berarti arsitektur ini tanpa kompromi performa.
         }
         if cek_sitasi:
             payload["citations"] = check_citations(content)
+        if cek_miring:
+            payload["italic_foreign"] = check_italic_foreign(content, glosarium_dict)
         if score_mode:
             payload["score"] = compute_readiness_score(content, deduplicate_report_findings(findings))
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return
 
-    if cek_sitasi or score_mode:
+    if cek_sitasi or cek_miring or score_mode:
         if cek_sitasi:
             print(format_citation_report(check_citations(content), filepath))
+        if cek_miring:
+            print(format_italic_report(check_italic_foreign(content, glosarium_dict), filepath))
         if score_mode:
             print(format_score_report(compute_readiness_score(content, deduplicate_report_findings(findings)), filepath))
         if compact_mode:

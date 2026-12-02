@@ -189,9 +189,9 @@ python scripts/audit.py naskah.md --fix --diff
 python scripts/audit.py bab1-skripsi.docx --compact --preset akademik
 python scripts/audit.py artikel-jurnal.tex --compact --only high,medium
 
-# Audit konsistensi sitasi & Skor Kesiapan Akademik (0-100) + JSON
-python scripts/audit.py naskah.docx --cek-sitasi --score
-python scripts/audit.py naskah.md --cek-sitasi --score --json
+# Audit konsistensi sitasi, cetak miring istilah Inggris, & Skor Kesiapan Akademik
+python scripts/audit.py naskah.docx --cek-sitasi --cek-miring --score
+python scripts/audit.py naskah.md --cek-sitasi --cek-miring --score --json
 ```
 
 **Mode Hemat Token (`Patch-Only` sebagai default di `SKILL.md` & `PROMPT.md`):**

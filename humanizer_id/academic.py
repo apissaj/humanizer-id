@@ -7,6 +7,32 @@ _BIB_HEADING_RE = re.compile(
     r"^\s*(?:#{1,6}\s*)?(?:\d+(?:\.\d+)*\.?\s+)?(daftar\s+pustaka|referensi|references|bibliography|daftar\s+rujukan)\s*$",
     re.IGNORECASE,
 )
+_ENGLISH_SECTION_HEADING_RE = re.compile(
+    r"^\s*(?:#{1,6}\s*)?(?:abstract|english\s+abstract|keywords)\s*:?\s*$",
+    re.IGNORECASE,
+)
+_ANY_HEADING_RE = re.compile(r"^\s*#{1,6}\s+\S")
+
+_ITALIC_OR_CODE_SPAN_RE = re.compile(r"`[^`\n]+`|\*[^*\n]+\*|_[^_\n]+_|https?://\S+")
+
+# Istilah bahasa Inggris akademik/riset/TI umum yang belum diserap ke KBBI dan wajib cetak miring
+_ENGLISH_ACADEMIC_TERMS = [
+    "machine learning", "deep learning", "reinforcement learning", "supervised learning",
+    "unsupervised learning", "transfer learning", "feature extraction", "feature selection",
+    "loss function", "activation function", "cross-validation", "fine-tuning",
+    "zero-shot", "few-shot", "state-of-the-art", "ablation study", "case study",
+    "literature review", "systematic review", "meta-analysis", "control group",
+    "open-source", "real-time", "end-to-end", "black-box", "white-box",
+    "dataset", "framework", "preprocessing", "postprocessing", "overfitting",
+    "underfitting", "hyperparameter", "embedding", "tokenizer", "transformer",
+    "pipeline", "workflow", "baseline", "benchmark", "throughput", "latency",
+    "scalability", "reliability", "usability", "accuracy", "precision", "recall",
+    "training", "testing", "validation", "clustering", "classification", "regression",
+    "software", "hardware", "middleware", "interface", "backend", "frontend",
+    "deployment", "database", "cache", "server", "client", "cloud", "storage",
+    "feedback", "stakeholder", "questionnaire", "interview", "sampling", "outcome",
+    "treatment", "trial", "random", "epoch", "batch", "user", "query",
+]
 
 # Tangkap sitasi nama-tahun: (Wijaya, 2022), (Pratama & Sari, 2021; Budi, 2020), atau Wijaya (2022)
 _PAREN_CITE_RE = re.compile(r"\(([^()]{2,120}?\b(?:19|20)\d{2}[a-z]?[^()]*)\)")
@@ -194,3 +220,106 @@ def format_score_report(metrics: dict, filename: str = "") -> str:
             ),
         ]
     )
+
+
+def check_italic_foreign(text: str, glosarium_dict: dict | None = None) -> list[dict]:
+    """Deteksi istilah bahasa Inggris/asing non-KBBI yang masih ditulis tegak (belum *italic*)."""
+    term_map: dict[str, list[str]] = {}
+    for term in _ENGLISH_ACADEMIC_TERMS:
+        term_map[term.lower()] = []
+
+    if glosarium_dict:
+        for domain_data in glosarium_dict.get("bidang", {}).values():
+            for item in domain_data.get("istilah", []):
+                raw = item.get("asing", "").split("(")[0].strip()
+                if len(raw) >= 3 and not (raw.isupper() and len(raw) <= 5):
+                    key = raw.lower()
+                    padanan = item.get("padanan", [])
+                    if isinstance(padanan, str):
+                        padanan = [padanan]
+                    term_map.setdefault(key, [])
+                    for p in padanan:
+                        if p not in term_map[key]:
+                            term_map[key].append(p)
+
+    sorted_terms = sorted(term_map.keys(), key=len, reverse=True)
+    compiled = [
+        (t, re.compile(rf"(?<!\w){re.escape(t)}(?!\w)", re.IGNORECASE))
+        for t in sorted_terms
+    ]
+
+    findings: list[dict] = []
+    in_code = False
+    in_bib = False
+    in_english_section = False
+
+    for line_idx, line in enumerate(text.splitlines(), start=1):
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or not stripped:
+            continue
+        if _BIB_HEADING_RE.match(stripped):
+            in_bib = True
+            continue
+        if in_bib:
+            continue
+        if _ENGLISH_SECTION_HEADING_RE.match(stripped):
+            in_english_section = True
+            continue
+        if in_english_section and _ANY_HEADING_RE.match(stripped):
+            in_english_section = False
+        if in_english_section:
+            continue
+
+        # Abaikan rentang yang sudah *miring*, _miring_, `kode`, atau URL
+        masked = _ITALIC_OR_CODE_SPAN_RE.sub(lambda m: " " * len(m.group(0)), line)
+        matched_spans: list[tuple[int, int]] = []
+        seen_terms_line: set[str] = set()
+
+        for term_key, rgx in compiled:
+            for m in rgx.finditer(masked):
+                s, e = m.span()
+                if any(not (e <= ms or s >= me) for ms, me in matched_spans):
+                    continue
+                matched_text = m.group(0)
+                # Lewati singkatan kapital semua (mis. USER / API)
+                if matched_text.isupper() and len(matched_text) <= 5:
+                    continue
+                if term_key in seen_terms_line:
+                    continue
+                seen_terms_line.add(term_key)
+                matched_spans.append((s, e))
+
+                suggestions = [f"*{matched_text}*"] + term_map.get(term_key, [])
+                findings.append(
+                    {
+                        "baris": line_idx,
+                        "kategori": "ejaan_cetak_miring",
+                        "id": "EYD-MIRING",
+                        "pola": matched_text,
+                        "saran": suggestions,
+                        "penjelasan": (
+                            f"Istilah asing '{matched_text}' belum diserap resmi ke KBBI; "
+                            "cetak miring (*italic*) sesuai EYD V atau gunakan padanan bahasa Indonesia."
+                        ),
+                        "kalimat": stripped,
+                    }
+                )
+
+    return findings
+
+
+def format_italic_report(findings: list[dict], filename: str = "") -> str:
+    """Format ringkas hasil audit cetak miring istilah asing/Inggris."""
+    label = filename or "Naskah"
+    if not findings:
+        return f"[Audit Cetak Miring: {label}]\n[✓] Seluruh istilah Inggris/asing terdeteksi sudah dicetak miring."
+
+    lines = [f"[Audit Cetak Miring: {label}]"]
+    for item in findings:
+        saran = " / ".join(item["saran"])
+        lines.append(f'L{item["baris"]} [MEDIUM|EYD-MIRING] "{item["pola"]}" -> {saran}')
+    lines.append(f"Total: {len(findings)} istilah asing masih tegak (perlu *italic* atau padanan Indonesia).")
+    return "\n".join(lines)
