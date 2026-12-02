@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 890
+    "total_entri": 900
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4553,6 +4553,30 @@
           "penjelasan": "Panduan Guru Bahasa Indonesia Tingkat Lanjut Kelas XII Edisi Revisi (Rochmah dkk., Kemendikdasmen 2025, hlm. 228-237; Tabel 4.7 hlm. 230) membedakan karakter teks karangan khas (feature) dari teks berita biasa: karangan khas menekankan penceritaan mendalam berbasis riset dan wawancara dengan struktur judul-lead-bridge-body-punch, bukan laporan fakta kering; penulisannya wajib bebas stereotipe, bebas SARA, serta menjaga kerahasiaan data pribadi subjek.",
           "contoh_salah": "Tulisan karangan khas budaya itu hanya menyalin deret angka statistik tanpa alur penceritaan, menyebut tradisi masyarakat lokal sebagai kebiasaan terbelakang, dan mencantumkan nomor telepon pribadi narasumber.",
           "contoh_benar": "Tulisan karangan khas budaya itu dibuka dengan teras naratif hasil observasi, mengalir menuju pembahasan tradisi lokal secara objektif dan respektif berdasarkan wawancara, serta menjaga kerahasiaan data pribadi narasumber."
+        },
+        {
+          "id": "KHS-001",
+          "pola": "[telaah] kohesi-koherensi paragraf artikel ilmiah & kalimat fragmen tanpa subjek (seperti '*Akan terjadi di lebih dari separuh wilayah...')",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa dan Sastra Indonesia Kelas XII: Kohesi dan Koherensi dalam Paragraf (Sutji Harijanti & Agus Harianto, Direktorat SMA Kemendikbud, 2020, hlm. 13-25; repositori.kemendikdasmen.go.id/20200)",
+          "saran_pengganti": [
+            "Pastikan setiap paragraf memiliki satu gagasan utama yang jelas (deduktif, induktif, atau campuran) dengan kalimat penjelas yang bertaut lewat konjungsi antarparagraf/antarkalimat yang tepat",
+            "Lengkapi kalimat fragmen yang kehilangan subjek di tengah paragraf berita/ilmiah (mis. '*Akan terjadi di lebih dari separuh luas wilayah' -> 'Kondisi itu diperkirakan terjadi di lebih dari separuh luas wilayah')"
+          ],
+          "penjelasan": "Paragraf artikel ilmiah yang padu wajib menyatukan satu ide pokok dengan tautan kohesif antarkalimat dan bebas dari kalimat buntung tanpa subjek atau kalimat sumbang yang memutus koherensi (Harijanti & Harianto, Modul Kohesi dan Koherensi Kelas XII, 2020, hlm. 13-25).",
+          "contoh_salah": "BMKG memperkirakan hujan baru turun pada minggu kedua Desember. Akan terjadi di lebih dari separuh luas wilayah Jawa Tengah.",
+          "contoh_benar": "BMKG memperkirakan hujan baru turun pada minggu kedua Desember. Kondisi tersebut diperkirakan terjadi di lebih dari separuh wilayah Jawa Tengah."
+        },
+        {
+          "id": "BTK-001",
+          "pola": "[telaah] penulisan kata bentukan berimbuhan pada singkatan kapital (*memPHKan) & pengulangan kata bermakna jamak (*para ibu-ibu)",
+          "asal_frasa": "Modul Pembelajaran SMA Bahasa dan Sastra Indonesia Kelas XII: Kohesi dan Koherensi dalam Paragraf (Sutji Harijanti & Agus Harianto, Direktorat SMA Kemendikbud, 2020, hlm. 19-21; repositori.kemendikdasmen.go.id/20200)",
+          "saran_pengganti": [
+            "Rangkaikan imbuhan pada singkatan huruf kapital menggunakan tanda hubung di antara afiks dan singkatan (mis. 'mem-PHK-an', 'di-PTUN-kan')",
+            "Hilangkan penanda jamak ganda pada nomina berulang (pilih 'para ibu' atau 'ibu-ibu', bukan '*para ibu-ibu') serta ganti bentuk ragam lisan takbaku seperti 'temen-temen' menjadi 'teman-teman'"
+          ],
+          "penjelasan": "Kaidah pembentukan kata dan penyuntingan kalimat artikel ilmiah mewajibkan tanda hubung pada afiksasi singkatan kapital serta menghindari pemborosan unsur jamak ganda maupun kata cakapan lisan (Harijanti & Harianto, Modul Kohesi dan Koherensi Kelas XII, 2020, hlm. 19-21).",
+          "contoh_salah": "Para ibu-ibu serta temen-temen pekerja menolak rencana memPHKan karyawan secara sepihak.",
+          "contoh_benar": "Para ibu serta teman-teman pekerja menolak rencana mem-PHK-an karyawan secara sepihak."
         }
       ]
     },
@@ -10855,9 +10879,97 @@
           "penjelasan": "EYD V (Bab III.G.5, hlm. 31; Bab IV.A.91, hlm. 73) membakukan penulisan bilangan besar menjadi 'triliun' (menggunakan 'i', bukan 'y'), selaras dengan lema KBBI (BSE 2008, hlm. 1546).",
           "contoh_salah": "Realisasi investasi infrastruktur tahun ini mencapai seratus dua puluh trilyun rupiah.",
           "contoh_benar": "Realisasi investasi infrastruktur tahun ini mencapai seratus dua puluh triliun rupiah."
+        },
+        {
+          "id": "EYD-154",
+          "pola": "alenia",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "alinea"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) untuk satuan bagian wacana yang terdiri atas satu gagasan pokok adalah 'alinea', bukan 'alenia'.",
+          "contoh_salah": "Gagasan utama penelitian tersebut dirumuskan pada alenia pertama pendahuluan.",
+          "contoh_benar": "Gagasan utama penelitian tersebut dirumuskan pada alinea pertama pendahuluan."
+        },
+        {
+          "id": "EYD-155",
+          "pola": "antene",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "antena"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) untuk perangkat pemancar atau penerima gelombang elektromagnetik adalah 'antena', bukan 'antene'.",
+          "contoh_salah": "Tim teknik memasang antene penguat sinyal di atap gedung laboratorium.",
+          "contoh_benar": "Tim teknik memasang antena penguat sinyal di atap gedung laboratorium."
+        },
+        {
+          "id": "EYD-156",
+          "pola": "artifak",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "artefak"
+          ],
+          "penjelasan": "Penyerapan istilah arkeologi 'artefact' dibakukan dalam KBBI (BSE 2008) menjadi 'artefak' (vokal 'e' pada suku kedua), bukan 'artifak'.",
+          "contoh_salah": "Penggalian arkeologi itu menemukan puluhan artifak tembikar abad kesepuluh.",
+          "contoh_benar": "Penggalian arkeologi itu menemukan puluhan artefak tembikar abad kesepuluh."
+        },
+        {
+          "id": "EYD-157",
+          "pola": "blanko",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "blangko"
+          ],
+          "penjelasan": "Sesuai kaidah penyesuaian gugus konsonan 'nk' menjadi 'ngk' sebelum vokal dalam EYD V, bentuk baku dalam KBBI (BSE 2008) adalah 'blangko', bukan 'blanko'.",
+          "contoh_salah": "Peserta mengisi blanko pendaftaran sebelum menyerahkan berkas ke loket.",
+          "contoh_benar": "Peserta mengisi blangko pendaftaran sebelum menyerahkan berkas ke loket."
+        },
+        {
+          "id": "EYD-158",
+          "pola": "filosof",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "filsuf"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) untuk ahli filsafat adalah 'filsuf', bukan 'filosof'.",
+          "contoh_salah": "Pemikiran etika tersebut merujuk pada gagasan para filosof Yunani klasik.",
+          "contoh_benar": "Pemikiran etika tersebut merujuk pada gagasan para filsuf Yunani klasik."
+        },
+        {
+          "id": "EYD-159",
+          "pola": "jenasah",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "jenazah"
+          ],
+          "penjelasan": "Huruf 'z' pada serapan bahasa Arab dipertahankan dalam EYD V dan KBBI (BSE 2008) menjadi 'jenazah', bukan 'jenasah'.",
+          "contoh_salah": "Tim forensik melakukan identifikasi jenasah korban bencana alam.",
+          "contoh_benar": "Tim forensik melakukan identifikasi jenazah korban bencana alam."
+        },
+        {
+          "id": "EYD-160",
+          "pola": "sentausa",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sentosa"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) adalah 'sentosa' (aman dan tenteram, bebas dari gangguan), bukan 'sentausa'.",
+          "contoh_salah": "Pembangunan berkelanjutan bertujuan mewujudkan masyarakat yang adil dan sentausa.",
+          "contoh_benar": "Pembangunan berkelanjutan bertujuan mewujudkan masyarakat yang adil dan sentosa."
+        },
+        {
+          "id": "EYD-161",
+          "pola": "sorga",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "surga"
+          ],
+          "penjelasan": "Bentuk baku dalam KBBI (BSE 2008) adalah 'surga' (vokal 'u' pada suku pertama), bukan 'sorga'.",
+          "contoh_salah": "Naskah sastra klasik itu melukiskan taman firdaus sebagai gambaran sorga.",
+          "contoh_benar": "Naskah sastra klasik itu melukiskan taman firdaus sebagai gambaran surga."
         }
       ]
     }
   },
-  "total_entri": 890
+  "total_entri": 900
 }

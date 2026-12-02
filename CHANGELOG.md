@@ -4,6 +4,16 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 61: Modul Kohesi & Koherensi (via API EPrints Kemendikdasmen) & EYD V / KBBI (`890 -> 900` kaidah)
+
+- **Pengambil Buku via API (`work/cari_buku.py`):** menambahkan utilitas pencari dan pengunduh PDF resmi dari API EPrints `repositori.kemendikdasmen.go.id` (mengunduh `repo_20200` dan `repo_15968` ke `books/`).
+- **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
+  - `EYD-154`..`EYD-161` (regex aktif + autofix): `alenia` → `alinea`, `antene` → `antena`, `artifak` → `artefak`, `blanko` → `blangko`, `filosof` → `filsuf`, `jenasah` → `jenazah`, `sentausa` → `sentosa`, `sorga` → `surga`.
+- **Modul SMA Kelas XII Kemendikbud (2020, `repo_20200`):**
+  - `KHS-001` (`[telaah]`) — kohesi-koherensi paragraf artikel ilmiah dan pelengkapan kalimat fragmen tanpa subjek (hlm. 13–25).
+  - `BTK-001` (`[telaah]`) — tanda hubung pada afiksasi singkatan kapital (`mem-PHK-an`), jamak ganda (`*para ibu-ibu`), dan ragam lisan (`temen-temen` → `teman-teman`) (hlm. 19–21).
+- Referensi baru: `references/modul-kohesi-koherensi-api-2020.md`.
+
 ### Siklus 60: Pengawasan Bahasa Negara, Karangan Khas (*Feature*), & EYD V / KBBI (`880 -> 890` kaidah)
 
 - **EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa):**
