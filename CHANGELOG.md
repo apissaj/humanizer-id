@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 65: Jurnal Kebahasaan OpenAlex (`Jurnal Bindo Sastra`, `Jotika Journal in Education`) & EYD V / KBBI (`930 -> 940` kaidah)
+
+- **Pengambil Jurnal via OpenAlex API (`work/cari_jurnal.py`):** mengunduh 7 artikel jurnal kebahasaan Indonesia *open-access* ke `books/jurnal/`.
+- **EYD V & KBBI (`EYD-186`..`EYD-193`, 8 regex aktif + autofix):** `anoda`→`anode`, `aqidah`→`akidah`, `kasiat`→`khasiat`, `magnit`→`magnet`, `milyuner`→`miliuner`, `saklar`→`sakelar`, `sepanduk`→`spanduk`, `tarip`→`tarif`.
+- **Jurnal Kebahasaan OpenAlex:**
+  - `JBS-001` (`[telaah]`) — ejaan berita, pembersihan metafora klise (*si jago merah*→*api*), serta kontaminasi atribusi (*Menurut X mengatakan...*) (`Jurnal Bindo Sastra`, 2018, hlm. 222–223).
+  - `JJE-001` (`[telaah]`) — keselarasan bahasa yang baik & benar pada karya ilmiah perguruan tinggi tanpa bahasa gaul (`Jotika Journal in Education`, 2023, hlm. 60, 62–64).
+- Referensi baru: `references/jurnal-openalex-bindo-jotika-eydv.md`.
+
 ### Pemeriksa Cetak Miring Istilah Inggris/Asing (`--cek-miring`) & Pelestarian *Italic* `.docx`/`.tex`
 
 - **`humanizer_id/readers.py`:** mempertahankan penanda `*italic*` saat mengekstrak `.docx` (`<w:i/>`) dan `.tex` (`\textit{...}` / `\emph{...}`).

@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 930
+    "total_entri": 940
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4637,6 +4637,31 @@
           "penjelasan": "Sumber daftar pustaka makalah (buku, jurnal, majalah, surat kabar, atau laman internet) wajib disusun secara alfabetis dan memuat lima unsur berurutan—nama penulis, tahun/edisi penerbitan, judul, kota penerbit, dan nama penerbit—dengan tanda titik pemisah antarunsur serta titik dua di antara kota dan penerbit (Modul Karya Ilmiah Kelas XI, Direktorat SMA Kemendikbud, 2020, hlm. 13-14 & Evaluasi butir 5 hlm. 17-18).",
           "contoh_salah": "Koentjaraningrat, Kebudayaan Mentalitas dan Pembangunan. Gramedia, Jakarta. 2019",
           "contoh_benar": "Koentjaraningrat. 2019. Kebudayaan Mentalitas dan Pembangunan. Jakarta: Gramedia."
+        },
+        {
+          "id": "JBS-001",
+          "pola": "[telaah] kelalaian ejaan berita (*ke 4 / *masing masing / *barangbukti / *PerKK / asing tegak), metafora klise tidak lugas (*si jago merah / *menekan angka), serta kontaminasi atribusi berita (*Menurut X mengatakan...)",
+          "asal_frasa": "Analisis Kesalahan Berbahasa pada Berita dalam Media Surat Kabar Sinar Indonesia Baru (Khairun Nisa, Jurnal Bindo Sastra Vol. 2 No. 2, 2018, hlm. 222-223; DOI: 10.32502/jbs.v2i2.1261)",
+          "saran_pengganti": [
+            "Tulis bilangan tingkat tanpa spasi lepas (keempat atau ke-4, bukan *ke 4), bubuhkan tanda hubung pada kata ulang (masing-masing), pisahkan gabungan kata bebas (barang bukti) dan preposisi per + singkatan (per KK), beri koma sebelum klausa pembatas (..., hanya saja...), dan cetak miring istilah asing (hlm. 222-223)",
+            "Ganti metafora klise atau eufemisme samar dalam berita langsung menjadi kata lugas denotatif (mis. si jago merah -> api; menekan angka [penyakit] -> mengurangi penderita) serta hindari diksi lisan takbaku (tak lama -> tidak lama; sekira -> sekitar, hlm. 222)",
+            "Hilangkan kontaminasi atribusi kutipan berita (*Menurut [Narasumber] mengatakan... -> [Narasumber] mengatakan...) serta tata ulang kalimat pasif/tujuan tanpa subjek (*Di wilayah X, dikatakan Kadinkes..., ada... -> Kadinkes... mengatakan bahwa di wilayah X ada...; *Supaya tidak menularkan tersebut... -> ...agar masyarakat luas tidak tertular, hlm. 223)"
+          ],
+          "penjelasan": "Nisa (Jurnal Bindo Sastra, 2018, hlm. 222-223) mengidentifikasi pola kesalahan berulang dalam berita media cetak pada empat tataran sekaligus: ejaan (kata ulang tanpa tanda hubung, asing tanpa cetak miring, tanda koma perincian dan klausa pembatas hilang), morfologi (bilangan tingkat terpisah, gabungan kata dirangkai), semantik (kiasan tidak lugas), dan sintaksis (kontaminasi Menurut... mengatakan..., keterangan pasif menggantung, serta anak kalimat tujuan tanpa subjek).",
+          "contoh_salah": "Menurut saksi mengatakan si jago merah melalap ke 4 kios, masing masing pemilik menyelamatkan barangbukti sambil menunggu police line.",
+          "contoh_benar": "Saksi mengatakan bahwa api melalap keempat kios itu; masing-masing pemilik menyelamatkan barang bukti sambil menunggu garis polisi (*police line*)."
+        },
+        {
+          "id": "JJE-001",
+          "pola": "[telaah] pencampuradukan ragam lisan/bahasa gaul ke karya tulis akademik perguruan tinggi dan pengabaian keselarasan bahasa yang baik (kontekstual) serta benar (kaidah EYD V)",
+          "asal_frasa": "Pentingnya Penggunaan Bahasa Indonesia di Perguruan Tinggi (Ayu Purnamasari S & Wira Jaya Hartono, Jotika Journal in Education Vol. 2 No. 2, Februari 2023, hlm. 60, 62-64; DOI: 10.56445/jje.v2i2.84)",
+          "saran_pengganti": [
+            "Padukan prinsip bahasa yang baik (selaras dengan empat penentu situasi: penutur, mitra tutur, laras formal/nonformal, dan topik pembicaraan) dengan bahasa yang benar (patuh pada kaidah ejaan EYD, morfologi, sintaksis, dan semantik baku) pada seluruh tulisan perguruan tinggi seperti makalah, artikel jurnal, skripsi, tesis, dan disertasi (hlm. 60, 62-64)",
+            "Singkirkan interferensi ragam percakapan atau bahasa gaul serta tingkatkan ketajaman diksi dan efektivitas kalimat melampaui ragam karangan sekolah menengah, disertai pelindungan orisinalitas tulisan dari plagiarisme/salin tempel (hlm. 60, 63-64)"
+          ],
+          "penjelasan": "Purnamasari & Hartono (Jotika Journal in Education, 2023, hlm. 60, 62-64) membedakan dua tolok ukur laras akademik perguruan tinggi: bahasa yang baik bergantung pada kesesuaian lingkungan, lawan bicara, situasi formal, dan topik ilmiah, sedangkan bahasa yang benar menuntut kepatuhan penuh pada kaidah ejaan (kapital, miring, akronim), morfologi (kata majemuk, kata ulang, imbuhan), sintaksis, dan semantik tanpa disusupi bahasa gaul maupun praktik penyalinan karya orang lain.",
+          "contoh_salah": "Dalam penulisan skripsi, mahasiswa masih sering makai bahasa gaul yang luwes menurut mereka dan nyalin uraian literatur mentah-mentah tanpa ikutin kaidah EYD.",
+          "contoh_benar": "Dalam penulisan skripsi, mahasiswa wajib menjaga laras tulis ilmiah yang selaras dengan situasi akademik, mematuhi kaidah ejaan dan kalimat efektif, serta memparafrasakan rujukan secara jujur."
         }
       ]
     },
@@ -11305,9 +11330,97 @@
           "penjelasan": "Oktavia dkk. (Badan Bahasa, 2017, hlm. 72, 75, 85-86, 90, 94) merinci sejumlah kaidah diksi, morfologi, dan ejaan kontekstual: keterangan waktu frekuensi tidak memerlukan preposisi pendahulu; penyimakan aktif memakai 'mendengarkan' dan aksi berulang pada objek jamak memakai sufiks '-i'; lema verba 'indekos' memerlukan nomina 'rumah' untuk mengacu pada bangunan; nama virus bukanlah nama ilmiah binomial sehingga 'virus' ditulis tegak dan nama asingnya nonkapital cetak miring; serta kata seru bahasa Indonesia tidak perlu diapit tanda petik maupun dimiringkan.",
           "contoh_salah": "Di setiap akhir pekan, mahasiswa yang tinggal di rumah kos itu sering memetik apel-apel kebun sambil mendengar rekaman kuliah tentang Human Papiloma Virus.",
           "contoh_benar": "Setiap akhir pekan, mahasiswa yang tinggal di rumah indekos itu sering memetiki apel-apel kebun sambil mendengarkan rekaman kuliah tentang virus *human papiloma*."
+        },
+        {
+          "id": "EYD-186",
+          "pola": "anoda",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "anode"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 75) merujuksilangkan bentuk takbaku 'anoda' ke lema baku 'anode' (Fisika: elektrode positif), selaras dengan pembakuan akhiran '-e' pada istilah elektrokimia seperti 'katode' dan 'elektrode'.",
+          "contoh_salah": "Reaksi oksidasi pada sel elektrokimia berlangsung di kutub anoda.",
+          "contoh_benar": "Reaksi oksidasi pada sel elektrokimia berlangsung di kutub anode."
+        },
+        {
+          "id": "EYD-187",
+          "pola": "aqidah",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "akidah"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.63, hlm. 67) menetapkan penyerapan huruf qaf Arab menjadi 'k', selaras dengan KBBI (BSE 2008, hlm. 28, 86) dan PUEBI (2016, hlm. 72) yang membakukan 'akidah', bukan 'aqidah'.",
+          "contoh_salah": "Mata kuliah tersebut membahas penguatan aqidah dan etika sosial dalam tradisi keilmuan.",
+          "contoh_benar": "Mata kuliah tersebut membahas penguatan akidah dan etika sosial dalam tradisi keilmuan."
+        },
+        {
+          "id": "EYD-188",
+          "pola": "kasiat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "khasiat"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.45, hlm. 64) menyerap huruf kha Arab menjadi digraf 'kh', selaras dengan KBBI (BSE 2008, hlm. 646, 717) yang merujuksilangkan 'kasiat' ke lema baku 'khasiat'.",
+          "contoh_salah": "Uji praklinis itu meneliti kasiat ekstrak daun salam terhadap kadar gula darah.",
+          "contoh_benar": "Uji praklinis itu meneliti khasiat ekstrak daun salam terhadap kadar gula darah."
+        },
+        {
+          "id": "EYD-189",
+          "pola": "magnit",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "magnet"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 893-894) dan Senarai Kata Serapan (Pusat Bahasa, hlm. 55) membakukan bentuk serapan 'magnet' dengan vokal 'e' pada suku kata kedua, dan merujuksilangkan 'magnit' ke 'magnet'.",
+          "contoh_salah": "Generator arus bolak-balik tersebut memanfaatkan induksi medan magnit permanen.",
+          "contoh_benar": "Generator arus bolak-balik tersebut memanfaatkan induksi medan magnet permanen."
+        },
+        {
+          "id": "EYD-190",
+          "pola": "milyuner",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "miliuner"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 956) dan Senarai Kata Serapan (Pusat Bahasa, hlm. 56) membakukan penulisan 'miliuner' dengan huruf 'i' (sejalan dengan 'miliar' dan 'triliun'), bukan 'milyuner'.",
+          "contoh_salah": "Filantropis yang dikenal sebagai milyuner teknologi itu mendanai beasiswa riset terbuka.",
+          "contoh_benar": "Filantropis yang dikenal sebagai miliuner teknologi itu mendanai beasiswa riset terbuka."
+        },
+        {
+          "id": "EYD-191",
+          "pola": "saklar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sakelar"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1245-1246) merujuksilangkan bentuk takbaku 'saklar' ke lema baku 'sakelar' (alat penghubung dan pemutus aliran listrik) dengan vokal sisipan 'e' di antara gugus konsonan 'k' dan 'l'.",
+          "contoh_salah": "Teknisi mengganti saklar utama panel surya karena kontak internalnya sudah aus.",
+          "contoh_benar": "Teknisi mengganti sakelar utama panel surya karena kontak internalnya sudah aus."
+        },
+        {
+          "id": "EYD-192",
+          "pola": "sepanduk",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "spanduk"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1322, 1372) serta Seri Penyuluhan Ejaan v2 (2025, hlm. 88) membakukan bentuk 'spanduk' tanpa vokal sisipan 'e' setelah 's', bukan 'sepanduk'.",
+          "contoh_salah": "Panitia memasang sepanduk sosialisasi jadwal pemeriksaan kesehatan di balai desa.",
+          "contoh_benar": "Panitia memasang spanduk sosialisasi jadwal pemeriksaan kesehatan di balai desa."
+        },
+        {
+          "id": "EYD-193",
+          "pola": "tarip",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tarif"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.34, hlm. 63) mempertahankan huruf 'f' pada kata serapan, selaras dengan KBBI (BSE 2008, hlm. 1453-1454) dan Seri Penyuluhan Ejaan v2 (2025, hlm. 29-30) yang membakukan 'tarif', bukan 'tarip'.",
+          "contoh_salah": "Operator pelabuhan menetapkan tarip penyeberangan feri berdasarkan peraturan kementerian.",
+          "contoh_benar": "Operator pelabuhan menetapkan tarif penyeberangan feri berdasarkan peraturan kementerian."
         }
       ]
     }
   },
-  "total_entri": 930
+  "total_entri": 940
 }
