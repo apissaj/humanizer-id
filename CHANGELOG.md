@@ -4,6 +4,19 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 66–68: Jurnal Kebahasaan OpenAlex (`--title`), Sisa `books/` (BRIN & Badan Bahasa), & EYD V / KBBI (`940 -> 970` kaidah)
+
+- **Pengambil Jurnal Presisi (`work/cari_jurnal.py --title`):** menambahkan filter `title.search:` dan mengunduh 8 artikel jurnal linguistik, analisis kesalahan berbahasa, kalimat efektif, serta kohesi-koherensi ke `books/jurnal/`.
+- **EYD V & KBBI (`EYD-194`..`EYD-217`, 24 regex aktif + autofix):** `adzab`→`azab`, `anduk`→`handuk`, `catet`→`catat`, `congkel`→`cungkil`, `enjim`→`enzim`, `gangsing`→`gasing`, `geranat`→`granat`, `gonceng`→`bonceng`, `hisap`→`isap`, `inkar`→`ingkar`, `kapling`→`kaveling`, `kastil`→`kastel`, `lembab`→`lembap`, `lazat`→`lezat`, `marmut`→`marmot`, `nenas`→`nanas`, `rekaat`→`rakaat`, `rituil`→`ritual`, `sepora`→`spora`, `seteker`→`steker`, `setoples`→`stoples`, `tauge`→`taoge`, `trenggiling`→`tenggiling`, `ustad`→`ustaz`.
+- **Bedah Jurnal OpenAlex & Sisa `books/` (`[telaah]`, +6 entri):**
+  - `JRB-001` (`Jurnal Jurribah`, 2022) — interferensi kata daerah/gaul/singkatan lisan dalam prosa, pemenggalan konjungsi *karena*, serta koma sapaan dan petik dialog.
+  - `PTK-001` (*Penelitian Tindakan Kelas*, Mu'alimin 2014) — laras akademik PTK tanpa pronomina orang pertama (*kita/kami/saya*) dan konjungsi awal kalimat, serta keselarasan judul, rumusan masalah, dan simpulan.
+  - `KSB-001` (*Jurnal Edukasi* 2017 & *PENDAGOGIA* 2021) — ketertiban kapital/tanda baca, kata ulang berhubung, keserasian diksi, verba bersinonim mubazir, dan rujukan antarkalimat.
+  - `KEF-001` (*Jurnal Gramatika* 2015, *Education Journal* 2023, & *Jurnal Kredo* 2019) — pemadatan redundansi, perbaikan fragmen tanpa predikat, penghubung baku, dan larangan paragraf satu kalimat.
+  - `TRJ-001` (*Hukum dalam Teroka Linguistik*, BRIN 2023) — keterbacaan teks hukum, penghindaran konjungsi ganda *jika ... maka*, kepatuhan ejaan, dan klaim produk realistis.
+  - `PNY-001` (*Pedoman Penyuntingan Naskah Cerita Anak* 2023/2024 & *Juknis KKLP Pembinaan dan Bahasa Hukum* 2022) — onomatope Indonesia dan batas 3 kali pengulangan, monolog batin bertanda petik, pemiringan kata sulit catatan kaki, pronomina *ia*/*mereka* noninsan, serta kelengkapan klausa partisipial.
+- Referensi baru: `references/batch-jurnal-books-siklus-66-68.md`.
+
 ### Siklus 65: Jurnal Kebahasaan OpenAlex (`Jurnal Bindo Sastra`, `Jotika Journal in Education`) & EYD V / KBBI (`930 -> 940` kaidah)
 
 - **Pengambil Jurnal via OpenAlex API (`work/cari_jurnal.py`):** mengunduh 7 artikel jurnal kebahasaan Indonesia *open-access* ke `books/jurnal/`.

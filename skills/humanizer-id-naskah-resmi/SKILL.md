@@ -77,6 +77,7 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 
 1. **Pola:** menukar penamaan **Kata Pengantar**, **Sambutan**, **Prakata**, dan **Sekapur Sirih** → **Perbaikan:** bedakan sesuai penulisnya: **Kata Pengantar** ditulis orang lain/pimpinan (≤1 hlm.), **Sambutan** ditulis pemangku kepentingan di atas penulis Kata Pengantar, **Prakata** ditulis penulis buku sendiri, dan **Sekapur Sirih** adalah prakata khusus karya sastra (`PPN-005`, hlm. 84–88).
 2. **Pola:** judul buku memakai bentuk ulang berimbuhan kapital di kedua unsur (*Saat Lily Berjalan-Jalan*) → **Perbaikan:** hanya bentuk ulang utuh yang dikapitalkan kedua unsurnya (*Orang-Orang Pemberani*), sedangkan bentuk ulang berimbuhan tidak (*Saat Lily Berjalan-jalan*) (`PPN-005`, hlm. 62).
+3. **Pola:** tiruan bunyi asing (*Bang*/*Bum*), perpanjangan huruf >3 kali (*Aaaahhhh*), monolog batin tanpa tanda petik, kata sulit catatan kaki tak dimiringkan, pronomina *dia* untuk hewan/benda, atau partisipial awal kalimat tanpa konjungsi (*Merasa terganggu, ...*) → **Perbaikan:** sesuaikan onomatope Indonesia (*Dor*/*Buk*), batasi perpanjangan/pengulangan bunyi maksimal tiga kali, apit ungkapan dalam hati dengan tanda petik, miringkan lema catatan kaki kata sulit, gunakan *ia*/*mereka* untuk noninsan, dan lengkapi konjungsi klausa partisipial (`PNY-001`, Untoro dkk., hlm. 63, 66–70, 73).
 
 ---
 

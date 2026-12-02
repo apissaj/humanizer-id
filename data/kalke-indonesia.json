@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 940
+    "total_entri": 970
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4662,6 +4662,84 @@
           "penjelasan": "Purnamasari & Hartono (Jotika Journal in Education, 2023, hlm. 60, 62-64) membedakan dua tolok ukur laras akademik perguruan tinggi: bahasa yang baik bergantung pada kesesuaian lingkungan, lawan bicara, situasi formal, dan topik ilmiah, sedangkan bahasa yang benar menuntut kepatuhan penuh pada kaidah ejaan (kapital, miring, akronim), morfologi (kata majemuk, kata ulang, imbuhan), sintaksis, dan semantik tanpa disusupi bahasa gaul maupun praktik penyalinan karya orang lain.",
           "contoh_salah": "Dalam penulisan skripsi, mahasiswa masih sering makai bahasa gaul yang luwes menurut mereka dan nyalin uraian literatur mentah-mentah tanpa ikutin kaidah EYD.",
           "contoh_benar": "Dalam penulisan skripsi, mahasiswa wajib menjaga laras tulis ilmiah yang selaras dengan situasi akademik, mematuhi kaidah ejaan dan kalimat efektif, serta memparafrasakan rujukan secara jujur."
+        },
+        {
+          "id": "JRB-001",
+          "pola": "[telaah] interferensi kata daerah/gaul/singkatan lisan dalam cerpen (*ndak / *gue / *loe / *udah / *trus / *ijinkan / *gini), pemisahan konjungsi intrakalimat (*... . Karena ...), serta pengabaian koma sapaan dan petik dialog",
+          "asal_frasa": "Analisis Kesalahan Sintaksis pada Cerpen Berjudul \"Warisan untuk Doni\" Karya Putu Ayub (Setiya Adi Buono, Najwa Faradillah Tri Utami, Nur Isna Sabrina, & Asep Purwo Yudi Utomo, Jurnal Jurribah Vol. 1 No. 1, April 2022, hlm. 88-101)",
+          "saran_pengganti": [
+            "Ganti kosakata daerah, ragam gaul, dan penyingkatan lisan dalam teks prosa/cerpen dengan bentuk baku sesuai kaidah (mis. ndak -> tidak, gue -> aku, loe -> kamu, udah/trus -> sudah/terus, ijinkan -> izinkan, pelupak -> pelukan, gini -> begini, warteg -> Warung Tegal; hlm. 95-97)",
+            "Jangan memenggal klausa berkonjungsi intrakalimat kausal 'karena' dengan tanda titik menjadi fragmen kalimat terpisah (*...permintaannya. Karena merasa usianya telah lanjut... -> ...permintaannya karena merasa usianya telah lanjut...; hlm. 98)",
+            "Gunakan tanda koma untuk memisahkan sapaan serta bubuhkan tanda petik dua pembuka pada kutipan dialog setelah tanda titik dua (*Ya maafkan aku. Pah... -> Ya, maafkan aku, Pah...; *Hakim: Setelah menimbang... -> Hakim: \"Setelah menimbang...\"; hlm. 98-99)"
+          ],
+          "penjelasan": "Buono dkk. (Jurnal Jurribah, 2022, hlm. 95-99) mengklasifikasikan kesalahan sintaksis dan ejaan pada cerpen \"Warisan untuk Doni\" ke dalam tiga gugus utama: sepuluh kata tidak baku akibat interferensi bahasa daerah, gaul, dan penyingkatan ujaran lisan; penggunaan konjungsi intrakalimat 'karena' sesudah tanda titik; serta kesalahan tanda titik pengganti koma pada sapaan dan ketiadaan tanda petik dua pembuka dialog setelah titik dua.",
+          "contoh_salah": "Ngapain loe pulang dan trus nunggak bayar kos? Karena merasa usianya telah lanjut, ia pun berkata. Pah, ijinkan aku bekerja.",
+          "contoh_benar": "Mengapa Doni pulang dan terus menunda pembayaran kamar? Ayahnya pun berkata dengan tenang, \"Baiklah, Bapak mengizinkan Doni bekerja bersama saudara.\""
+        },
+        {
+          "id": "PTK-001",
+          "pola": "[telaah] penggunaan pronomina orang pertama (*kita / *kami / *saya) dan konjungsi di awal kalimat (*Sedangkan... / *Sebab... / *Maka...) pada laporan PTK serta ketidakselarasan judul, rumusan masalah, dan simpulan",
+          "asal_frasa": "Penelitian Tindakan Kelas: Teori dan Praktik (Mu'alimin, 2014, Bab IV hlm. 24-26, Bab VIII hlm. 38-42, Bab IX hlm. 43-47)",
+          "saran_pengganti": [
+            "Susun bahasa laporan PTK secara ringkas, lugas, logis (deduktif-induktif), objektif, efektif, dan efisien berpedoman pada KBBI, Pedoman Umum Pembentukan Istilah, serta EYD; hindari kata penghubung di awal kalimat seperti 'sedangkan', 'sebab', dan 'maka' (hlm. 45-46)",
+            "Ganti kata ganti orang pertama (kita, kami, saya) dengan bentuk pasif di- (ditulis, diteliti, disimpulkan) atau pelaku orang ketiga (peneliti, penulis), serta pertahankan ungkapan objektif seperti 'Tabel ini menunjukkan' (hlm. 46)",
+            "Pastikan judul PTK berupa pernyataan tegas dan padat (maksimal sekitar 20 kata, bukan kalimat tanya), rumusan masalah berbentuk kalimat tanya operasional, simpulan ringkas dengan jumlah butir tidak melampaui rumusan masalah atau tujuan penelitian, dan saran tindak lanjut bersifat konkret bagi guru atau sekolah (hlm. 24-25, 39-42)"
+          ],
+          "penjelasan": "Mu'alimin (2014, hlm. 24-26, 38-47) merumuskan standar kebahasaan dan penulisan laporan Penelitian Tindakan Kelas (PTK): laras akademik wajib ringkas, lugas, logis, objektif, efektif, dan efisien; menghindari konjungsi di awal kalimat (*sedangkan, *sebab, *maka); meniadakan pronomina *kita/kami/saya dengan konstruksi pasif *di-* atau sebutan *peneliti*; serta menjaga konsistensi antara rumusan masalah, butir simpulan, dan saran operasional.",
+          "contoh_salah": "Sedangkan kami menyimpulkan bahwa metode ini berhasil. Maka saya sarankan agar kita terus menerapkan langkah tersebut.",
+          "contoh_benar": "Penelitian ini menyimpulkan bahwa penerapan media kartu kata meningkatkan keterampilan membaca permulaan siswa pada siklus kedua. Guru disarankan memantau keterlibatan setiap anggota kelompok secara berkala."
+        },
+        {
+          "id": "KSB-001",
+          "pola": "[telaah] kesalahan berbahasa tulis tataran ejaan (huruf kapital, tanda titik/koma, angka pengganda *kakak2x*), diksi tak serasi (*kapal* vs *perahu*, *mandi* vs *berenang*, *pencerminan* vs *cerminan*), serta kerancuan dan inkoherensi kalimat penelitian",
+          "asal_frasa": "Analisis Kesalahan Berbahasa Indonesia pada Penelitian Mini Mahasiswa (Eti Ramaniyar, Jurnal Edukasi Vol. 15 No. 1, Juni 2017, hlm. 75-79) & Analisis Kesalahan Berbahasa Tulis pada Teks Narasi Siswa Kelas V SDN 13 Manggelewa Kabupaten Dompu (Ainun Cahyani, Nurul Kemala Dewi, & Heri Setiawan, PENDAGOGIA: Jurnal Pendidikan Dasar Vol. 1 No. 1, April 2021, hlm. 44-48)",
+          "saran_pengganti": [
+            "Terapkan kaidah ejaan secara tertib: gunakan huruf kapital pada awal kalimat, judul, dan nama geografis, bubuhkan tanda titik pada akhir kalimat berita serta koma pada perincian tiga unsur atau lebih, dan tulis kata ulang dengan tanda hubung (*kakak-kakak*, bukan singkatan gaul *kakak2x*) serta hindari pelesapan fonem (*menyenangkan*, bukan *menyenakan*) (Cahyani dkk., 2021, hlm. 45-48)",
+            "Pilih diksi yang cermat dan serasi secara semantis sesuai konteks (*perahu* alih-alih *kapal* untuk perairan dangkal/rekreasi; *berenang* alih-alih *mandi* di pantai; *cerminan* alih-alih *pencerminan* untuk hasil refleksi; *mendeskripsikan* alih-alih *mendiskripsikan*) (Ramaniyar, 2017, hlm. 75-78; Cahyani dkk., 2021, hlm. 45-46)",
+            "Singkirkan pemborosan dua verba bersinonim dalam satu klausa (*diukur dan dikaji* -> pilih salah satu) dan jaga keselarasan rujukan antarkalimat agar tidak menyebut 'ketiga hal tersebut' ketika kalimat sebelumnya belum merinci tiga unsur secara eksplisit (Ramaniyar, 2017, hlm. 77-78)"
+          ],
+          "penjelasan": "Ramaniyar (Jurnal Edukasi, 2017, hlm. 75-79) menemukan bahwa kesalahan berbahasa pada penelitian mini mahasiswa didominasi kesalahan diksi (*pencerminan*, *timbulnya*, *mendalam*) serta ketidakefektifan kalimat berupa pemborosan verba bersinonim (*diukur dan dikaji*), kerancuan bentuk serapan (*mendiskripsikan*), dan putusnya koherensi rujukan ('ketiga hal tersebut' tanpa tiga anteseden jelas). Melengkapi temuan itu pada jenjang dasar, Cahyani dkk. (PENDAGOGIA, 2021, hlm. 44-48) mencatat 189 kesalahan tulis pada 10 teks narasi: pemakaian huruf kapital 88 kasus (46,56%), diksi tak serasi/tak cermat 58 kasus (30,68%, termasuk singkatan angka *kakak2x* dan pelesapan bunyi *menyenakan*), tanda titik 25 kasus (13,23%), serta tanda koma perincian 18 kasus (9,53%).",
+          "contoh_salah": "Wacana kemudian diukur dan dikaji untuk mendiskripsikan pencerminan nilai sosial; kakak2x saya ikut berlibur ke pantai kilo bersama ibu ayah dan adik",
+          "contoh_benar": "Wacana itu dikaji untuk mendeskripsikan cerminan nilai sosial; kakak-kakaknya ikut berlibur ke Pantai Kilo bersama ibu, ayah, dan adik."
+        },
+        {
+          "id": "KEF-001",
+          "pola": "[telaah] ketidakefektifan kalimat karena redundansi leksikal (*dampak yang dapat timbul*, *sifatnya baru perkiraan alias bukan angka pasti*), fragmen tanpa predikat, penghubung *di mana*/*daripada*, serta paragraf satu kalimat tanpa kalimat pengembang",
+          "asal_frasa": "Penggunaan Kalimat Efektif dalam Karya Ilmiah Siswa: Aplikasi Semantik Studi Kasus Siswa Kelas XI SMK Negeri 2 Lembah Gumanti (Dina Ramadhanti, Jurnal Gramatika Vol. 1 No. 2, 2015, hlm. 170-173; DOI: 10.22202/jg.2015.v1i2.1236), Analisis Kalimat Tidak Efektif pada Artikel Berita (Budiman dkk., Education Journal Vol. 7 No. 2, Agustus 2023, hlm. 185-188; DOI: 10.31537/ej.v7i2.1231), & Kohesi dan Koherensi Paragraf dalam Karangan Narasi Mahasiswa Teknik Angkatan 2017 Universitas PGRI Banyuwangi (Riska Fita Lestari, Jurnal Kredo Vol. 3 No. 1, Oktober 2019, hlm. 74, 79-82)",
+          "saran_pengganti": [
+            "Padatkan ungkapan redundan dan bertele-tele menjadi klausa lugas (mis. *dampak-dampak positif yang sangat banyak* -> *dampak positif*; *mengadakan investasi* -> *berinvestasi*; *sifatnya baru perkiraan alias bukan angka pasti* -> *adalah perkiraan, bukan angka pasti*; hapus pembuka klise seperti *Sebagai informasi* pada berita lugas) (Ramadhanti, 2015, hlm. 170-172; Budiman dkk., 2023, hlm. 186-187)",
+            "Lengkapi kalimat fragmen yang tidak selesai dengan subjek dan predikat utuh, ganti penghubung *di mana*/*daripada*/*kalau* yang menyimpang dengan preposisi atau konjungsi baku (*dengan*, *dari*, *apabila*), serta perjelas relasi sebab-akibat agar kepaduan (koherensi) klausa tidak terputus (Ramadhanti, 2015, hlm. 171-172; Budiman dkk., 2023, hlm. 185-186)",
+            "Pastikan setiap paragraf memuat satu ide pokok dan minimal satu kalimat pengembang yang terikat kohesi (anafora, katafora, konjungsi, substitusi, elipsis) serta koherensi logis; jangan memenggal satu kalimat lanjutan menjadi alinea baru hanya karena menjorok ke dalam (Lestari, 2019, hlm. 74, 79-82)"
+          ],
+          "penjelasan": "Ramadhanti (Jurnal Gramatika, 2015, hlm. 170-173) membuktikan bahwa ketidakefektifan kalimat dalam karya ilmiah pemula paling sering dipicu redundansi (dua kata semakna, kata mubazir pengganggu struktur, pengulangan tak perlu), kalimat tak selesai tanpa predikat, ejaan/imbuhan takbaku (*sistim*, *merubah*), serta pemakaian *di mana*, *daripada*, dan *kalau* secara keliru. Budiman dkk. (Education Journal, 2023, hlm. 185-188) pada 10 berita kompas.com juga mengidentifikasi pelanggaran kesatuan, kepaduan logis (alasan tidak terungkap), ketepatan informasi, dan kehematan (*sifatnya baru perkiraan alias bukan angka pasti*; *Sebagai informasi*). Pada tataran wacana, Lestari (Jurnal Kredo, 2019, hlm. 74, 79-82) menemukan 6 dari 24 karangan mahasiswa gagal kohesif-koheren karena tiap paragraf hanya berisi satu kalimat yang semestinya menyatu dengan paragraf sebelumnya.",
+          "contoh_salah": "Munculnya jejaring sosial di mana sifatnya baru sekadar hiburan alias bukan kebutuhan pokok.\n\nSebagai informasi, hal tersebut berawal daripada kebiasaan siswa yang kalau digunakan terus-menerus akan merubah sistim belajar.",
+          "contoh_benar": "Jejaring sosial yang berfungsi sebagai hiburan tersebut mulai berkembang dari kebiasaan siswa. Apabila digunakan secara berlebihan, layanan itu dapat mengubah pola belajar mereka."
+        },
+        {
+          "id": "TRJ-001",
+          "pola": "[telaah] keterbacaan teks hukum/regulasi berkalimat panjang pasif-nominal, konjungsi ganda 'jika ... maka', ketidakbakuan istilah peraturan, dan klaim produk hiperbolis-nonfaktual",
+          "asal_frasa": "Hukum dalam Teroka Linguistik (Natal P. Sitanggang [Ed.], Penerbit BRIN, 2023, Bab II hlm. 13-37, Bab III hlm. 39-54, Bab IV hlm. 55-75; ISBN 978-623-8372-44-7)",
+          "saran_pengganti": [
+            "Pecah kalimat peraturan atau kebijakan yang terlalu panjang dan sarat konstruksi pasif-nominal agar tingkat keterbacaannya mudah dipahami masyarakat sasaran (Hendrastuti & Aji, hlm. 15-35)",
+            "Taati kaidah ejaan dan kosakata baku dalam naskah hukum serta lengkapi unsur wajib S-P-O/Pel tanpa menggabungkan konjungsi 'jika ... maka' dalam satu kalimat yang mengaburkan klausa utama (Rahmawati, hlm. 41-43; Karlina, hlm. 66)",
+            "Ganti diksi klaim promosi atau produk yang hiperbolis-mutlak ('menghilangkan ... secara permanen', 'membunuh kuman', 'memutihkan wajah') dengan verba faktual-rasional ('mengurangi', 'melawan', 'menjaga', 'merawat', hlm. 51-53)"
+          ],
+          "penjelasan": "Terbitan BRIN (Sitanggang [Ed.], 2023) menegaskan bahwa bahasa hukum dan peraturan perundang-undangan tidak boleh mengeksklusifkan diri dari kaidah bahasa Indonesia baku (mis. 'kosmetika'/'obyektif' -> 'kosmetik'/'objektif', hlm. 41-42), wajib menjaga kelugasan struktur S-P serta menghindari penumpukan 'jika ... maka' yang menimbulkan multimakna (hlm. 42-43, 66), dan dalam klaim produk yang diatur regulasi wajib memilih verba realistis yang terukur alih-alih jaminan mutlak yang menyesatkan konsumen (hlm. 51-53).",
+          "contoh_salah": "Jika pelaku usaha mencantumkan klaim obyektif mampu menghilangkan ketombe secara permanen dan membunuh kuman, maka produk kosmetika tersebut langsung memenuhi standar yang dapat dipahami.",
+          "contoh_benar": "Apabila pelaku usaha mencantumkan klaim objektif bahwa sampo membantu mengurangi ketombe serta sabun membantu melawan kuman, produk kosmetik tersebut memenuhi syarat keterukuran informasi bagi konsumen."
+        },
+        {
+          "id": "PNY-001",
+          "pola": "[telaah] penyuntingan onomatope asing/vokal berlebih, ungkapan dalam hati tanpa petik, kata sulit catatan kaki tak dimiringkan, pronomina 'ia'/'mereka' noninsan, serta partisipial awal kalimat tanpa konjungsi",
+          "asal_frasa": "Pedoman Penyuntingan Naskah Cerita Anak (Setyo Untoro dkk., Badan Pengembangan dan Pembinaan Bahasa, 2023/2024, hlm. 49-52, 63, 66-70, 73; ISBN 978-623-118-861-8) & Juknis KKLP Pembinaan dan Bahasa Hukum (Badan Bahasa, 2022, hlm. 1-2, 23)",
+          "saran_pengganti": [
+            "Sesuaikan tiruan bunyi asing ke onomatope bahasa Indonesia ('Bang'/'Bum!' -> 'Dor'/'Buk!'), batasi perpanjangan vokal/konsonan maupun pengulangan bunyi paling banyak tiga kali ('Guuuk', 'Hahaha hahaha hahaha.'), dan apit ungkapan dalam hati dengan tanda petik (hlm. 66-68)",
+            "Cetak miring kata sulit, asing, atau daerah yang dijelaskan pada catatan kaki meskipun terdapat di KBBI Daring (*Sisnu, *Lassi), dan gunakan pronomina 'ia' (bukan 'dia') untuk binatang/benda serta 'mereka' khusus pada cerita fabel (hlm. 63, 69)",
+            "Lengkapi kalimat berstruktur rancu akibat sisipan 'yang' sebelum predikat ('badai yang datang' -> 'badai datang') dan tambahkan konjungsi sebelum pembuka kata kerja partisipial ('Merasa terganggu, ...' -> 'Karena merasa terganggu, ...', hlm. 70, 73)"
+          ],
+          "penjelasan": "Melengkapi kaidah penyuntingan Badan Bahasa di luar PPN-001 s.d. PPN-005 dan HKT-017, Pedoman Penyuntingan Naskah Cerita Anak (Untoro dkk., hlm. 63, 66-70, 73) menetapkan pembakuan onomatope Indonesia dan batas tiga kali perpanjangan huruf/pengulangan, pengapitan monolog batin dengan tanda petik, pemiringan lema catatan kaki kata sulit, ketertiban pronomina 'ia'/'mereka' untuk noninsan, serta kelengkapan struktur klausa; selaras dengan Juknis KKLP Pembinaan dan Bahasa Hukum (2022, hlm. 1-2, 23) mengenai pengutamaan kaidah baku bahasa Indonesia di berbagai ranah.",
+          "contoh_salah": "Terdengar suara tembakan Bang dan teriakan Aaaahhhh! Saatnya bersembunyi, pikir Riko. Merasa terganggu, akhirnya rusa itu berlari sehingga dia lolos dari bahaya.",
+          "contoh_benar": "Terdengar suara tembakan Dor dan teriakan Aaah! \"Saatnya bersembunyi,\" pikir Riko. Karena merasa terganggu, akhirnya rusa itu berlari sehingga ia lolos dari bahaya."
         }
       ]
     },
@@ -11418,9 +11496,273 @@
           "penjelasan": "EYD V (Bab IV.A.34, hlm. 63) mempertahankan huruf 'f' pada kata serapan, selaras dengan KBBI (BSE 2008, hlm. 1453-1454) dan Seri Penyuluhan Ejaan v2 (2025, hlm. 29-30) yang membakukan 'tarif', bukan 'tarip'.",
           "contoh_salah": "Operator pelabuhan menetapkan tarip penyeberangan feri berdasarkan peraturan kementerian.",
           "contoh_benar": "Operator pelabuhan menetapkan tarif penyeberangan feri berdasarkan peraturan kementerian."
+        },
+        {
+          "id": "EYD-194",
+          "pola": "adzab",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "azab"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.95, hlm. 73) menetapkan huruf zai, żal, dan ẓa Arab menjadi huruf tunggal 'z', selaras dengan KBBI (BSE 2008, hlm. 15 & 110) yang merujuksilangkan bentuk takbaku 'adzab' ke lema baku 'azab'.",
+          "contoh_salah": "Kisah klasik itu menggambarkan adzab yang menimpa penguasa zalim akibat keserakahannya.",
+          "contoh_benar": "Kisah klasik itu menggambarkan azab yang menimpa penguasa zalim akibat keserakahannya."
+        },
+        {
+          "id": "EYD-195",
+          "pola": "anduk",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "handuk"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 64 & 507) merujuksilangkan bentuk takbaku 'anduk' ke lema baku 'handuk' (kain penyeka badan) dengan mempertahankan konsonan awal 'h'.",
+          "contoh_salah": "Pihak penginapan menyediakan anduk bersih dan perlengkapan mandi bagi setiap tamu.",
+          "contoh_benar": "Pihak penginapan menyediakan handuk bersih dan perlengkapan mandi bagi setiap tamu."
+        },
+        {
+          "id": "EYD-196",
+          "pola": "catet",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "catat"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 264) merujuksilangkan bentuk cakapan takbaku 'catet' ke lema baku 'catat' (menuliskan sesuatu untuk peringatan atau dokumentasi).",
+          "contoh_salah": "Petugas lapangan diminta catet setiap perubahan suhu harian pada buku log pengamatan.",
+          "contoh_benar": "Petugas lapangan diminta catat setiap perubahan suhu harian pada buku log pengamatan."
+        },
+        {
+          "id": "EYD-197",
+          "pola": "congkel",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cungkil"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 293 & 299) merujuksilangkan bentuk takbaku 'congkel' ke lema baku 'cungkil' (alat atau tindakan mengungkit dan mengeluarkan sesuatu).",
+          "contoh_salah": "Tukang kayu menggunakan linggis kecil untuk congkel paku berkarat dari papan lama.",
+          "contoh_benar": "Tukang kayu menggunakan linggis kecil untuk cungkil paku berkarat dari papan lama."
+        },
+        {
+          "id": "EYD-198",
+          "pola": "enjim",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "enzim"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.94, hlm. 73) mempertahankan huruf 'z' pada unsur serapan, selaras dengan KBBI (BSE 2008, hlm. 393 & 395) yang merujuksilangkan bentuk takbaku 'enjim' ke lema baku 'enzim'.",
+          "contoh_salah": "Katalis biologis berupa enjim pencernaan mempercepat pemecahan protein di lambung.",
+          "contoh_benar": "Katalis biologis berupa enzim pencernaan mempercepat pemecahan protein di lambung."
+        },
+        {
+          "id": "EYD-199",
+          "pola": "gangsing",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "gasing"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 435 & 442) merujuksilangkan bentuk takbaku 'gangsing' ke lema baku 'gasing' (mainan tradisional berputar dari kayu atau bambu) tanpa sisipan bunyi sengau 'ng'.",
+          "contoh_salah": "Festival permainan rakyat menampilkan perlombaan gangsing kayu dari berbagai daerah.",
+          "contoh_benar": "Festival permainan rakyat menampilkan perlombaan gasing kayu dari berbagai daerah."
+        },
+        {
+          "id": "EYD-200",
+          "pola": "geranat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "granat"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 468 & 489) merujuksilangkan bentuk takbaku 'geranat' ke lema baku 'granat' tanpa penyisipan vokal 'e' di antara gugus konsonan awal 'gr'.",
+          "contoh_salah": "Tim penjinak bahan peledak mengevakuasi sisa geranat aktif yang ditemukan di area proyek.",
+          "contoh_benar": "Tim penjinak bahan peledak mengevakuasi sisa granat aktif yang ditemukan di area proyek."
+        },
+        {
+          "id": "EYD-201",
+          "pola": "gonceng",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "bonceng"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 485 & 215) merujuksilangkan bentuk takbaku 'gonceng' ke lema baku 'bonceng' (ikut menumpang di belakang kendaraan).",
+          "contoh_salah": "Pengendara sepeda motor wajib mengenakan helm, termasuk penumpang yang ikut gonceng di belakang.",
+          "contoh_benar": "Pengendara sepeda motor wajib mengenakan helm, termasuk penumpang yang ikut bonceng di belakang."
+        },
+        {
+          "id": "EYD-202",
+          "pola": "hisap",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "isap"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 526, 564) merujuksilangkan bentuk takbaku 'hisap' ke lema baku 'isap' (memasukkan atau menarik ke dalam dengan kekuatan napas atau daya tarik), tanpa huruf 'h' di awal kata.",
+          "contoh_salah": "Pompa sentrifugal tersebut memiliki daya hisap yang stabil untuk mengalirkan air baku.",
+          "contoh_benar": "Pompa sentrifugal tersebut memiliki daya isap yang stabil untuk mengalirkan air baku."
+        },
+        {
+          "id": "EYD-203",
+          "pola": "inkar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ingkar"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 555-556) merujuksilangkan bentuk takbaku 'inkar' ke lema baku 'ingkar' (menyangkal; tidak membenarkan; tidak menepati), dengan gugus konsonan 'ngk' sesuai pelafalan baku bahasa Indonesia.",
+          "contoh_salah": "Pihak pemborong dinilai inkar terhadap klausul penyelesaian proyek dalam kontrak resmi.",
+          "contoh_benar": "Pihak pemborong dinilai ingkar terhadap klausul penyelesaian proyek dalam kontrak resmi."
+        },
+        {
+          "id": "EYD-204",
+          "pola": "kapling",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kaveling"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 637, 652) merujuksilangkan bentuk takbaku 'kapling' ke lema baku 'kaveling' (bidang tanah yang sudah dipetak-petak), selaras dengan EYD V (Bab II.G.4.c, hlm. 29; Bab IV.A.83, hlm. 71) yang mempertahankan huruf 'v' pada serapan.",
+          "contoh_salah": "Pengembang membagi lahan permukiman baru menjadi empat puluh kapling siap bangun.",
+          "contoh_benar": "Pengembang membagi lahan permukiman baru menjadi empat puluh kaveling siap bangun."
+        },
+        {
+          "id": "EYD-205",
+          "pola": "kastil",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kastel"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 647) merujuksilangkan bentuk takbaku 'kastil' ke lema baku 'kastel' (rumah atau benteng yang dikelilingi parit, diserap dari bahasa Belanda *kasteel*).",
+          "contoh_salah": "Bangunan kastil abad pertengahan itu kini difungsikan sebagai museum sejarah kota.",
+          "contoh_benar": "Bangunan kastel abad pertengahan itu kini difungsikan sebagai museum sejarah kota."
+        },
+        {
+          "id": "EYD-206",
+          "pola": "lembab",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "lembap"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 839-840) merujuksilangkan bentuk takbaku 'lembab' ke lema baku 'lembap' (mengandung air atau berhawa basah), dengan konsonan penutup 'p', bukan 'b'.",
+          "contoh_salah": "Ruang penyimpanan arsip harus dijaga suhunya agar tidak menjadi terlalu lembab.",
+          "contoh_benar": "Ruang penyimpanan arsip harus dijaga suhunya agar tidak menjadi terlalu lembap."
+        },
+        {
+          "id": "EYD-207",
+          "pola": "lazat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "lezat"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 829, 856) merujuksilangkan bentuk takbaku 'lazat' ke lema baku 'lezat' (sedap; enak mengenai rasa makanan atau minuman), dengan vokal 'e' pada suku pertama.",
+          "contoh_salah": "Hidangan tradisional berbahan rempah lokal itu terkenal sangat lazat dan bergizi.",
+          "contoh_benar": "Hidangan tradisional berbahan rempah lokal itu terkenal sangat lezat dan bergizi."
+        },
+        {
+          "id": "EYD-208",
+          "pola": "marmut",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "marmot"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 919-920) merujuksilangkan bentuk takbaku 'marmut' ke lema baku 'marmot' (binatang pengerat sebesar tikus besar pemakan tumbuhan, diserap dari bahasa Belanda *marmot*).",
+          "contoh_salah": "Kelompok peneliti mengamati respons fisiologis marmut percobaan di laboratorium biologi.",
+          "contoh_benar": "Kelompok peneliti mengamati respons fisiologis marmot percobaan di laboratorium biologi."
+        },
+        {
+          "id": "EYD-209",
+          "pola": "nenas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "nanas"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 995, 1001) merujuksilangkan bentuk takbaku 'nenas' ke lema baku 'nanas' (tanaman buah berdaun panjang berserat dan berduri halus di tepinya).",
+          "contoh_salah": "Koperasi petani mengolah buah nenas segar menjadi sari buah dan selai kemasan.",
+          "contoh_benar": "Koperasi petani mengolah buah nanas segar menjadi sari buah dan selai kemasan."
+        },
+        {
+          "id": "EYD-210",
+          "pola": "rekaat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rakaat"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1158, 1187) merujuksilangkan bentuk takbaku 'rekaat' ke lema baku 'rakaat' (bagian dalam salat berupa satu kali berdiri, satu kali rukuk, dan dua kali sujud).",
+          "contoh_salah": "Jemaah masjid melaksanakan salat tarawih sebanyak sebelas rekaat dengan tertib.",
+          "contoh_benar": "Jemaah masjid melaksanakan salat tarawih sebanyak sebelas rakaat dengan tertib."
+        },
+        {
+          "id": "EYD-211",
+          "pola": "rituil",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ritual"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1214) merujuksilangkan bentuk takbaku 'rituil' ke lema baku 'ritual' (berkenaan dengan ritus atau hal ihwal ritus), selaras dengan penyerapan akhiran asing '-al'.",
+          "contoh_salah": "Penelitian etnografi ini mendokumentasikan tahapan rituil panen padi masyarakat adat.",
+          "contoh_benar": "Penelitian etnografi ini mendokumentasikan tahapan ritual panen padi masyarakat adat."
+        },
+        {
+          "id": "EYD-212",
+          "pola": "sepora",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "spora"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1324, 1374) merujuksilangkan bentuk takbaku 'sepora' ke lema baku 'spora' (alat perbanyakan tumbuhan/jamur bersel satu atau beberapa sel) tanpa vokal sisipan 'e' setelah 's'.",
+          "contoh_salah": "Tumbuhan paku dan jamur berkembang biak melalui penyebaran sepora oleh angin.",
+          "contoh_benar": "Tumbuhan paku dan jamur berkembang biak melalui penyebaran spora oleh angin."
+        },
+        {
+          "id": "EYD-213",
+          "pola": "seteker",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "steker"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1339, 1375) merujuksilangkan bentuk takbaku 'seteker' ke lema baku 'steker' (pencocok pada ujung kabel listrik) tanpa vokal sisipan 'e' di antara gugus konsonan 's' dan 't'.",
+          "contoh_salah": "Petugas laboratorium mencabut seteker mesin pendingin sebelum memeriksa panel daya.",
+          "contoh_benar": "Petugas laboratorium mencabut steker mesin pendingin sebelum memeriksa panel daya."
+        },
+        {
+          "id": "EYD-214",
+          "pola": "setoples",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "stoples"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1339, 1376) merujuksilangkan bentuk takbaku 'setoples' ke lema baku 'stoples' (tabung kaca atau plastik bertutup) tanpa vokal sisipan 'e' di awal gugus konsonan 'st'.",
+          "contoh_salah": "Peneliti menyimpan sampel biji kedelai kering di dalam setoples kaca kedap udara.",
+          "contoh_benar": "Peneliti menyimpan sampel biji kedelai kering di dalam stoples kaca kedap udara."
+        },
+        {
+          "id": "EYD-215",
+          "pola": "tauge",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "taoge"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1448, 1459) merujuksilangkan bentuk takbaku 'tauge' ke lema baku 'taoge' (kecambah dari kacang-kacangan seperti kacang hijau dan kacang kedelai).",
+          "contoh_salah": "Kandungan vitamin C pada tauge segar diukur menggunakan metode titrasi laboratorium.",
+          "contoh_benar": "Kandungan vitamin C pada taoge segar diukur menggunakan metode titrasi laboratorium."
+        },
+        {
+          "id": "EYD-216",
+          "pola": "trenggiling",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tenggiling"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1496, 1546) merujuksilangkan bentuk takbaku 'trenggiling' ke lema baku 'tenggiling' (mamalia bersisik pemakan serangga, Manis javanica).",
+          "contoh_salah": "Balai konservasi melepasliarkan seekor trenggiling hasil sitaan ke kawasan hutan lindung.",
+          "contoh_benar": "Balai konservasi melepasliarkan seekor tenggiling hasil sitaan ke kawasan hutan lindung."
+        },
+        {
+          "id": "EYD-217",
+          "pola": "ustad",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "ustaz"
+          ],
+          "penjelasan": "EYD V (Bab IV.A.95, hlm. 73) menyerap huruf zal Arab pada kata 'ustaz' menjadi 'z', selaras dengan KBBI (BSE 2008, hlm. 1601) yang merujuksilangkan bentuk takbaku 'ustad' ke lema baku 'ustaz'.",
+          "contoh_salah": "Panitia mengundang seorang ustad dari pesantren setempat untuk menyampaikan ceramah.",
+          "contoh_benar": "Panitia mengundang seorang ustaz dari pesantren setempat untuk menyampaikan ceramah."
         }
       ]
     }
   },
-  "total_entri": 940
+  "total_entri": 970
 }
