@@ -4,6 +4,19 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 69–71: Jurnal OpenAlex (`JP-BSI`, `Bahtera Indonesia`, `KEMBARA`, `PARAMASASTRA`, Kunjana Rahardi) & EYD V / KBBI (`970 -> 1.000` kaidah)
+
+- **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 10 PDF jurnal kebahasaan, ejaan, interferensi bahasa, dan penyuntingan ke `books/jurnal/`.
+- **EYD V & KBBI (`EYD-218`..`EYD-241`, 24 regex aktif + autofix):** `alpokat`→`avokad`, `bonyor`→`bonyok`, `cinteng`→`centeng`, `dhaif`→`daif`, `eksportir`→`pengekspor`, `fardhu`→`fardu`, `ghibah`→`gibah`, `gurinda`→`gerinda`, `hilap`→`khilaf`, `kempes`→`kempis`, `korum`→`kuorum`, `lembik`→`lembek`, `mampet`→`mampat`, `mupakat`→`mufakat`, `musykil`→`muskil`, `nadar`→`nazar`, `rangsel`→`ransel`, `sepion`→`spion`, `sungsum`→`sumsum`, `switer`→`sweter`, `telegrap`→`telegraf`, `terompet`→`trompet`, `upuk`→`ufuk`, `zohor`→`zuhur`.
+- **Bedah Jurnal & Monograf OpenAlex (`[telaah]`, +6 entri):**
+  - `JPB-001` (*JP-BSI*, 2019) — 247 kesalahan PUEBI pada makalah & laporan praktikum mahasiswa IT (`di-`/`ke`/`antar-`, `Tabel 1.`, `di-hack`, *big data*, *ijin*→*izin*).
+  - `BHT-001` (*Bahtera Indonesia*, 2019 & 2020) — kesalahan ejaan media daring (*Detikcom*) & makalah mahasiswa (`S-1`, gelar `dr. ... Sp.P(K)`, `pukul`, `non-`, angka awal kalimat, `di` vs `di-`).
+  - `KMB-001` (*KEMBARA*, 2022) — 211 kesalahan tulis peserta LPDP pada tataran sintaksis 67%, ejaan 21%, dan morfologi 12%.
+  - `PRM-001` (*PARAMASASTRA*, 2021) — pembedaan interferensi vs integrasi bahasa dengan tolok ukur kamus KBBI & EYD V.
+  - `KJN-001` (Kunjana Rahardi, 2009) — penyuntingan terpadu (kata, diksi denotasi-konotasi, kalimat, paragraf, ejaan) tanpa pemangkasan mekanis.
+  - `SUN-001` (*Bahtera Indonesia*, 2025) — kesalahan pracetak penerbitan buku, koma sebelum *sehingga/karena/maka/bahwa* vs *tetapi/padahal*, dan pemiringan istilah asing.
+- Referensi baru: `references/batch-openalex-siklus-69-71.md`.
+
 ### Siklus 66–68: Jurnal Kebahasaan OpenAlex (`--title`), Sisa `books/` (BRIN & Badan Bahasa), & EYD V / KBBI (`940 -> 970` kaidah)
 
 - **Pengambil Jurnal Presisi (`work/cari_jurnal.py --title`):** menambahkan filter `title.search:` dan mengunduh 8 artikel jurnal linguistik, analisis kesalahan berbahasa, kalimat efektif, serta kohesi-koherensi ke `books/jurnal/`.
