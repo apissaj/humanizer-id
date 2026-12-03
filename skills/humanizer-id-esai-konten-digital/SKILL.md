@@ -54,6 +54,8 @@ Sub-kaidah domain Humanizer ID untuk esai populer, artikel blog, buletin (*newsl
 | Di era digital yang berkembang pesat saat ini, menulis memegang peranan yang sangat krusial. | Menulis dengan jelas menghemat waktu tim lebih banyak daripada rapat satu jam. | `RET-002`, `RET-006` |
 | Meskipun singkat, bukan berarti catatan ini nggak penting banget. | Kendati singkat, catatan ini menjadi acuan utama sebelum rilis. | `RET-001`, `RGM-001` |
 
+- **Gaya bahasa & ejaan konten media sosial (`NSA-001`):** bersihkan ejaan gaul/*alay*, pengulangan huruf emosional, afiksasi lisan (*ngelihat*→*melihat*, *nambah*→*bertambah*), serapan salah (*eforia*→*euforia*, *jenset*→*genset*), kapitalisasi acak, serta campur kode asing-daerah tak terkendali (Kholifah & Sabardila, *NUSA* 2020, hlm. 352–364; Sebayang & Sofyan, *Serunai* 2019, hlm. 49–57).
+
 ```bash
 # Audit artikel blog, esai, atau naskah konten digital
 python scripts/audit.py esai-blog.md --report

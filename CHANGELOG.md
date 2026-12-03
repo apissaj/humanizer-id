@@ -4,6 +4,19 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 72–74: Jurnal OpenAlex (`Skripsi`, `Diksi`, `Gaya Media Sosial`, `Bahasa Jurnalistik`) & EYD V / KBBI (`1.000 -> 1.030` kaidah)
+
+- **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 10 PDF baru ke `books/jurnal/` bertopik *kesalahan berbahasa pada skripsi*, *kesalahan diksi*, *bahasa jurnalistik*, dan *bahasa hukum*, serta membedah 4 PDF media sosial & berita yang sudah diunduh sebelumnya.
+- **EYD V & KBBI (`EYD-242`..`EYD-265`, 24 regex aktif + autofix):** `aqad`→`akad`, `atsiri`→`asiri`, `cecok`→`cekcok`, `cengkerma`→`cengkerama`, `erotis`→`erotik`, `fundasi`→`fundamen`, `gingsi`→`gengsi`, `gurila`→`gorila`, `indera`→`indra`, `kangguru`→`kanguru`, `kapilah`→`kafilah`, `korsi`→`kursi`, `losin`→`lusin`, `milyun`→`miliun`, `muhallaf`→`mualaf`, `nekel`→`nikel`, `rangsum`→`ransum`, `sahadat`→`syahadat`, `sentiasa`→`senantiasa`, `sirup`→`sirop`, `sorgawi`→`surgawi`, `syaitan`→`setan`, `taubat`→`tobat`, `temasya`→`tamasya`.
+- **Bedah Jurnal OpenAlex (`[telaah]`, +6 entri):**
+  - `SKP-001` (UMS 2013 & *IRJE* 2024) — kata takbaku, serapan mentah (*literature*), bentuk terikat terpisah (*pra survey*, *non formal*), huruf kecil setelah titik, dan *Karena ..., maka ...* pada skripsi.
+  - `PND-001` (*PENDISTRA* 2024) — 132 kesalahan sintaksis frasa & kalimat pada skripsi mahasiswa.
+  - `DKS-001` (*KREDO* 2018 & *JRPP* 2021) — kolokasi verba-objek, kesejajaran kelas kata, peluluhan *memublikasikan*, hukum DM, dan reduplikasi pleonastis.
+  - `NSA-001` (*NUSA* 2020 & *Serunai* 2019) — pembersihan gaya bahasa media sosial (ejaan alay/gaul, afiksasi lisan, serapan salah *eforia*/*jenset*, kapitalisasi acak, campur kode).
+  - `MED-001` (*Diksatrasia* 2017 & *Jurnal Ilmu Komunikasi* 2015) — lima ciri bahasa jurnalistik & kepatutan EYD/kalimat efektif berita langsung daring tanpa *dan* di awal kalimat.
+  - `PKM-001` (*PIKMA* 2021 & *EDULEC* 2022) — penyimpangan berita hukum kriminal dan diksi semantik serta ejaan tajuk rencana.
+- Referensi baru: `references/batch-openalex-siklus-72-74.md`.
+
 ### Siklus 69–71: Jurnal OpenAlex (`JP-BSI`, `Bahtera Indonesia`, `KEMBARA`, `PARAMASASTRA`, Kunjana Rahardi) & EYD V / KBBI (`970 -> 1.000` kaidah)
 
 - **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 10 PDF jurnal kebahasaan, ejaan, interferensi bahasa, dan penyuntingan ke `books/jurnal/`.
