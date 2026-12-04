@@ -50,6 +50,8 @@ Sub-kaidah domain Humanizer ID untuk buku teks, modul ajar, lembar kerja peserta
 | 25 siswa melakukan pengukuran panjang pita sebesar 50cm. | Dua puluh lima siswa mengukur panjang pita sepanjang 50 cm. | `UIN-011`, `VRB-002`, `BSXI-001` |
 | Dengan alasan inilah maka katagori species tersebut dibedakan. | Oleh karena itu, kategori spesies tersebut dibedakan. | `BSXI-003`, `BSXI-002` |
 
+- **Telaah & Pembacaan Puisi (`KDX-001`):** pisahkan tegas *suasana* (dampak psikologis pembaca), *tema* (ide dasar dari kata kunci), dan *makna/amanat* (pesan tersirat yang dibuktikan kutipan larik dalam kalimat argumentatif lugas), serta terapkan tanda jeda `/` (frasa) dan `//` (klausa/kalimat) beserta intonasi dinamik-tempo (Ario, Kemendikbud 2020, hlm. 4–23).
+
 ```bash
 # Audit modul ajar, LKPD, atau naskah KTI/PTK
 python scripts/audit.py modul-ajar.md --preset akademik --report

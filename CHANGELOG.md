@@ -4,6 +4,15 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 78: Penuntasan Sisa Koleksi `books/` (UNJA, KD 3.16 Puisi, Diklat PTK) & EYD V / KBBI (`1.060 -> 1.070` kaidah)
+
+- **EYD V & KBBI (`EYD-290`..`EYD-296`, 7 regex aktif + autofix):** `rematisme`→`rematik`, `sekema`→`skema`, `selederi`→`seledri`, `sensur`→`sensor`, `sentimentil`→`sentimental`, `teraweh`→`tarawih`, `tragik`→`tragis`.
+- **Bedah Sisa 3 Buku/Modul (`[telaah]`, +3 entri):**
+  - `UNJ-001` (*Materi Kuliah Bahasa Indonesia untuk Perguruan Tinggi*, UNJA) — keutuhan alinea minimal 2 kalimat, larangan `dll.` dan `yang` sebelum predikat, urutan `aspek+agen+verba`, serta *Prakata* vs *Kata Pengantar*.
+  - `KDX-001` (*Mendalami Puisi Kelas X KD 3.16*, Kemendikbud 2020) — pemisahan *suasana*, *tema*, dan *makna/amanat* beserta bukti larik serta penjedaan `/` & `//`.
+  - `MKT-001` (*Modul Diklat KTI/PTK*, Pusdiklat Pegawai Kemendikbud) — 6 unsur judul PTK, abstrak 1 paragraf, kalimat tunggal langsung-positif, ejaan (*sistematika*, *teknik*, *praktik*), dan daftar pustaka alfabetis.
+- Referensi baru: `references/sisa-buku-modul-siklus-78.md`.
+
 ### Siklus 75–77: Jurnal OpenAlex (`Morfologi`, `Surat Dinas`, `Laporan Kegiatan`, `Penyuntingan`) & EYD V / KBBI (`1.030 -> 1.060` kaidah)
 
 - **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 7 PDF baru ke `books/jurnal/` bertopik *kesalahan morfologi* dan *bahasa surat dinas*, serta membedah 3 PDF laporan kegiatan, pendampingan penyuntingan, dan perlindungan bahasa daerah yang belum digarap.

@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 1060
+    "total_entri": 1070
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -4968,6 +4968,45 @@
           "penjelasan": "Ghufron dkk. (SELAPARANG, 2022, hlm. 350-353) mencatat 44% kalimat skripsi menyimpang dari kaidah—didominasi ketidakgramatikalan (51%), ketidakcermatan (27%), dan ketidakpaduan (11%)—yang efektif diatasi lewat pendampingan individual serta penyuntingan berjenjang mulai aspek termudah hingga tersulit (meningkatkan rerata skor dari 51,88 menjadi 81,56). Berlianty dan Balik (Kertha Patrika, 2018, hlm. 100-110) melengkapi kaidah penyuntingan naskah resmi dengan perspektif perlindungan bahasa daerah (khususnya 117 bahasa tana di Maluku yang tersisa 48 eksis): istilah kultural daerah wajib dipelihara dalam dokumentasi resmi dan peraturan daerah sesuai amanat UU No. 24/2009 dan PP No. 57/2014, bukan digantikan istilah asing, sementara ragam bahasa Indonesia resminya tetap dibersihkan dari ejaan takbaku dan bentuk mubazir.",
           "contoh_salah": "Pemerintah Propinsi Maluku harus perlu melakukan kordinasi yang sistimatis dalam melindungi kapata dan pasawari, tidak hanya melalui seminar melainkan juga melalui perda yang sudah kami telah siapkan.",
           "contoh_benar": "Pemerintah Provinsi Maluku perlu melakukan koordinasi yang sistematis dalam melindungi *kapata* (nyanyian adat) dan *pasawari* (bahasa ritual), baik melalui pembinaan sekolah maupun melalui peraturan daerah yang telah kami siapkan."
+        },
+        {
+          "id": "UNJ-001",
+          "pola": "[telaah] pelanggaran keutuhan alinea minimal dua kalimat, kalimat tak lengkap/singkatan dll., penonjolan persona penulis, urutan aspek+agen+verba, serta kerancuan Prakata vs Kata Pengantar dalam karya ilmiah perguruan tinggi",
+          "asal_frasa": "Materi Kuliah Bahasa Indonesia untuk Perguruan Tinggi (Dr. Drs. H. Eko Kuntarto, M.Pd., M.Comp.Eng., Universitas Jambi, Modul 5-7, hlm. 128-132, 137-153, 163-171)",
+          "saran_pengganti": [
+            "Susun setiap alinea minimal dua kalimat (kalimat inti dan kalimat penjelas) dengan satu gagasan pokok yang padu, struktur S-P-O/K lengkap tanpa penyingkatan dll. dalam kalimat prosa, serta bebas dari kata yang di depan predikat maupun superordinat hiponim (warna merah -> merah, hari Selasa -> Selasa) (hlm. 128-130, 149)",
+            "Hilangkan penonjolan persona penulis dan kata ganti orang pertama/kedua (Penulis telah melakukan uji coba -> Uji coba telah dilakukan), jaga urutan aspek + agen + verba pada verba pasif persona (sudah saya baca, bukan *saya sudah baca), serta hindari kalimat majemuk berbelit, metafora, hiperbola, dan ironi (hlm. 132, 150, 153)",
+            "Cetak miring dan terjemahkan istilah atau kutipan asing yang belum berpadanan, bedakan metode (cara yang dilaksanakan) dengan teknik (cara melaksanakan metode sesuai instrumen), serta gunakan judul Prakata untuk pengantar oleh penulis sendiri dan Kata Pengantar hanya bila ditulis pihak lain (hlm. 149-150, 164, 171)"
+          ],
+          "penjelasan": "Modul Bahasa Indonesia Perguruan Tinggi UNJA (Eko Kuntarto, Modul 5-7, hlm. 128-171) merumuskan kaidah laras ilmiah mahasiswa melampaui penghematan frasa dasar: setiap paragraf wajib memiliki minimal dua kalimat yang menyatu pada satu topik, bebas dari kalimat buntung, penyingkatan *dll.*, penyisipan *yang* sebelum predikat, superordinat hiponim (*warna merah*), dan pembalikan *aspek + agen + verba* (*saya sudah baca*). Selain meniadakan persona penulis (*Penulis telah...*) dan gaya bahasa figuratif, naskah wajib membedakan *metode* vs *teknik* serta *Prakata* (tulisan penulis) vs *Kata Pengantar* (tulisan pihak lain).",
+          "contoh_salah": "Kata Pengantar ini saya susun karena laporan yang membahas tentang data warna merah, kuning, dll. Penulis telah melakukan analisis dengan metode wawancara yang sudah kami baca.",
+          "contoh_benar": "Prakata ini disusun untuk mengantar laporan penelitian mengenai klasifikasi spektrum merah, kuning, dan hijau. Analisis dilakukan dengan metode survei dan teknik wawancara terstruktur."
+        },
+        {
+          "id": "KDX-001",
+          "pola": "[telaah] kerancuan identifikasi suasana, tema, dan makna tersirat puisi, ketiadaan bukti larik dalam uraian argumentatif, serta kesalahan tanda jeda (/, //) dan intonasi pembacaan puisi",
+          "asal_frasa": "Mendalami Puisi: Modul Bahasa Indonesia Kelas X KD 3.16 & 4.16 (Foy Ario, M.Pd., Direktorat SMA, Kemendikbud, 2020, hlm. 4, 6, 8-16, 18-23)",
+          "saran_pengganti": [
+            "Bedakan secara tegas tiga unsur telaah isi puisi: suasana (keadaan jiwa/akibat psikologis pembaca), tema (ide dasar yang dirunut dari kata kunci atau pengulangan larik), dan makna/amanat (pesan tersirat penyair yang didukung bukti larik puisi serta dirumuskan dengan bahasa argumentatif yang lugas) (hlm. 4, 8-13)",
+            "Pahami bahasa puisi sebagai pemadatan unsur bahasa bermakna konotatif/kias yang terikat irama, rima, matra, larik, dan bait, berbeda dari bahasa lugas prosa atau ulasan akademiknya (hlm. 4, 6, 19, 23)",
+            "Pada pembacaan atau demonstrasi puisi, terapkan tanda jeda pendek (/) pada batas frasa dan jeda panjang (//) pada akhir klausa/kalimat, serta jaga artikulasi vokal-konsonan, ekspresi mimik proporsional, dan intonasi (tekanan dinamik dan tekanan tempo) (hlm. 14-16)"
+          ],
+          "penjelasan": "Modul Bahasa Indonesia SMA Kelas X KD 3.16/4.16 (Foy Ario, Kemendikbud 2020, hlm. 4-23) menetapkan standar ganda dalam kajian dan penulisan teks puisi: secara analitis, siswa/penulis wajib memisahkan *suasana* (dampak psikologis pembaca) dari *tema* (gagasan pokok dari kata kunci) dan *makna/amanat* (pesan tersirat penyair yang dibuktikan kutipan larik dalam kalimat argumentatif baku); secara performatif, pembacaan puisi berpedoman pada penjedaan `/` (frasa) dan `//` (klausa/kalimat), kejelasan artikulasi vokal-konsonan, mimik proporsional, serta intonasi dinamik dan tempo.",
+          "contoh_salah": "Suasana puisi ini adalah tentang perjuangan dan maknanya sangat jelas tanpa perlu kutipan larik, sedangkan pembacaannya mengabaikan jeda frasa dan intonasi tempo.",
+          "contoh_benar": "Puisi ini menghadirkan suasana haru sekaligus heroik dengan tema perjuangan kemerdekaan yang tampak pada pengulangan larik seruan rakyat. Dalam pembacaannya, jeda pendek (/) dan jeda panjang (//) menjaga kejelasan makna serta ketepatan tekanan dinamik."
+        },
+        {
+          "id": "MKT-001",
+          "pola": "[telaah] ketidaklengkapan unsur judul dan abstrak laporan PTK, pemakaian kalimat majemuk berbelit/istilah lokal tanpa definisi, salah eja naskah diklat (*sistimatika / *tehnik / *praktek), serta ketidaktertiban daftar pustaka",
+          "asal_frasa": "Modul Diklat Penyusunan Karya Tulis Ilmiah (Penelitian Tindakan Kelas): Modul 3-4 Teknik Penulisan Laporan PTK (Tim Pusdiklat Pegawai Kemendikbud, hlm. 99-103, 135-161)",
+          "saran_pengganti": [
+            "Lengkapi judul PTK dengan sifat/jenis perbaikan pembelajaran, objek tindakan, materi fokus, subjek penelitian, lokasi, dan tahun/waktu, serta susun abstrak satu paragraf spasi 1 (100-250 kata) berisi latar belakang/tujuan, metode, hasil, simpulan-implikasi, dan tiga kata kunci (hlm. 135-140)",
+            "Utamakan kalimat tunggal yang jelas, langsung, dan positif; hindari penggabungan dua-tiga kalimat atau kalimat kompleks yang mengaburkan gagasan, paragraf terlalu panjang, kata mubazir, serta istilah lokal tanpa definisi konsisten (hlm. 158-159)",
+            "Terapkan ejaan baku dan tata penulisan rujukan tertib: gunakan sistematika (bukan sistimatika), teknik (bukan tehnik), praktik (bukan praktek), serangkaikan awalan pasif di- (dilakukan, diteliti), jaga konsistensi penomoran bab/tabel/catatan kaki, serta urutkan daftar pustaka alfabetis tanpa gelar akademik (hlm. 153-154, 159)"
+          ],
+          "penjelasan": "Melengkapi PTK-001 (Mu'alimin, 2014), Modul Diklat KTI (PTK) Pusdiklat Pegawai Kemendikbud (hlm. 99-103, 135-161) merumuskan pedoman teknis penulisan laporan PTK: judul wajib memuat komponen sifat penelitian, objek tindakan, materi fokus, subjek, lokasi, dan waktu; abstrak dibatasi satu paragraf (±100-250 kata) dengan tiga kata kunci; uraian isi mengutamakan kalimat tunggal langsung-positif tanpa kalimat kompleks berlapis atau istilah lokal tak terdefinisi; serta pengetikan mematuhi ejaan baku (*sistematika*, *teknik*, *praktik*, pasif *di-* serangkai), konsistensi penomoran bab-tabel-catatan kaki, dan daftar pustaka alfabetis tanpa gelar lengkap dengan tanggal akses sumber daring.",
+          "contoh_salah": "Upaya Peningkatan Hasil Belajar Melalui Tehnik Praktek Sistimatika yang di lakukan oleh peneliti dalam kalimat yang sangat panjang dan berbelit-belit tanpa definisi istilah.",
+          "contoh_benar": "Judul laporan PTK memuat tindakan perbaikan, materi ajar, subjek kelas, lokasi sekolah, dan tahun pelaksanaan secara jelas. Seluruh pembahasan disusun memakai kalimat tunggal yang lugas, ejaan baku (sistematika, teknik, praktik), serta daftar pustaka alfabetis tanpa gelar akademik."
         }
       ]
     },
@@ -12780,9 +12819,86 @@
           "penjelasan": "KBBI (BSE 2008, hlm. 1499) merujuksilangkan bentuk takbaku 'tentera' ke lema baku 'tentara' (laskar; prajurit; pasukan; kesatuan alat negara), dengan vokal 'a' pada suku kata kedua.",
           "contoh_salah": "Monumen perjuangan tersebut didirikan untuk mengenang jasa para tentera yang gugur di medan tugas.",
           "contoh_benar": "Monumen perjuangan tersebut didirikan untuk mengenang jasa para tentara yang gugur di medan tugas."
+        },
+        {
+          "id": "EYD-290",
+          "pola": "rematisme",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "rematik"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1192) merujuksilangkan bentuk takbaku 'rematisme' ke lema baku 'rematik' (penyakit yang ditandai oleh rasa nyeri atau radang pada otot, sendi-sendi, atau jaringan badan; encok).",
+          "contoh_salah": "Pasien lanjut usia tersebut mengeluhkan gejala rematisme pada persendian lutut saat udara dingin.",
+          "contoh_benar": "Pasien lanjut usia tersebut mengeluhkan gejala rematik pada persendian lutut saat udara dingin."
+        },
+        {
+          "id": "EYD-291",
+          "pola": "sekema",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "skema"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1286, 1364) merujuksilangkan bentuk takbaku 'sekema' ke lema baku 'skema' (bagan; rangka; kerangka rancangan; garis besar; denah), selaras dengan EYD Edisi V (2022, Bab IV hlm. 69) yang menyerap gugus konsonan awal 'sch-' menjadi 'sk-' tanpa sisipan vokal 'e'.",
+          "contoh_salah": "Tim perancang menyusun sekema alur kerja sistem sebelum memasuki tahap pengujian lapangan.",
+          "contoh_benar": "Tim perancang menyusun skema alur kerja sistem sebelum memasuki tahap pengujian lapangan."
+        },
+        {
+          "id": "EYD-292",
+          "pola": "selederi",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "seledri"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1292) merujuksilangkan bentuk takbaku 'selederi' ke lema baku 'seledri' (terna tegak berbatang persegi dan beralur membujur; Apium graveolens), tanpa sisipan vokal 'e' di antara 'd' dan 'r'.",
+          "contoh_salah": "Penelitian hortikultura tersebut mengukur kadar antioksidan pada ekstrak daun selederi segar.",
+          "contoh_benar": "Penelitian hortikultura tersebut mengukur kadar antioksidan pada ekstrak daun seledri segar."
+        },
+        {
+          "id": "EYD-293",
+          "pola": "sensur",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sensor"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1317) merujuksilangkan bentuk takbaku 'sensur' ke lema baku 'sensor' (pengawasan dan pemeriksaan surat-surat atau sesuatu yang akan disiarkan atau diterima; yang menyensor), menggunakan vokal 'o' pada suku kata kedua.",
+          "contoh_salah": "Kajian sejarah pers tersebut menelusuri arsip kebijakan sensur terhadap surat kabar masa kolonial.",
+          "contoh_benar": "Kajian sejarah pers tersebut menelusuri arsip kebijakan sensor terhadap surat kabar masa kolonial."
+        },
+        {
+          "id": "EYD-294",
+          "pola": "sentimentil",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sentimental"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1319) merujuksilangkan bentuk takbaku 'sentimentil' ke lema baku 'sentimental' (mengenai sentimen; dipengaruhi oleh rasa sentimen; mudah terpengaruh oleh perasaan), menggunakan akhiran serapan baku '-al'.",
+          "contoh_salah": "Kritikus sastra menilai penokohan dalam naskah drama tersebut cenderung terlalu sentimentil.",
+          "contoh_benar": "Kritikus sastra menilai penokohan dalam naskah drama tersebut cenderung terlalu sentimental."
+        },
+        {
+          "id": "EYD-295",
+          "pola": "teraweh",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tarawih"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1507, 1452) merujuksilangkan bentuk takbaku 'teraweh' ke lema baku 'tarawih' (salat sunah pada malam hari sesudah Isya dan sebelum Subuh pada bulan Ramadan), dengan vokal 'a' dan 'i'.",
+          "contoh_salah": "Kegiatan ibadah teraweh berjemaah di masjid kampus berlangsung tertib sepanjang bulan Ramadan.",
+          "contoh_benar": "Kegiatan ibadah tarawih berjemaah di masjid kampus berlangsung tertib sepanjang bulan Ramadan."
+        },
+        {
+          "id": "EYD-296",
+          "pola": "tragik",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tragis"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1543) merujuksilangkan bentuk takbaku 'tragik' ke lema baku 'tragis' (bersifat menyedihkan), selaras dengan pola penyerapan adjektiva berakhiran '-is' dalam bahasa Indonesia.",
+          "contoh_salah": "Laporan jurnalistik tersebut mengulas peristiwa tragik yang menimpa para pekerja tambang rakyat.",
+          "contoh_benar": "Laporan jurnalistik tersebut mengulas peristiwa tragis yang menimpa para pekerja tambang rakyat."
         }
       ]
     }
   },
-  "total_entri": 1060
+  "total_entri": 1070
 }
