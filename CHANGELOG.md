@@ -4,6 +4,24 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 75–77: Jurnal OpenAlex (`Morfologi`, `Surat Dinas`, `Laporan Kegiatan`, `Penyuntingan`) & EYD V / KBBI (`1.030 -> 1.060` kaidah)
+
+- **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 7 PDF baru ke `books/jurnal/` bertopik *kesalahan morfologi* dan *bahasa surat dinas*, serta membedah 3 PDF laporan kegiatan, pendampingan penyuntingan, dan perlindungan bahasa daerah yang belum digarap.
+- **EYD V & KBBI (`EYD-266`..`EYD-289`, 24 regex aktif + autofix):** `aritmatika`→`aritmetika`, `baligh`→`balig`, `batalyon`→`batalion`, `berangkas`→`brankas`, `bernafas`→`bernapas`, `cencurut`→`celurut`, `diktatur`→`diktator`, `ghaib`→`gaib`, `kopor`→`koper`, `korden`→`gorden`, `lantera`→`lentera`, `madarat`→`mudarat`, `mandiang`→`mendiang`, `masgul`→`masygul`, `mentua`→`mertua`, `nesan`→`nisan`, `risih`→`risi`, `ritmik`→`ritmis`, `salawat`→`selawat`, `sarakah`→`serakah`, `sudagar`→`saudagar`, `telenan`→`talenan`, `tengkurup`→`tengkurap`, `tentera`→`tentara`.
+- **Bedah Jurnal OpenAlex (`[telaah]`, +6 entri):**
+  - `IMJ-001` (*Imajeri* 2020 & *Al-Lahjah* 2023) — pelesapan prefiks `meN-`/`ber-` berita daring, peluluhan `memublikasikan`, salah alomorf *berkerja*→*bekerja*, dan sufiks lisan *-in*.
+  - `LGR-001` (*Lingua Rima* 2021 & *Silampari Bisa* 2022) — kata takbaku fonologis baliho (*baso*, *telor*, *coklat*, *duren*, *jl*) dan penyingkatan morf nasal media sosial (*ngetik*, *nyari*).
+  - `WDB-001` (*Widyabastra* 2020) — kesalahan ejaan, diksi, keparalelan, kehematan, dan kelogisan pada surat dinas kantor kecamatan.
+  - `VSP-001` (*Visipena* 2017 & *JIM* 2021) — tanda baca rincian/tanggal (`Senin/12`→`Senin, 12`), pemisahan *kerja sama*/*terima kasih*, dan frasa surat keterangan.
+  - `ENG-001` (*Enggang* 2022) — kalimat efektif & ejaan laporan kegiatan (prefiks *di Laksanakan*, kalke *yang mana*, titik koma `Nomor;`).
+  - `SLP-001` (*SELAPARANG* 2022 & *Kertha Patrika* 2018) — prioritas penyuntingan kalimat berjenjang (*aspek+agen+verba*, konjungsi korelatif) dan pelestarian istilah daerah dalam naskah resmi.
+- Referensi baru: `references/batch-openalex-siklus-75-77.md`.
+
+### Pemeriksa Tanda Baca, Konjungsi, & Jenjang Berangka (`--cek-tanda-baca`)
+
+- **`humanizer_id/academic.py`, `humanizer_id/engine.py`, & `humanizer_id/__init__.py`:** menambahkan `check_punctuation_conjunctions`, `format_punctuation_report`, dan flag CLI **`--cek-tanda-baca`** (terintegrasi dengan `--json` sebagai `punctuation_conjunctions`) untuk mendeteksi koma keliru sebelum `sehingga`/`bahwa` (`SUN-001`), penghubung antarkalimat tanpa koma (`Oleh karena itu`, `Oleh sebab itu`, `Selain itu`, `Namun` — `JPB-001`), konjungsi korelatif ganda (`Jika/Apabila/Karena ..., maka ...` — `SKP-001`), serta jenjang pendidikan tanpa tanda hubung (`S1`/`S2`/`S3` kontekstual → `S-1`/`S-2`/`S-3` — `BHT-001`).
+- **`tests/test_punctuation_conjunctions.py`:** menambahkan 5 pengujian unit dan integrasi CLI (termasuk uji 0 *false positive* pada `tests/corpus_negative.json` dan blok kode).
+
 ### Siklus 72–74: Jurnal OpenAlex (`Skripsi`, `Diksi`, `Gaya Media Sosial`, `Bahasa Jurnalistik`) & EYD V / KBBI (`1.000 -> 1.030` kaidah)
 
 - **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 10 PDF baru ke `books/jurnal/` bertopik *kesalahan berbahasa pada skripsi*, *kesalahan diksi*, *bahasa jurnalistik*, dan *bahasa hukum*, serta membedah 4 PDF media sosial & berita yang sudah diunduh sebelumnya.

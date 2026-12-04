@@ -323,3 +323,126 @@ def format_italic_report(findings: list[dict], filename: str = "") -> str:
         lines.append(f'L{item["baris"]} [MEDIUM|EYD-MIRING] "{item["pola"]}" -> {saran}')
     lines.append(f"Total: {len(findings)} istilah asing masih tegak (perlu *italic* atau padanan Indonesia).")
     return "\n".join(lines)
+
+
+_COMMA_BEFORE_SUBORD_RE = re.compile(r",\s+(sehingga|bahwa)\b", re.IGNORECASE)
+_INTERCLAUSE_NO_COMMA_RE = re.compile(
+    r"(?:^|[.!?]\s+)(Oleh karena itu|Oleh sebab itu|Selain itu|Namun)\s+(?![,.:;—\-])([A-Za-zÀ-ÖØ-öø-ÿ])"
+)
+_CORRELATIVE_MAKA_RE = re.compile(
+    r"\b(Jika|Apabila|Karena)\b[^.!?\n]{3,120},\s*maka\b", re.IGNORECASE
+)
+_EDU_DEGREE_NO_HYPHEN_RE = re.compile(
+    r"\b(?:lulusan|jenjang|program|mahasiswa|pendidikan|gelar|tingkat|strata|kuliah|alumni|sarjana|magister|doktor)\s+(S[123])\b",
+    re.IGNORECASE,
+)
+
+
+def check_punctuation_conjunctions(text: str) -> list[dict]:
+    """Deteksi kesalahan tanda baca, konjungsi, dan jenjang pendidikan berbasis temuan jurnal EYD V."""
+    findings: list[dict] = []
+    in_code = False
+    in_bib = False
+    in_english_section = False
+
+    for line_idx, line in enumerate(text.splitlines(), start=1):
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or not stripped or stripped.startswith("#"):
+            continue
+        if _BIB_HEADING_RE.match(stripped):
+            in_bib = True
+            continue
+        if in_bib:
+            continue
+        if _ENGLISH_SECTION_HEADING_RE.match(stripped):
+            in_english_section = True
+            continue
+        if in_english_section and _ANY_HEADING_RE.match(stripped):
+            in_english_section = False
+        if in_english_section:
+            continue
+
+        masked = _ITALIC_OR_CODE_SPAN_RE.sub(lambda m: " " * len(m.group(0)), line)
+
+        for m in _COMMA_BEFORE_SUBORD_RE.finditer(masked):
+            conj = m.group(1)
+            findings.append(
+                {
+                    "baris": line_idx,
+                    "kategori": "tanda_baca_konjungsi",
+                    "id": "SUN-001",
+                    "pola": m.group(0),
+                    "saran": [f" {conj}"],
+                    "penjelasan": (
+                        f"Konjungsi subordinatif '{conj}' tidak didahului tanda koma dalam kalimat tunggal/majemuk bertingkat standar."
+                    ),
+                    "kalimat": stripped,
+                }
+            )
+
+        for m in _INTERCLAUSE_NO_COMMA_RE.finditer(masked):
+            conj = m.group(1)
+            findings.append(
+                {
+                    "baris": line_idx,
+                    "kategori": "tanda_baca_konjungsi",
+                    "id": "JPB-001",
+                    "pola": conj,
+                    "saran": [f"{conj},"],
+                    "penjelasan": (
+                        f"Ungkapan penghubung antarkalimat '{conj}' di awal kalimat wajib diikuti tanda koma sesuai EYD V."
+                    ),
+                    "kalimat": stripped,
+                }
+            )
+
+        for m in _CORRELATIVE_MAKA_RE.finditer(masked):
+            findings.append(
+                {
+                    "baris": line_idx,
+                    "kategori": "tanda_baca_konjungsi",
+                    "id": "SKP-001",
+                    "pola": m.group(0),
+                    "saran": [f"Hapus 'maka' atau '{m.group(1)}' agar tidak menggandakan konjungsi korelatif"],
+                    "penjelasan": (
+                        f"Hindari penggabungan '{m.group(1)} ..., maka ...' dalam satu kalimat karena mengaburkan klausa induk."
+                    ),
+                    "kalimat": stripped,
+                }
+            )
+
+        for m in _EDU_DEGREE_NO_HYPHEN_RE.finditer(masked):
+            deg = m.group(1)
+            fixed_deg = f"{deg[0].upper()}-{deg[1]}"
+            findings.append(
+                {
+                    "baris": line_idx,
+                    "kategori": "tanda_baca_konjungsi",
+                    "id": "BHT-001",
+                    "pola": deg,
+                    "saran": [fixed_deg],
+                    "penjelasan": (
+                        f"Singkatan jenjang pendidikan berangka ditulis dengan tanda hubung ('{fixed_deg}', bukan '{deg}')."
+                    ),
+                    "kalimat": stripped,
+                }
+            )
+
+    return findings
+
+
+def format_punctuation_report(findings: list[dict], filename: str = "") -> str:
+    """Format ringkas hasil audit tanda baca, konjungsi, dan jenjang berangka."""
+    label = filename or "Naskah"
+    if not findings:
+        return f"[Audit Tanda Baca & Konjungsi: {label}]\n[✓] Tidak ditemukan pelanggaran tanda baca/konjungsi."
+
+    lines = [f"[Audit Tanda Baca & Konjungsi: {label}]"]
+    for item in findings:
+        saran = " / ".join(item["saran"])
+        lines.append(f'L{item["baris"]} [MEDIUM|{item["id"]}] "{item["pola"]}" -> {saran}')
+    lines.append(f"Total: {len(findings)} temuan tanda baca & konjungsi.")
+    return "\n".join(lines)

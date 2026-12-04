@@ -2,7 +2,7 @@
 
 __version__ = "2.6.0"
 
-from .academic import check_citations, check_italic_foreign, compute_readiness_score  # noqa: F401
+from .academic import check_citations, check_italic_foreign, check_punctuation_conjunctions, compute_readiness_score  # noqa: F401
 from .audit import audit_text  # noqa: F401
 from .engine import fix_text   # noqa: F401
 from .readers import read_document  # noqa: F401

@@ -17,9 +17,11 @@ import functools
 from .academic import (
     check_citations,
     check_italic_foreign,
+    check_punctuation_conjunctions,
     compute_readiness_score,
     format_citation_report,
     format_italic_report,
+    format_punctuation_report,
     format_score_report,
 )
 from .matchers import match_custom_rules, _find_custom_rule
@@ -506,13 +508,14 @@ def main():
         print("    --extract        Ekstrak hanya baris naskah yang mengandung temuan")
         print("    --cek-sitasi     Audit konsistensi sitasi in-text vs Daftar Pustaka & et al./dkk.")
         print("    --cek-miring     Deteksi istilah Inggris/asing non-KBBI yang belum dicetak miring (*italic*)")
+        print("    --cek-tanda-baca Deteksi koma konjungsi, penghubung antarkalimat, & jenjang S-1/S-2/S-3")
         print("    --score          Hitung Skor Kesiapan Akademik (0-100) & metrik panjang kalimat")
         print("    --json           Keluarkan hasil audit/sitasi/skor dalam format JSON terstruktur")
         sys.exit(0)
 
     args = sys.argv[1:]
 
-    # Parse --fix, --write, --compact, --diff, --extract, --cek-sitasi, --cek-miring, --score, --json flags
+    # Parse --fix, --write, --compact, --diff, --extract, --cek-sitasi, --cek-miring, --cek-tanda-baca, --score, --json flags
     do_fix = False
     write_in_place = False
     compact_mode = False
@@ -520,6 +523,7 @@ def main():
     extract_mode = False
     cek_sitasi = False
     cek_miring = False
+    cek_tanda_baca = False
     score_mode = False
     json_mode = False
     if "--fix" in args:
@@ -546,6 +550,9 @@ def main():
     if "--cek-miring" in args:
         cek_miring = True
         args.remove("--cek-miring")
+    if "--cek-tanda-baca" in args:
+        cek_tanda_baca = True
+        args.remove("--cek-tanda-baca")
     if "--score" in args:
         score_mode = True
         args.remove("--score")
@@ -724,16 +731,20 @@ Meskipun akurat, bukan berarti arsitektur ini tanpa kompromi performa.
             payload["citations"] = check_citations(content)
         if cek_miring:
             payload["italic_foreign"] = check_italic_foreign(content, glosarium_dict)
+        if cek_tanda_baca:
+            payload["punctuation_conjunctions"] = check_punctuation_conjunctions(content)
         if score_mode:
             payload["score"] = compute_readiness_score(content, deduplicate_report_findings(findings))
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return
 
-    if cek_sitasi or cek_miring or score_mode:
+    if cek_sitasi or cek_miring or cek_tanda_baca or score_mode:
         if cek_sitasi:
             print(format_citation_report(check_citations(content), filepath))
         if cek_miring:
             print(format_italic_report(check_italic_foreign(content, glosarium_dict), filepath))
+        if cek_tanda_baca:
+            print(format_punctuation_report(check_punctuation_conjunctions(content), filepath))
         if score_mode:
             print(format_score_report(compute_readiness_score(content, deduplicate_report_findings(findings)), filepath))
         if compact_mode:
