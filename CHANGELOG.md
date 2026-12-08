@@ -4,6 +4,19 @@ Semua perubahan penting pada proyek ini dicatat di berkas ini. Format mengikuti 
 
 ## [Belum dirilis]
 
+### Siklus 79–81: Jurnal OpenAlex (`Tanda Baca`, `Huruf Kapital`, `Penulisan Teks`) & EYD V / KBBI (`1.070 -> 1.100` kaidah)
+
+- **Pengambil Jurnal OpenAlex (`work/cari_jurnal.py --title`):** mengunduh 8 PDF baru ke `books/jurnal/` bertopik *kesalahan sintaksis*, *kesalahan tanda baca*, dan *penggunaan huruf kapital*, serta membedah 2 PDF pengembangan bahan ajar & penulisan deskripsi yang tersisa.
+- **EYD V & KBBI (`EYD-297`..`EYD-320`, 24 regex aktif + autofix):** `abadiat`→`abadiah`, `biskop`→`uskup`, `cegas`→`cergas`, `cingcau`→`cincau`, `cowek`→`cobek`, `emrat`→`embrat`, `gemelai`→`gemulai`, `guntai`→`gontai`, `kadaluwarsa`→`kedaluwarsa`, `kokoh`→`kukuh`, `kriterium`→`kriteria`, `mandur`→`mandor`, `mateng`→`matang`, `milioner`→`miliuner`, `musola`→`musala`, `nakoda`→`nakhoda`, `sekering`→`sekring`, `selender`→`silinder`, `spakbor`→`sepatbor`, `sakaratulmaut`→`sakratulmaut`, `syaikh`→`syekh`, `tekebur`→`takabur`, `tembekar`→`tembikar`, `tengkolak`→`tengkulak`.
+- **Bedah Jurnal OpenAlex (`[telaah]`, +6 entri):**
+  - `TDB-001` (*Diskursus* 2020) — pembalikan tanda titik/koma, tanda hubung, serta kosakata baku (`salat`, `musala`).
+  - `KHD-001` (*KOHESI* 2022) — pemenggalan titik sebelum konjungsi/tahun, koma setelah `karena,`, reduplikasi `*xx/*2x`, serta petik/tanda seru nonfungsional.
+  - `BSD-001` (*Basicedu* 2022) — koma penghubung antarkalimat, koma anak-induk kalimat, kapitalisasi hari/geografi/orang, dan kata ulang berhubung.
+  - `JSP-001` (*JISIP* 2022) — kapitalisasi nama orang/instansi/geografi/bulan, pembersihan kapitalisasi liar, titik akhir, dan koma keterangan.
+  - `IJO-001` (*IJOEE* 2019 & *JTLR* 2020) — kapitalisasi tengah kalimat & nama diri/tempat/lembaga serta tanda titik-koma keterangan waktu.
+  - `MNT-001` (*JINoP* 2017 & *Basicedu* 2022) — struktur lintas genre teks, pengamatan indrawi pramenulisan, dan verifikasi pascapenulisan.
+- Referensi baru: `references/batch-openalex-siklus-79-81.md`.
+
 ### Siklus 78: Penuntasan Sisa Koleksi `books/` (UNJA, KD 3.16 Puisi, Diklat PTK) & EYD V / KBBI (`1.060 -> 1.070` kaidah)
 
 - **EYD V & KBBI (`EYD-290`..`EYD-296`, 7 regex aktif + autofix):** `rematisme`→`rematik`, `sekema`→`skema`, `selederi`→`seledri`, `sensur`→`sensor`, `sentimentil`→`sentimental`, `teraweh`→`tarawih`, `tragik`→`tragis`.

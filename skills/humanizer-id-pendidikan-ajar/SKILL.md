@@ -51,6 +51,7 @@ Sub-kaidah domain Humanizer ID untuk buku teks, modul ajar, lembar kerja peserta
 | Dengan alasan inilah maka katagori species tersebut dibedakan. | Oleh karena itu, kategori spesies tersebut dibedakan. | `BSXI-003`, `BSXI-002` |
 
 - **Telaah & Pembacaan Puisi (`KDX-001`):** pisahkan tegas *suasana* (dampak psikologis pembaca), *tema* (ide dasar dari kata kunci), dan *makna/amanat* (pesan tersirat yang dibuktikan kutipan larik dalam kalimat argumentatif lugas), serta terapkan tanda jeda `/` (frasa) dan `//` (klausa/kalimat) beserta intonasi dinamik-tempo (Ario, Kemendikbud 2020, hlm. 4–23).
+- **Struktur Lintas Genre Teks & Revisi Pascapenulisan (`MNT-001`):** patuhi struktur khas teks observasi, eksposisi, eksplanasi, dan deskripsi; awali teks deskripsi dengan pengamatan indrawi langsung + jaring kata, lalu lakukan tahap verifikasi/revisi ejaan (`di` vs `di-`, tanda titik akhir, huruf kapital) sebelum draf diserahkan (Owon, *JINoP* 2017, hlm. 528–541; Wiratama dkk., *Basicedu* 2022, hlm. 3428–3434).
 
 ```bash
 # Audit modul ajar, LKPD, atau naskah KTI/PTK

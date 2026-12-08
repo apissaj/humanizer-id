@@ -465,7 +465,7 @@
       "studi": "Kobak et al., 'Delving into LLM-assisted writing in biomedical publications through excess vocabulary', Science Advances (2025), DOI: 10.1126/sciadv.adt3813",
       "analisis": "Analisis 15,1 juta abstrak PubMed membuktikan lonjakan kosakata berlebih khas LLM: delve (28x), underscore (13,8x), showcase (10,7x). Di bahasa Indonesia, kata-kata ini mengalami kalke menjadi 'menyelami', 'menggarisbawahi secara repetitif', dan 'memamerkan'."
     },
-    "total_entri": 1070
+    "total_entri": 1100
   },
   "kategori": {
     "kalke_terjemahan_mesin": {
@@ -5007,6 +5007,85 @@
           "penjelasan": "Melengkapi PTK-001 (Mu'alimin, 2014), Modul Diklat KTI (PTK) Pusdiklat Pegawai Kemendikbud (hlm. 99-103, 135-161) merumuskan pedoman teknis penulisan laporan PTK: judul wajib memuat komponen sifat penelitian, objek tindakan, materi fokus, subjek, lokasi, dan waktu; abstrak dibatasi satu paragraf (±100-250 kata) dengan tiga kata kunci; uraian isi mengutamakan kalimat tunggal langsung-positif tanpa kalimat kompleks berlapis atau istilah lokal tak terdefinisi; serta pengetikan mematuhi ejaan baku (*sistematika*, *teknik*, *praktik*, pasif *di-* serangkai), konsistensi penomoran bab-tabel-catatan kaki, dan daftar pustaka alfabetis tanpa gelar lengkap dengan tanggal akses sumber daring.",
           "contoh_salah": "Upaya Peningkatan Hasil Belajar Melalui Tehnik Praktek Sistimatika yang di lakukan oleh peneliti dalam kalimat yang sangat panjang dan berbelit-belit tanpa definisi istilah.",
           "contoh_benar": "Judul laporan PTK memuat tindakan perbaikan, materi ajar, subjek kelas, lokasi sekolah, dan tahun pelaksanaan secara jelas. Seluruh pembahasan disusun memakai kalimat tunggal yang lugas, ejaan baku (sistematika, teknik, praktik), serta daftar pustaka alfabetis tanpa gelar akademik."
+        },
+        {
+          "id": "TDB-001",
+          "pola": "[telaah] pembalikan fungsi tanda titik (.) dan tanda koma (,), pengabaian tanda hubung (-), serta pemakaian kosakata takbaku (*shalat, *mushola) dalam karangan deskripsi",
+          "asal_frasa": "Kesalahan Penggunaan Tanda Baca dan Kosakata dalam Penulisan Karangan Deskripsi (Desti Alvi Yunita, Dendy Sugono, & Mamik Suendarti, Diskursus: Jurnal Pendidikan Bahasa Indonesia, Vol. 3 No. 2, Agustus 2020, hlm. 121-129)",
+          "saran_pengganti": [
+            "Tempatkan tanda titik (.) secara tegas hanya pada akhir kalimat pernyataan lengkap, bukan di tengah kalimat yang masih diikuti klausa atau keterangan lanjutan (hlm. 126-127)",
+            "Gunakan tanda koma (,) untuk pemisahan unsur atau jeda di tengah kalimat sesuai EYD V, bukan sebagai pengganti tanda titik di akhir kalimat (hlm. 126-127)",
+            "Pertahankan tanda hubung (-) untuk menyambung unsur kata ulang dan terapkan lema kosakata baku KBBI (mis. salat dan musala, bukan *shalat atau *mushola) agar paparan deskriptif cermat dan efektif (hlm. 127-128)"
+          ],
+          "penjelasan": "Penelitian Yunita, Sugono, & Suendarti (2020, hlm. 126-128) terhadap 60 karangan deskripsi siswa SMP Negeri di Kabupaten Tangerang mendapati 226 kesalahan berbahasa tulis: kesalahan kosakata mendominasi sebesar 40% (91 kasus, terutama ketidakbakuan dan ketidakefektifan kata seperti *shalat* dan *mushola* alih-alih *salat* dan *musala*), diikuti kesalahan tanda koma 31% (70 kasus), tanda titik 25% (56 kasus), dan tanda hubung 4% (9 kasus). Pola kesalahan paling mencolok adalah pembalikan fungsi tanda titik dan tanda koma antara tengah dan akhir kalimat.",
+          "contoh_salah": "Setiap sore halaman rumah itu tampak teduh. Di bawah pohon mangga yang rindang, warga sering berkumpul sebelum pergi ke mushola untuk melaksanakan shalat berjamaah,",
+          "contoh_benar": "Setiap sore, halaman rumah itu tampak teduh di bawah pohon mangga yang rindang. Warga sering berkumpul di sana sebelum pergi ke musala untuk melaksanakan salat berjemaah."
+        },
+        {
+          "id": "KHD-001",
+          "pola": "[telaah] pemenggalan kalimat oleh tanda titik (.) sebelum konjungsi atau setelah angka tahun, koma pemecah frasa/konjungsi intrakalimat, reduplikasi *xx/*2x alih-alih tanda hubung (-), serta tanda petik dan tanda seru (!) nonfungsional pada karangan eksposisi dan narasi",
+          "asal_frasa": "Kesalahan Penggunaan Tanda Baca pada Karangan Eksposisi (Faatulo Gulo, Askarman Laia, & Kalvintinus Ndruru, KOHESI Vol. 2 No. 2, Maret 2022, hlm. 1-13) & Karangan Narasi (Siriakus Amajihono, KOHESI Vol. 2 No. 2, Maret 2022, hlm. 1-12)",
+          "saran_pengganti": [
+            "Jangan memutus kalimat dengan tanda titik (.) sebelum anak kalimat atau konjungsi (agar, karena, dan), maupun membubuhkan titik setelah angka tahun nonjumlah (mis. tahun 1945) (Gulo dkk., hlm. 5-9; Amajihono, hlm. 5-6)",
+            "Hindari tanda koma (,) mubazir setelah konjungsi intrakalimat (*karena,) atau di tengah frasa koordinatif (*kuat, dan tangguh), namun gunakan koma di belakang keterangan awal kalimat serta perincian beruntun (Gulo dkk., hlm. 6-7; Amajihono, hlm. 6-7)",
+            "Tuliskan kata ulang memakai tanda hubung (-) seperti guru-guru, jalan-jalan, dan pelan-pelan, bukan notasi informal *guruxx, *jalanxx, atau *pelan2x (Gulo dkk., hlm. 7; Amajihono, hlm. 7)",
+            "Batasi tanda petik (\"...\") hanya untuk petikan langsung atau judul karya tertentu dalam kalimat—bukan frasa biasa atau judul karangan—dan hindari tanda seru (!) pada kalimat berita deklaratif biasa (Gulo dkk., hlm. 7-9; Amajihono, hlm. 7-9)"
+          ],
+          "penjelasan": "Dua kajian di jurnal KOHESI (Maret 2022) memetakan pola kesalahan tanda baca yang berulang pada karangan eksposisi (61 kesalahan dari 105 tanda baca: titik 23, koma 15, hubung 11, seru 7, petik 5) dan karangan narasi (143 kesalahan dari 242 tanda baca: koma 69, titik 34, hubung 15, seru 14, petik 8). Temuan konkret mencakup pemenggalan induk-anak kalimat dan angka tahun dengan titik (*tahun 1945. Indonesia merdeka*), koma salah tempat (*karena,*, *kuat, dan tangguh*), penggantian tanda hubung kata ulang dengan *xx/*2x (*temanxx*, *pelan2x*), pengapitan frasa/judul karangan nonkutipan dengan tanda petik, serta pemakaian tanda seru pada kalimat deklaratif datar (*Kami pun memulai proses ujian pertama!*).",
+          "contoh_salah": "Pada tahun 1945. Para pelajar berkumpul karena, mereka ingin berlatih jalanxx bersama dan menyatakan \"Kami siap bekerja!\".",
+          "contoh_benar": "Pada tahun 1945, para pelajar berkumpul karena mereka ingin berlatih jalan-jalan bersama dan menyatakan kesiapan bekerja."
+        },
+        {
+          "id": "BSD-001",
+          "pola": "[telaah] kemampuan huruf kapital dan tanda baca karangan deskripsi (koma konjungsi antarkalimat 17,74; koma anak-induk kalimat 44,07; nama hari/geografi/orang nonkapital; ulang angka 2)",
+          "asal_frasa": "Kemampuan Siswa dalam Penggunaan Huruf Kapital dan Tanda Baca pada Penulisan Karangan Deskripsi (Sri Mulyati, Jurnal Basicedu Vol. 6 No. 2, 2022, hlm. 2495-2504; DOI: 10.31004/basicedu.v6i2.2395)",
+          "saran_pengganti": [
+            "Bubuhkan tanda koma di belakang kata atau ungkapan penghubung antarkalimat pada awal kalimat seperti *Oleh karena itu,*, *Jadi,*, *Meskipun begitu,*, dan *Kemudian,* (indikator C-3 terendah, skor 17,74)",
+            "Pisahkan anak kalimat yang mendahului induk kalimat serta unsur perincian dengan tanda koma yang tepat, dan akhiri setiap kalimat pernyataan dengan tanda titik (indikator C-2 skor 44,07; C-1 skor 56,78; B-1 skor 64,37)",
+            "Gunakan huruf kapital pada awal kalimat, nama orang, nama hari/bulan, nama geografi, serta kata judul selain kata tugas, dan tulis kata ulang secara utuh dengan tanda hubung bukan angka 2 (*burung-burung*, bukan *burung2* atau *burung2x*)"
+          ],
+          "penjelasan": "Mulyati (Jurnal Basicedu, 2022, hlm. 2499-2502) menguji 27 siswa kelas V SD pada sepuluh indikator PUEBI dan memperoleh rata-rata skor 61 (14 siswa tuntas 51,86%; 13 siswa belum tuntas 48,14%). Kelemahan paling tajam muncul pada koma di belakang penghubung antarkalimat (C-3: 17,74, sangat kurang), koma pemisah anak kalimat-induk kalimat (C-2: 44,07), koma perincian (C-1: 56,78), serta kapital nama waktu (A-3: 60,37), di samping kesalahan konkret nama orang (*sipa*, *devi dan gini*), nama hari/bulan (*rabu*, *minggu*, *agustus*), nama geografi (*pameungpeuk*, *garut*), judul (*Hewan peliharaan*), dan kata ulang berangka (*burung2x*).",
+          "contoh_salah": "Pada hari minggu kami pergi ke garut bersama sipa dan devi. Kemudian ada burung2x beterbangan, kegiatan pagi mandi, solat, makan, sekolah",
+          "contoh_benar": "Pada hari Minggu warga Garut bernama Sipa dan Devi berkunjung ke taman. Kemudian, burung-burung beterbangan; kegiatan pagi mereka meliputi mandi, salat, makan, dan belajar di sekolah."
+        },
+        {
+          "id": "JSP-001",
+          "pola": "[telaah] persebaran kesalahan huruf kapital (nama orang/instansi/geografi/bulan nonkapital & kapitalisasi liar tengah kalimat) serta hilangnya tanda titik akhir dan koma keterangan/perincian",
+          "asal_frasa": "Analisis Kesalahan Penggunaan Huruf Kapital dan Tanda Baca Siswa Sekolah Dasar (Risa Rusanti, Irfai Fathurohman, & Ika Ari Pratiwi, Jurnal Ilmu Sosial dan Pendidikan [JISIP] Vol. 6 No. 2, Maret 2022, hlm. 3995-4001; DOI: 10.36312/jisip.v6i1.3055)",
+          "saran_pengganti": [
+            "Terapkan huruf kapital secara taat asas pada awal kalimat, nama diri orang, singkatan resmi nama instansi (mis. *SDN Polbayem*, bukan *SDn Polbayem*), nama geografi (mis. *Kecamatan Sumber Kabupaten Rembang* / *Desa Polbayem*), serta nama bulan (mis. *18 April 2012*, *18 Januari*)",
+            "Singkirkan huruf kapital yang tidak berdasar pada kata benda umum, kata kerja, atau keterangan di tengah kalimat (mis. *Anak*, *Tahun*, *Ayam*, *Makan*, *Ada*, *Rebahan*, *Adalah*, *Bernama*)",
+            "Akhiri setiap kalimat pernyataan dengan tanda titik, sisipkan tanda koma pada unsur perincian, serta bubuhkan tanda koma di belakang anak kalimat atau keterangan yang mendahului induk kalimat untuk mencegah salah baca"
+          ],
+          "penjelasan": "Rusanti dkk. (JISIP, 2022, hlm. 3997-4001) menelaah 12 karangan deskripsi siswa kelas IV SD N Polbayem dari frekuensi kesalahan tertinggi (13 temuan) hingga terkecil (3 temuan). Kesalahan dominan meliputi penulisan huruf kecil pada awal kalimat, nama orang (*mahfudz*, *uul*), singkatan instansi (*SDn Polbayem*), nama geografi (*desa Polbayem*, *kecamatan Sumber kabupaten rembang*), dan nama bulan (*april*, *januari*); pemakaian huruf kapital acak di tengah kalimat; ketiadaan tanda titik pemisah antarpernyataan; serta ketiadaan tanda koma pada perincian dan keterangan pengawal kalimat akibat kurangnya latihan menulis terbimbing.",
+          "contoh_salah": "Nama saya mahfudz saya sekolah di SDn Polbayem di kabupaten rembang Saya lahir 18 april 2012 Kalau pagi sekolah saya suka bermain layangan bernyanyi bermain dan membaca",
+          "contoh_benar": "Siswa bernama Mahfudz bersekolah di SDN Polbayem, Kabupaten Rembang, dan lahir pada 18 April 2012. Apabila pagi tiba, ia berangkat ke sekolah, sedangkan pada sore hari ia gemar bermain layangan, bernyanyi, bermain, dan membaca."
+        },
+        {
+          "id": "IJO-001",
+          "pola": "[telaah] kesalahan huruf kapital di tengah kalimat/nama diri dan tanda baca titik-koma pada paragraf deskriptif dan karangan narasi",
+          "asal_frasa": "Analisis Penggunaan Huruf Kapital dan Tanda Baca pada Paragraf Deskriptif Siswa Kelas 4 SDN Binong II Kabupaten Tangerang (Ana Mariana Purnamasari, Ina Magdalena, & Asih Rosnaningsih, Indonesian Journal of Elementary Education Vol. 1 No. 1, Desember 2019, hlm. 13-23; E-ISSN 2722-6689) & Analisis Kesalahan Penggunaan Huruf Kapital pada Penulisan Karangan Narasi Siswa Sekolah Dasar (Vivi Rulviana, Vol. 2 No. 1, 2020, hlm. 1-6; e-ISSN 2656-9086, DOI 10.24256/jtlr.v2i1.1331)",
+          "saran_pengganti": [
+            "Gunakan huruf kapital hanya pada huruf pertama awal kalimat, nama diri orang (Ir. Soekarno, Moh. Hatta), nama hari dan bulan (Sabtu, Agustus), nama bangsa/negara (Jepang), nama lembaga resmi (Badan Penyelidik Usaha Persiapan Kemerdekaan Indonesia), serta nama geografi/tempat spesifik (Pantai Tanjung Kait, Kota Nagasaki, Rengasdengklok) (Purnamasari dkk. 2019, hlm. 17-20; Rulviana 2020, hlm. 3-4)",
+            "Hindari pemakaian huruf kapital acak pada kata umum, preposisi, atau nomina bukan nama diri di tengah kalimat (*Salah satu Pantai, *Pengunjung, *Libur Panjang, *merdeka Pada Jum'at Tanggal, *Para Pemuda membawa, *kembali Dijatuhkan dikota) maupun huruf kecil pada awal kalimat setelah tanda titik (Purnamasari dkk. 2019, hlm. 17, 20; Rulviana 2020, hlm. 3-4)",
+            "Terapkan tanda baca titik (.), koma (,), dan titik dua (:) secara presisi: akhiri kalimat deklaratif dengan tanda titik, pisahkan nama hari sebelum tanggal dan klausa pertengahan kalimat dengan tanda koma (Sabtu, 12 Januari 2019; ...di sana, bahkan...), serta jangan menyisipkan titik di tengah keterangan waktu (*hari Sabtu. 12 Januari 2019) (Purnamasari dkk. 2019, hlm. 17, 19-21)"
+          ],
+          "penjelasan": "Purnamasari, Magdalena, dan Rosnaningsih (Indonesian Journal of Elementary Education, Vol. 1 No. 1, 2019, hlm. 13, 17-21) menelaah 49 karangan paragraf deskriptif siswa kelas IV SDN Binong II Kabupaten Tangerang dan mencatat 403 kesalahan huruf kapital—terdiri atas awal/tengah kalimat 175 temuan (44%, mis. *Salah satu Pantai, *Bersenang-senang, *Pengunjung, *Libur Panjang), nama tempat 113 temuan (28%, mis. *Pantai tanjung kait), setelah tanda baca 52 temuan (13%), nama hari/bulan 50 temuan (12%, mis. *saBtu), dan nama orang 13 temuan (3%)—serta 72 kesalahan tanda baca meliputi titik 48 temuan (67%, mis. *pada hari Sabtu. 12 Januari 2019), koma 23 temuan (32%), dan titik dua 1 temuan (1%). Sejalan dengan itu, Rulviana (2020, hlm. 3-4) menganalisis karangan narasi siswa kelas IV SDN Sogaten Kota Madiun dan menemukan pembalikan kapitalisasi di tengah kalimat (*merdeka Pada Jum'at Tanggal 17 Agustus 1945, *Para Pemuda membawa, *kembali Dijatuhkan dikota Nagasaki), huruf kecil pada awal kalimat (*momen ini dimanfaatkan...), serta nonkapital nama tokoh, negara, bulan, dan lembaga resmi (*Soekarno dan hatta, *jepang, *17 agustus, *badan penyelidik usaha persiapan kemerdekaan Indonesia).",
+          "contoh_salah": "Pada hari saBtu. 12 Januari 2019 kami mengunjungi Pantai tanjung kait yang ramai Pengunjung saat Libur Panjang, sementara catatan sejarah menyebut Para Pemuda membawa Soekarno dan hatta ke rengasdengklok agar tidak terpengaruh jepang.",
+          "contoh_benar": "Pada hari Sabtu, 12 Januari 2019, kami mengunjungi Pantai Tanjung Kait yang ramai pengunjung saat libur panjang, sementara catatan sejarah menyebut para pemuda membawa Soekarno dan Hatta ke Rengasdengklok agar tidak terpengaruh Jepang."
+        },
+        {
+          "id": "MNT-001",
+          "pola": "[telaah] ketidaktertiban struktur dan kebahasaan berbagai jenis teks, pengabaian pengamatan indrawi langsung pada teks deskripsi, serta pelompatan tahap verifikasi/revisi pascapenulisan",
+          "asal_frasa": "Pengembangan Bahan Ajar Menulis Berbagai Jenis Teks Bertema Kearifan Lokal Sikka Bagi Siswa SMP (Robertus Adi Sarjono Owon, JINoP: Jurnal Inovasi Pembelajaran Vol. 3 No. 1, Mei 2017, hlm. 528-541; P-ISSN 2443-1591, E-ISSN 2460-0873) & Meningkatkan Keterampilan Menulis Deskripsi melalui Pendekatan Kontekstual pada Siswa Sekolah Dasar (Novialita Angga Wiratama, Iis Daniati Fatimah, & Evita Widiyati, Jurnal Basicedu Vol. 6 No. 3, 2022, hlm. 3428-3434; p-ISSN 2580-3735, DOI 10.31004/basicedu.v6i3.2527)",
+          "saran_pengganti": [
+            "Patuhi perbedaan struktur dan laras bahasa tiap jenis teks: teks observasi/laporan bersifat faktual-objektif dengan struktur definisi umum -> deskripsi bagian -> deskripsi manfaat; teks eksposisi lugas-baku dengan struktur tesis -> argumentasi -> penegasan ulang; teks eksplanasi keilmuan memakai penanda urutan (pertama, kedua, ketiga) dengan struktur pernyataan umum -> deretan penjelas -> penutup (Owon 2017, hlm. 533, 538)",
+            "Awali penulisan paragraf deskripsi melalui tiga tahap terstruktur: (1) pramenulisan dengan mengamati langsung objek/lingkungan nyata memakai alat indra, (2) penulisan lewat jaring-jaring kosakata hasil pengamatan menjadi kalimat yang tersusun sistematis, terpadu, dan taat ejaan, serta (3) pascapenulisan untuk menyunting ulang tulisan (Wiratama dkk. 2022, hlm. 3429-3430)",
+            "Jangan langsung menyerahkan draf mentah tanpa tahap verifikasi/evaluasi: periksa kembali ketepatan tanda titik di akhir kalimat, tanda koma, pemenggalan kata, huruf kapital pada awal kalimat/nama tempat, serta pemilahan kata depan di/ke dari awalan pasif di- (dijual, bukan *di jual) (Owon 2017, hlm. 539-540; Wiratama dkk. 2022, hlm. 3430)"
+          ],
+          "penjelasan": "Owon (JINoP, Vol. 3 No. 1, 2017, hlm. 533, 538-540) merumuskan kaidah struktural dan kebahasaan lintas genre teks (laporan hasil observasi, eksposisi, eksplanasi, deskripsi, dan cerpen) serta menguji 80 siswa kelas VII di Kabupaten Sikka: meski 100% memahami struktur teks observasi dan 80% mampu mengembangkan isi sesuai kerangka karangan, ketepatan ejaan baru mencapai 62,5% (sering tertukar antara kata depan di/ke dan imbuhan di-/ke-, seperti *di jual), huruf kapital 67,5% (awal kalimat dan nama tempat), dan tanda baca titik-koma 57,5% akibat ketiadaan tahap verifikasi/evaluasi sebelum naskah diserahkan. Sejalan dengan itu, Wiratama, Fatimah, dan Widiyati (Jurnal Basicedu, Vol. 6 No. 3, 2022, hlm. 3428-3433) pada 33 siswa kelas V SDN Sumberjo 1 Tuban membuktikan bahwa penulisan deskripsi yang bertumpu pada pengamatan langsung objek nyata dan tiga tahap (pramenulisan/pengamatan indrawi, jaring-jaring kata pada tahap menulis, serta revisi pascapenulisan) meningkatkan ketuntasan dari 33,3% menjadi 81,8% sekaligus mengatasi tulisan tanpa kerangka yang kerap menghilangkan tanda titik akhir kalimat dan keliru memenggal kata.",
+          "contoh_salah": "Penulis langsung menuliskan kesan acak tanpa mengamati objek secara terarah dan tanpa menyunting ulang naskah sehingga terdapat kalimat tanpa tanda titik akhir serta penulisan produk yang masih *di jual di pasar tanpa pembedaan teks observasi dan deskripsi",
+          "contoh_benar": "Penulis terlebih dahulu mengamati objek secara langsung menggunakan alat indra, mendata kosakata ke dalam kerangka deskripsi yang sistematis, lalu menyunting ulang ejaan dan tanda baca sehingga penulisan bentuk pasif seperti dijual serta tanda titik akhir kalimat tersaji tepat."
         }
       ]
     },
@@ -12896,9 +12975,273 @@
           "penjelasan": "KBBI (BSE 2008, hlm. 1543) merujuksilangkan bentuk takbaku 'tragik' ke lema baku 'tragis' (bersifat menyedihkan), selaras dengan pola penyerapan adjektiva berakhiran '-is' dalam bahasa Indonesia.",
           "contoh_salah": "Laporan jurnalistik tersebut mengulas peristiwa tragik yang menimpa para pekerja tambang rakyat.",
           "contoh_benar": "Laporan jurnalistik tersebut mengulas peristiwa tragis yang menimpa para pekerja tambang rakyat."
+        },
+        {
+          "id": "EYD-297",
+          "pola": "abadiat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "abadiah"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1) merujuksilangkan bentuk takbaku 'abadiat' ke lema baku 'abadiah' (kekekalan), selaras dengan penyerapan akhiran nomina Arab '-iah' dalam bahasa Indonesia.",
+          "contoh_salah": "Naskah filsafat klasik tersebut mengulas konsep abadiat jiwa dalam tradisi pemikiran Timur.",
+          "contoh_benar": "Naskah filsafat klasik tersebut mengulas konsep abadiah jiwa dalam tradisi pemikiran Timur."
+        },
+        {
+          "id": "EYD-298",
+          "pola": "biskop",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "uskup"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 209, 1601) merujuksilangkan bentuk takbaku 'biskop' ke lema baku 'uskup' (pemimpin keagamaan dalam agama Katolik yang diangkat oleh Paus).",
+          "contoh_salah": "Arsip gereja abad kesembilan belas itu mencatat kunjungan resmi seorang biskop ke wilayah timur.",
+          "contoh_benar": "Arsip gereja abad kesembilan belas itu mencatat kunjungan resmi seorang uskup ke wilayah timur."
+        },
+        {
+          "id": "EYD-299",
+          "pola": "cegas",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cergas"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 268, 282) merujuksilangkan bentuk takbaku 'cegas' ke lema baku 'cergas' (tangkas dan giat; gesit; cekatan).",
+          "contoh_salah": "Petugas penyelamat bergerak cegas mengevakuasi warga terdampak banjir menuju pos pengungsian.",
+          "contoh_benar": "Petugas penyelamat bergerak cergas mengevakuasi warga terdampak banjir menuju pos pengungsian."
+        },
+        {
+          "id": "EYD-300",
+          "pola": "cingcau",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cincau"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 288, 287) merujuksilangkan bentuk takbaku 'cingcau' ke lema baku 'cincau' (tumbuhan Cyclea barbata yang daunnya dapat diperah menjadi kental untuk isi minuman maupun minuman dingin berbahan perasan tersebut).",
+          "contoh_salah": "Pedagang pasar tradisional menyiapkan olahan cingcau hitam dingin menjelang waktu berbuka.",
+          "contoh_benar": "Pedagang pasar tradisional menyiapkan olahan cincau hitam dingin menjelang waktu berbuka."
+        },
+        {
+          "id": "EYD-301",
+          "pola": "cowek",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "cobek"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 296, 290) merujuksilangkan bentuk takbaku 'cowek' ke lema baku 'cobek' (batu cekung yang dibentuk bundar dan pipih untuk menggiling sambal atau bumbu).",
+          "contoh_salah": "Perajin batu alam di lereng gunung masih memproduksi cowek batu beserta ulekannya.",
+          "contoh_benar": "Perajin batu alam di lereng gunung masih memproduksi cobek batu beserta ulekannya."
+        },
+        {
+          "id": "EYD-302",
+          "pola": "emrat",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "embrat"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 390, 386) merujuksilangkan bentuk takbaku 'emrat' ke lema baku 'embrat' (cerek besar untuk menyirami bunga atau tanaman).",
+          "contoh_salah": "Petugas pertamanan kota menyiram bibit anggrek di rumah kaca menggunakan emrat bertangkai panjang.",
+          "contoh_benar": "Petugas pertamanan kota menyiram bibit anggrek di rumah kaca menggunakan embrat bertangkai panjang."
+        },
+        {
+          "id": "EYD-303",
+          "pola": "gemelai",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "gemulai"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 460, 461) merujuksilangkan bentuk takbaku 'gemelai' ke lema baku 'gemulai' (lemah lembut mengenai gerakan anggota tubuh).",
+          "contoh_salah": "Penari tradisional itu menggerakkan jemarinya secara gemelai mengikuti irama gamelan.",
+          "contoh_benar": "Penari tradisional itu menggerakkan jemarinya secara gemulai mengikuti irama gamelan."
+        },
+        {
+          "id": "EYD-304",
+          "pola": "guntai",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "gontai"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 495, 486) merujuksilangkan bentuk takbaku 'guntai' ke lema baku 'gontai' (lambat daripada yang lain; perlahan-lahan dan agak terhuyung-huyung karena lemah).",
+          "contoh_salah": "Setelah menempuh perjalanan jauh, pendaki itu melangkah guntai menuju pos peristirahatan.",
+          "contoh_benar": "Setelah menempuh perjalanan jauh, pendaki itu melangkah gontai menuju pos peristirahatan."
+        },
+        {
+          "id": "EYD-305",
+          "pola": "kadaluwarsa",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kedaluwarsa"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 613, 661) merujuksilangkan bentuk takbaku 'kadaluwarsa' ke lema baku 'kedaluwarsa' (kasip; terlambat; habis jangka waktunya menurut hukum), dengan vokal 'e' pada suku kata pertama.",
+          "contoh_salah": "Gudang farmasi memusnahkan sejumlah obat yang telah melewati tanggal kadaluwarsa.",
+          "contoh_benar": "Gudang farmasi memusnahkan sejumlah obat yang telah melewati tanggal kedaluwarsa."
+        },
+        {
+          "id": "EYD-306",
+          "pola": "kokoh",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kukuh"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 738, 772) merujuksilangkan bentuk takbaku 'kokoh' ke lema baku 'kukuh' (kuat, tidak mudah roboh atau rusak; teguh pendirian), menggunakan vokal 'u' pada kedua suku kata.",
+          "contoh_salah": "Struktur beton bertulang dirancang agar bangunan tetap kokoh menghadapi guncangan gempa.",
+          "contoh_benar": "Struktur beton bertulang dirancang agar bangunan tetap kukuh menghadapi guncangan gempa."
+        },
+        {
+          "id": "EYD-307",
+          "pola": "kriterium",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "kriteria"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 761) merujuksilangkan bentuk takbaku 'kriterium' ke lema baku 'kriteria' (ukuran yang menjadi dasar penilaian atau penetapan sesuatu), mengikuti bentuk serapan baku berakhiran '-a'.",
+          "contoh_salah": "Tim penilai merumuskan kriterium seleksi beasiswa penelitian berdasarkan rekam jejak publikasi.",
+          "contoh_benar": "Tim penilai merumuskan kriteria seleksi beasiswa penelitian berdasarkan rekam jejak publikasi."
+        },
+        {
+          "id": "EYD-308",
+          "pola": "mandur",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "mandor"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 912) merujuksilangkan bentuk takbaku 'mandur' ke lema baku 'mandor' (kepala atau pengawas pekerja lapangan), menggunakan vokal 'o' pada suku kata kedua.",
+          "contoh_salah": "Setiap pagi mandur proyek memeriksa kelengkapan alat pelindung diri para pekerja konstruksi.",
+          "contoh_benar": "Setiap pagi mandor proyek memeriksa kelengkapan alat pelindung diri para pekerja konstruksi."
+        },
+        {
+          "id": "EYD-309",
+          "pola": "mateng",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "matang"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 927, 926) merujuksilangkan bentuk takbaku 'mateng' ke lema baku 'matang' (sudah tua dan waktunya dipetik; sudah masak; sudah siap dan sempurna), dengan vokal 'a' pada suku kata kedua.",
+          "contoh_salah": "Petani memanen buah mangga yang telah mateng di pohon sebelum dikirim ke pasar induk.",
+          "contoh_benar": "Petani memanen buah mangga yang telah matang di pohon sebelum dikirim ke pasar induk."
+        },
+        {
+          "id": "EYD-310",
+          "pola": "milioner",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "miliuner"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 956) merujuksilangkan bentuk takbaku 'milioner' ke lema baku 'miliuner' (orang kaya raya yang hartanya berjuta-juta; jutawan), selaras dengan pelafalan baku unsur serapan '-iun-'.",
+          "contoh_salah": "Majalah ekonomi tersebut merilis daftar milioner baru dari sektor teknologi finansial.",
+          "contoh_benar": "Majalah ekonomi tersebut merilis daftar miliuner baru dari sektor teknologi finansial."
+        },
+        {
+          "id": "EYD-311",
+          "pola": "musola",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "musala"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 988, 987) merujuksilangkan bentuk takbaku 'musola' ke lema baku 'musala' (tempat sembahyang; langgar; sajadah), dengan vokal 'a' pada suku kata kedua dan tanpa konsonan ganda sesuai EYD Edisi V (2022, Bab IV B.3, hlm. 74).",
+          "contoh_salah": "Pengurus kampus merenovasi musola fakultas agar dapat menampung lebih banyak jemaah.",
+          "contoh_benar": "Pengurus kampus merenovasi musala fakultas agar dapat menampung lebih banyak jemaah."
+        },
+        {
+          "id": "EYD-312",
+          "pola": "nakoda",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "nakhoda"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 994) merujuksilangkan bentuk takbaku 'nakoda' ke lema baku 'nakhoda' (pemimpin perahu atau kapal; perwira laut pemegang komando tertinggi di atas kapal niaga), mempertahankan gabungan huruf 'kh'.",
+          "contoh_salah": "Sebelum berlayar, nakoda kapal perintis memeriksa prakiraan gelombang bersama syahbandar.",
+          "contoh_benar": "Sebelum berlayar, nakhoda kapal perintis memeriksa prakiraan gelombang bersama syahbandar."
+        },
+        {
+          "id": "EYD-313",
+          "pola": "sekering",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sekring"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1286, 1287) merujuksilangkan bentuk takbaku 'sekering' ke lema baku 'sekring' (alat untuk mengukur atau mengamankan arus listrik), yang diserap tanpa sisipan vokal 'e' di antara konsonan 'k' dan 'r'.",
+          "contoh_salah": "Teknisi mengganti sekering utama di panel distribusi listrik gedung laboratorium setelah terjadi korsleting.",
+          "contoh_benar": "Teknisi mengganti sekring utama di panel distribusi listrik gedung laboratorium setelah terjadi korsleting."
+        },
+        {
+          "id": "EYD-314",
+          "pola": "selender",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "silinder"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1293, 1349) merujuksilangkan bentuk takbaku 'selender' ke lema baku 'silinder' (ruang yang berbatas bidang lengkung dan dua bulatan yang sama besar; tabung; barang berbentuk bulat torak), selaras dengan kaidah penyerapan huruf 'y' menjadi 'i' pada 'cylinder' (EYD V 2022, hlm. 59).",
+          "contoh_salah": "Mekanik bengkel mengukur volume selender mesin sepeda motor sebelum melakukan penyetelan ulang.",
+          "contoh_benar": "Mekanik bengkel mengukur volume silinder mesin sepeda motor sebelum melakukan penyetelan ulang."
+        },
+        {
+          "id": "EYD-315",
+          "pola": "spakbor",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sepatbor"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1372, 1322) merujuksilangkan bentuk takbaku 'spakbor' (dan 'sepakbor', hlm. 1321) ke lema baku 'sepatbor' (besi tipis penutup roda supaya lumpur tidak memercik; sayap roda).",
+          "contoh_salah": "Pengendara itu memperbaiki spakbor depan sepeda motornya yang retak akibat melintasi jalan berbatu.",
+          "contoh_benar": "Pengendara itu memperbaiki sepatbor depan sepeda motornya yang retak akibat melintasi jalan berbatu."
+        },
+        {
+          "id": "EYD-316",
+          "pola": "sakaratulmaut",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "sakratulmaut"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1245, 1246) merujuksilangkan bentuk takbaku 'sakaratulmaut' ke lema baku 'sakratulmaut' (dalam keadaan saat-saat menjelang kematian atau ajal tiba), ditulis serangkai tanpa vokal 'a' kedua.",
+          "contoh_salah": "Keluarga mendampingi pasien dengan khusyuk ketika berada dalam kondisi sakaratulmaut.",
+          "contoh_benar": "Keluarga mendampingi pasien dengan khusyuk ketika berada dalam kondisi sakratulmaut."
+        },
+        {
+          "id": "EYD-317",
+          "pola": "syaikh",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "syekh"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1401, 1403) merujuksilangkan bentuk takbaku 'syaikh' ke lema baku 'syekh' (kata sapaan kepada orang Arab atau ulama besar), dengan penyesuaian diftong 'ai' menjadi vokal 'e'.",
+          "contoh_salah": "Naskah klasik Nusantara tersebut mencatat ajaran fikih yang diriwayatkan oleh seorang syaikh terkemuka.",
+          "contoh_benar": "Naskah klasik Nusantara tersebut mencatat ajaran fikih yang diriwayatkan oleh seorang syekh terkemuka."
+        },
+        {
+          "id": "EYD-318",
+          "pola": "tekebur",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "takabur"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1473, 1417) merujuksilangkan bentuk takbaku 'tekebur' ke lema baku 'takabur' (merasa diri mulia, hebat, atau pandai; angkuh; sombong).",
+          "contoh_salah": "Naskah esai moral itu mengingatkan agar pemimpin tidak bersikap tekebur saat memperoleh kekuasaan.",
+          "contoh_benar": "Naskah esai moral itu mengingatkan agar pemimpin tidak bersikap takabur saat memperoleh kekuasaan."
+        },
+        {
+          "id": "EYD-319",
+          "pola": "tembekar",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tembikar"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1484, 1485) merujuksilangkan bentuk takbaku 'tembekar' ke lema baku 'tembikar' (barang dari tanah liat yang dibakar dan berlapis gilap; porselen; pecahan pinggan atau periuk).",
+          "contoh_salah": "Tim arkeologi menemukan ratusan pecahan tembekar bercorak geometris di situs permukiman kuno tersebut.",
+          "contoh_benar": "Tim arkeologi menemukan ratusan pecahan tembikar bercorak geometris di situs permukiman kuno tersebut."
+        },
+        {
+          "id": "EYD-320",
+          "pola": "tengkolak",
+          "asal_frasa": "EYD V & KBBI (Badan Pengembangan dan Pembinaan Bahasa, Kemendikbudristek)",
+          "saran_pengganti": [
+            "tengkulak"
+          ],
+          "penjelasan": "KBBI (BSE 2008, hlm. 1497) merujuksilangkan bentuk takbaku 'tengkolak' ke lema baku 'tengkulak' (pedagang perantara yang membeli hasil bumi dari petani atau pemilik pertama; peraih).",
+          "contoh_salah": "Petani cabai berupaya memutus ketergantungan pada tengkolak melalui pembentukan koperasi pemasaran desa.",
+          "contoh_benar": "Petani cabai berupaya memutus ketergantungan pada tengkulak melalui pembentukan koperasi pemasaran desa."
         }
       ]
     }
   },
-  "total_entri": 1070
+  "total_entri": 1100
 }
